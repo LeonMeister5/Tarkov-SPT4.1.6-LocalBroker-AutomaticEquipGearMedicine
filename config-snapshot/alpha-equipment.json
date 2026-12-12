@@ -1,0 +1,107 @@
+[
+  {
+    "tpl": "5ea17ca01412a1425304d1c0",
+    "count": 1,
+    "attachments": [
+      {
+        "tpl": "5ea18c84ecf1982c7712d9a2",
+        "slot": "auto",
+        "armorClass": 6
+      }
+    ],
+    "includeSoftArmor": true
+  },
+  {
+    "tpl": "6570aead4d84f81fd002a033",
+    "count": 1,
+    "attachments": [],
+    "includeSoftArmor": false
+  },
+  {
+    "tpl": "69c1632ca078dbb51e0e31b5",
+    "count": 1,
+    "attachments": [],
+    "includeSoftArmor": false
+  },
+  {
+    "tpl": "60a3c68c37ea821725773ef5",
+    "count": 1,
+    "attachments": [
+      {
+        "tpl": "656fa61e94b480b8a500c0e8",
+        "slot": "Front_plate",
+        "armorClass": 6
+      },
+      {
+        "tpl": "656fa61e94b480b8a500c0e8",
+        "slot": "Back_plate",
+        "armorClass": 6
+      },
+      {
+        "tpl": "64afdb577bb3bfe8fe03fd1d",
+        "slot": "Left_side_plate",
+        "armorClass": 6
+      },
+      {
+        "tpl": "64afdb577bb3bfe8fe03fd1d",
+        "slot": "Right_side_plate",
+        "armorClass": 6
+      }
+    ],
+    "includeSoftArmor": true
+  },
+  {
+    "tpl": "60098ad7c2240c0fe85c570a",
+    "count": 3,
+    "attachments": [],
+    "includeSoftArmor": false
+  },
+  {
+    "tpl": "5e8488fa988a8701445df1e4",
+    "count": 2,
+    "attachments": [],
+    "includeSoftArmor": false
+  },
+  {
+    "tpl": "5af0454c86f7746bf20992e8",
+    "count": 1,
+    "attachments": [],
+    "includeSoftArmor": false
+  },
+  {
+    "tpl": "5751a25924597722c463c472",
+    "count": 1,
+    "attachments": [],
+    "includeSoftArmor": false
+  },
+  {
+    "tpl": "5755383e24597772cb798966",
+    "count": 1,
+    "attachments": [],
+    "includeSoftArmor": false
+  },
+  {
+    "tpl": "5c0e534186f7747fa1419867",
+    "count": 1,
+    "attachments": [],
+    "includeSoftArmor": false
+  },
+  {
+    "tpl": "58d3db5386f77426186285a0",
+    "count": 2,
+    "attachments": [],
+    "includeSoftArmor": false
+  },
+  {
+    "tpl": "5710c24ad2720bc3458b45a3",
+    "count": 2,
+    "attachments": [],
+    "includeSoftArmor": false
+  },
+  {
+    "tpl": "5a2a57cfc4a2826c6e06d44a",
+    "count": 2,
+    "attachments": [],
+    "includeSoftArmor": false
+  }
+]

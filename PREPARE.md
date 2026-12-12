@@ -1,0 +1,1 @@
+Run Export-Release.ps1 on the tested SPT installation before publishing. The config snapshot is historical and not used by the exporter. The resulting folder contains the live DLLs and configs, rather than the snapshot. Review source and files before publishing. No runtime scan reports or player profiles are included.

@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <AssemblyName>LocalBrokerQuickEquip</AssemblyName>
+    <LangVersion>14.0</LangVersion>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="SPTarkov.Server.Core"><HintPath>$(SptRefs)\SPTarkov.Server.Core.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="SPTarkov.DI"><HintPath>$(SptRefs)\SPTarkov.DI.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="0Harmony"><HintPath>$(SptRefs)\0Harmony.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="SemanticVersioning"><HintPath>$(SptRefs)\SemanticVersioning.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="SPTarkov.Common" Condition="Exists('$(SptRefs)\SPTarkov.Common.dll')"><HintPath>$(SptRefs)\SPTarkov.Common.dll</HintPath><Private>false</Private></Reference>
+  </ItemGroup>
+</Project>

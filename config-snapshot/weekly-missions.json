@@ -1,0 +1,3614 @@
+{
+  "schemaVersion": 3,
+  "mode": "weekly",
+  "pilotId": "66bb00000000000000000901",
+  "pilotWeapon": "OMEGA VI",
+  "sourceQuest": "626bdcc3a371ee3a7a3514c5",
+  "epochMonday": "2026-12-07",
+  "utcOffsetHours": 8,
+  "seed": "localbroker-omega-weekly-v1",
+  "kits": [
+    {
+      "weapon": "OMEGA I",
+      "model": "Custom Guns NL545 (GP) 5.45x39 assault rifle",
+      "mainAmmoTpl": "5c0d5e4486f77478390952fe",
+      "mainMagazineCount": 4,
+      "mainMagazineCapacity": 95,
+      "sidearmMagazineCount": 2,
+      "sidearmMagazineCapacity": 50,
+      "items": [
+        [
+          {
+            "_id": "858c2f6dff6a095839170410",
+            "_tpl": "68c2940aecc41cc5490bd40e",
+            "upd": {
+              "FireMode": {
+                "FireMode": "fullauto"
+              }
+            }
+          },
+          {
+            "_id": "ff93a837cddaec4008aa0233",
+            "_tpl": "6985eb089edef67ade080b72",
+            "parentId": "858c2f6dff6a095839170410",
+            "slotId": "mod_pistol_grip"
+          },
+          {
+            "_id": "9421a1dc55920341c232a99d",
+            "_tpl": "5bed625c0db834001c062946",
+            "parentId": "858c2f6dff6a095839170410",
+            "slotId": "mod_magazine"
+          },
+          {
+            "_id": "fbf9563b85af83124b989475",
+            "_tpl": "68c294360f5ebd68290d6c16",
+            "parentId": "858c2f6dff6a095839170410",
+            "slotId": "mod_reciever"
+          },
+          {
+            "_id": "5765a72bd8178d64b907d995",
+            "_tpl": "618bab21526131765025ab3f",
+            "parentId": "fbf9563b85af83124b989475",
+            "slotId": "mod_scope"
+          },
+          {
+            "_id": "bcc60728a4c6e600fb5abc66",
+            "_tpl": "618ba27d9008e4636a67f61d",
+            "parentId": "5765a72bd8178d64b907d995",
+            "slotId": "mod_scope",
+            "upd": {
+              "Sight": {
+                "ScopesCurrentCalibPointIndexes": [
+                  0
+                ],
+                "ScopesSelectedModes": [
+                  0
+                ],
+                "SelectedScope": 0,
+                "ScopeZoomValue": 0
+              }
+            }
+          },
+          {
+            "_id": "d1269815f2c399a9107c2c18",
+            "_tpl": "618ba91477b82356f91ae0e8",
+            "parentId": "5765a72bd8178d64b907d995",
+            "slotId": "mod_mount"
+          },
+          {
+            "_id": "92d76421a92628342e5e58a7",
+            "_tpl": "68c294750f5ebd68290d6c1c",
+            "parentId": "fbf9563b85af83124b989475",
+            "slotId": "mod_barrel"
+          },
+          {
+            "_id": "12777e18e33a3c45ce19fb16",
+            "_tpl": "68c294b9eb59c46bf6070536",
+            "parentId": "92d76421a92628342e5e58a7",
+            "slotId": "mod_muzzle"
+          },
+          {
+            "_id": "c95770cecbc7738bc3756153",
+            "_tpl": "68c2a99647eb77c6310b170f",
+            "parentId": "92d76421a92628342e5e58a7",
+            "slotId": "mod_gas_block"
+          },
+          {
+            "_id": "15122efb80949567411ecc1d",
+            "_tpl": "5c6d11152e2216000f2003e7",
+            "parentId": "fbf9563b85af83124b989475",
+            "slotId": "mod_handguard"
+          },
+          {
+            "_id": "095d2b74e319f4d3445128c9",
+            "_tpl": "5b7be47f5acfc400170e2dd2",
+            "parentId": "15122efb80949567411ecc1d",
+            "slotId": "mod_mount_002"
+          },
+          {
+            "_id": "cd3b40ce438c528397fdd706",
+            "_tpl": "68bedc0365e7dcf94f0cb0fc",
+            "parentId": "095d2b74e319f4d3445128c9",
+            "slotId": "mod_tactical",
+            "upd": {
+              "Light": {
+                "IsActive": true,
+                "SelectedMode": 1
+              }
+            }
+          },
+          {
+            "_id": "1a7c05311758d4300ee4729e",
+            "_tpl": "651a8bf3a8520e48047bf708",
+            "parentId": "15122efb80949567411ecc1d",
+            "slotId": "mod_foregrip"
+          },
+          {
+            "_id": "29d7b754a4669647894cb91a",
+            "_tpl": "5fb6564947ce63734e3fa1da",
+            "parentId": "fbf9563b85af83124b989475",
+            "slotId": "mod_sight_rear",
+            "upd": {
+              "Sight": {
+                "ScopesCurrentCalibPointIndexes": [
+                  0
+                ],
+                "ScopesSelectedModes": [
+                  0
+                ],
+                "SelectedScope": 0,
+                "ScopeZoomValue": 0
+              }
+            }
+          },
+          {
+            "_id": "5fd36434e0a28bcfd8cf450a",
+            "_tpl": "5c793fc42e221600114ca25d",
+            "parentId": "858c2f6dff6a095839170410",
+            "slotId": "mod_stock_001"
+          },
+          {
+            "_id": "97d63900321c9ce605747a61",
+            "_tpl": "6985ec9fc848f05f4600f6b9",
+            "parentId": "5fd36434e0a28bcfd8cf450a",
+            "slotId": "mod_stock_003"
+          },
+          {
+            "_id": "d8326d00c0c5c4cf356abfd1",
+            "_tpl": "68c16f15efac701f800dfd36",
+            "parentId": "858c2f6dff6a095839170410",
+            "slotId": "mod_charge"
+          },
+          {
+            "_id": "13677975911e6f06285af063",
+            "_tpl": "5c0d5e4486f77478390952fe",
+            "parentId": "9421a1dc55920341c232a99d",
+            "slotId": "cartridges",
+            "location": 0,
+            "upd": {
+              "StackObjectsCount": 80
+            }
+          },
+          {
+            "_id": "fe1791e8efc2da0fbbbbbef7",
+            "_tpl": "5c0d5e4486f77478390952fe",
+            "parentId": "9421a1dc55920341c232a99d",
+            "slotId": "cartridges",
+            "location": 1,
+            "upd": {
+              "StackObjectsCount": 15
+            }
+          },
+          {
+            "_id": "e23098db0574309397abfd1b",
+            "_tpl": "5c0d5e4486f77478390952fe",
+            "parentId": "858c2f6dff6a095839170410",
+            "slotId": "patron_in_weapon",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ],
+        [
+          {
+            "_id": "2ef42eecf50230358ebc5de7",
+            "_tpl": "5bed625c0db834001c062946",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          },
+          {
+            "_id": "71b060e3303a1b2618447cea",
+            "_tpl": "5c0d5e4486f77478390952fe",
+            "parentId": "2ef42eecf50230358ebc5de7",
+            "slotId": "cartridges",
+            "location": 0,
+            "upd": {
+              "StackObjectsCount": 80
+            }
+          },
+          {
+            "_id": "ead0772c2901a5045e5b937c",
+            "_tpl": "5c0d5e4486f77478390952fe",
+            "parentId": "2ef42eecf50230358ebc5de7",
+            "slotId": "cartridges",
+            "location": 1,
+            "upd": {
+              "StackObjectsCount": 15
+            }
+          }
+        ],
+        [
+          {
+            "_id": "067a3f35e2618591c23338cd",
+            "_tpl": "5bed625c0db834001c062946",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          },
+          {
+            "_id": "8b88cb79b26406351805cac3",
+            "_tpl": "5c0d5e4486f77478390952fe",
+            "parentId": "067a3f35e2618591c23338cd",
+            "slotId": "cartridges",
+            "location": 0,
+            "upd": {
+              "StackObjectsCount": 80
+            }
+          },
+          {
+            "_id": "f0fd473b4bbb9ef36afad0f0",
+            "_tpl": "5c0d5e4486f77478390952fe",
+            "parentId": "067a3f35e2618591c23338cd",
+            "slotId": "cartridges",
+            "location": 1,
+            "upd": {
+              "StackObjectsCount": 15
+            }
+          }
+        ],
+        [
+          {
+            "_id": "1fb23192276081406e6c75e5",
+            "_tpl": "5bed625c0db834001c062946",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          },
+          {
+            "_id": "7b6aa90d013d861beb1e4b78",
+            "_tpl": "5c0d5e4486f77478390952fe",
+            "parentId": "1fb23192276081406e6c75e5",
+            "slotId": "cartridges",
+            "location": 0,
+            "upd": {
+              "StackObjectsCount": 80
+            }
+          },
+          {
+            "_id": "5188462ef47c4365827b3f79",
+            "_tpl": "5c0d5e4486f77478390952fe",
+            "parentId": "1fb23192276081406e6c75e5",
+            "slotId": "cartridges",
+            "location": 1,
+            "upd": {
+              "StackObjectsCount": 15
+            }
+          }
+        ],
+        [
+          {
+            "_id": "ef18d8f860ef312bb472158b",
+            "_tpl": "5b1fa9b25acfc40018633c01",
+            "upd": {
+              "FireMode": {
+                "FireMode": "fullauto"
+              }
+            }
+          },
+          {
+            "_id": "a79be7358bca2e776fc5080b",
+            "_tpl": "5b1fa9ea5acfc40018633c0a",
+            "parentId": "ef18d8f860ef312bb472158b",
+            "slotId": "mod_barrel"
+          },
+          {
+            "_id": "dbdd3f06321e7d64e0fe5be5",
+            "_tpl": "5a7b4960e899ef197b331a2d",
+            "parentId": "ef18d8f860ef312bb472158b",
+            "slotId": "mod_pistol_grip"
+          },
+          {
+            "_id": "cbe50be3b274903df9772fde",
+            "_tpl": "5b1faa0f5acfc40dc528aeb5",
+            "parentId": "ef18d8f860ef312bb472158b",
+            "slotId": "mod_reciever"
+          },
+          {
+            "_id": "c56f57fb47dd38e0a95ad1a6",
+            "_tpl": "5a718f958dc32e00094b97e7",
+            "parentId": "ef18d8f860ef312bb472158b",
+            "slotId": "mod_magazine"
+          },
+          {
+            "_id": "5dc9113ed7bbc72a0727d34c",
+            "_tpl": "5a7b4900e899ef197b331a2a",
+            "parentId": "ef18d8f860ef312bb472158b",
+            "slotId": "mod_tactical"
+          },
+          {
+            "_id": "2864c0a96c73b9f5f2df29b8",
+            "_tpl": "57ae0171245977343c27bfcf",
+            "parentId": "5dc9113ed7bbc72a0727d34c",
+            "slotId": "mod_scope",
+            "upd": {
+              "Sight": {
+                "ScopesCurrentCalibPointIndexes": [
+                  0
+                ],
+                "ScopesSelectedModes": [
+                  0
+                ],
+                "SelectedScope": 0,
+                "ScopeZoomValue": 0
+              }
+            }
+          },
+          {
+            "_id": "6e91fcb8365496eda8eb3a4f",
+            "_tpl": "560d657b4bdc2da74d8b4572",
+            "parentId": "5dc9113ed7bbc72a0727d34c",
+            "slotId": "mod_tactical",
+            "upd": {
+              "Light": {
+                "IsActive": false,
+                "SelectedMode": 1
+              }
+            }
+          },
+          {
+            "_id": "4b7332042d5d89750f1e0572",
+            "_tpl": "5d1c702ad7ad1a632267f429",
+            "parentId": "ef18d8f860ef312bb472158b",
+            "slotId": "mod_stock"
+          },
+          {
+            "_id": "af233e6da70945794e6a2041",
+            "_tpl": "5efb0da7a29a85116f6ea05f",
+            "parentId": "c56f57fb47dd38e0a95ad1a6",
+            "slotId": "cartridges",
+            "location": 0,
+            "upd": {
+              "StackObjectsCount": 50
+            }
+          },
+          {
+            "_id": "bb36afd2d70ec527538edaeb",
+            "_tpl": "5efb0da7a29a85116f6ea05f",
+            "parentId": "ef18d8f860ef312bb472158b",
+            "slotId": "patron_in_weapon",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ],
+        [
+          {
+            "_id": "564ca0d72ed0b213462a7b57",
+            "_tpl": "5a718f958dc32e00094b97e7",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          },
+          {
+            "_id": "bc8280d556ce937486b9020e",
+            "_tpl": "5efb0da7a29a85116f6ea05f",
+            "parentId": "564ca0d72ed0b213462a7b57",
+            "slotId": "cartridges",
+            "location": 0,
+            "upd": {
+              "StackObjectsCount": 50
+            }
+          }
+        ],
+        [
+          {
+            "_id": "d0fb149c9532dc4e3b141ad9",
+            "_tpl": "5a154d5cfcdbcb001a3b00da",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          },
+          {
+            "_id": "5c40703b2ffbee7f7f4bac49",
+            "_tpl": "657f8ec5f4c82973640b234c",
+            "parentId": "d0fb149c9532dc4e3b141ad9",
+            "slotId": "Helmet_top"
+          },
+          {
+            "_id": "a7fb61c8ebd4ce711840019d",
+            "_tpl": "657f8f10f4c82973640b2350",
+            "parentId": "d0fb149c9532dc4e3b141ad9",
+            "slotId": "Helmet_back"
+          },
+          {
+            "_id": "6c3e85172d3e934b6ea8a8a3",
+            "_tpl": "5ea058e01dbce517f324b3e2",
+            "parentId": "d0fb149c9532dc4e3b141ad9",
+            "slotId": "mod_nvg"
+          },
+          {
+            "_id": "0587a37cfa1d0f676930add1",
+            "_tpl": "5a16b8a9fcdbcb00165aa6ca",
+            "parentId": "6c3e85172d3e934b6ea8a8a3",
+            "slotId": "mod_nvg",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          },
+          {
+            "_id": "0dc4e929a1b1241059676bbe",
+            "_tpl": "689b889473ebd6871805edd6",
+            "parentId": "0587a37cfa1d0f676930add1",
+            "slotId": "mod_nvg",
+            "upd": {
+              "Togglable": {
+                "On": true
+              }
+            }
+          }
+        ],
+        [
+          {
+            "_id": "42a86e77b1a3903866695e3b",
+            "_tpl": "69c1632ca078dbb51e0e31b5"
+          }
+        ],
+        [
+          {
+            "_id": "888e078345b8ee46231c66cf",
+            "_tpl": "6570aead4d84f81fd002a033",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ],
+        [
+          {
+            "_id": "bdfce335025aadf631739325",
+            "_tpl": "69cfef0d6242b966d40803e7"
+          },
+          {
+            "_id": "38b85ef3194b0ee7f2bcdd8f",
+            "_tpl": "656faf0ca0dce000a2020f77",
+            "parentId": "bdfce335025aadf631739325",
+            "slotId": "Front_plate",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          },
+          {
+            "_id": "3c783dd8e270833f07c6e5ae",
+            "_tpl": "656faf0ca0dce000a2020f77",
+            "parentId": "bdfce335025aadf631739325",
+            "slotId": "Back_plate",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          },
+          {
+            "_id": "cce6e203277507e245b5d558",
+            "_tpl": "64afdb577bb3bfe8fe03fd1d",
+            "parentId": "bdfce335025aadf631739325",
+            "slotId": "Left_side_plate",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          },
+          {
+            "_id": "61ae4c2dc0a445d3c2d4ae07",
+            "_tpl": "64afdb577bb3bfe8fe03fd1d",
+            "parentId": "bdfce335025aadf631739325",
+            "slotId": "Right_side_plate",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          },
+          {
+            "_id": "9c3a9a56b1e082bbc4435636",
+            "_tpl": "6575dd3e9e27f4a85e081142",
+            "parentId": "bdfce335025aadf631739325",
+            "slotId": "Soft_armor_front"
+          },
+          {
+            "_id": "df5148e885c1474098879b6b",
+            "_tpl": "6575dd519e27f4a85e081146",
+            "parentId": "bdfce335025aadf631739325",
+            "slotId": "Soft_armor_back"
+          },
+          {
+            "_id": "06800c39c09e870599569e76",
+            "_tpl": "6575dd64945bf78edd04c438",
+            "parentId": "bdfce335025aadf631739325",
+            "slotId": "Soft_armor_left"
+          },
+          {
+            "_id": "0066d60874421b898d914920",
+            "_tpl": "6575dd6e9d3a0ddf660b9047",
+            "parentId": "bdfce335025aadf631739325",
+            "slotId": "soft_armor_right"
+          },
+          {
+            "_id": "d16fe6eb369965480c164bb9",
+            "_tpl": "6575dd769d3a0ddf660b904b",
+            "parentId": "bdfce335025aadf631739325",
+            "slotId": "Collar"
+          },
+          {
+            "_id": "ac99a5558ecd47a81101648e",
+            "_tpl": "6575dd800546f8b1de093df6",
+            "parentId": "bdfce335025aadf631739325",
+            "slotId": "Groin"
+          },
+          {
+            "_id": "a1cb0ed6b47444307fbbe6e5",
+            "_tpl": "6575dd94945bf78edd04c43c",
+            "parentId": "bdfce335025aadf631739325",
+            "slotId": "Groin_back"
+          }
+        ],
+        [
+          {
+            "_id": "80461f34dec70fcae130cd3b",
+            "_tpl": "69b124822c6ed131290d921f"
+          }
+        ],
+        [
+          {
+            "_id": "90e20fca95c9f5eaed57ae7b",
+            "_tpl": "617fd91e5539a84ec44ce155",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ],
+        [
+          {
+            "_id": "f8f88e6ad53de8e8816d7aa8",
+            "_tpl": "617fd91e5539a84ec44ce155",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ],
+        [
+          {
+            "_id": "051fc3edd5e8f0d672980139",
+            "_tpl": "618a431df1eb8e24b8741deb",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ],
+        [
+          {
+            "_id": "8c294d53b2f48e2a7683aaf5",
+            "_tpl": "618a431df1eb8e24b8741deb",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "weapon": "OMEGA II",
+      "model": "AS VAL MOD.4 9x39 special assault rifle",
+      "mainAmmoTpl": "5c0d688c86f77413ae3407b2",
+      "mainMagazineCount": 4,
+      "mainMagazineCapacity": 30,
+      "sidearmMagazineCount": 2,
+      "sidearmMagazineCapacity": 50,
+      "items": [
+        [
+          {
+            "_id": "193e4ba99aa97e9f1170f7cd",
+            "_tpl": "6871284e9a353bb50606f3ed",
+            "upd": {
+              "FireMode": {
+                "FireMode": "fullauto"
+              },
+              "Foldable": {
+                "Folded": false
+              }
+            }
+          },
+          {
+            "_id": "83e28d56595a5f0acdc08b8d",
+            "_tpl": "68712ce2251b8d4c6c04ec1f",
+            "parentId": "193e4ba99aa97e9f1170f7cd",
+            "slotId": "mod_muzzle"
+          },
+          {
+            "_id": "728fe3b3714720334187a187",
+            "_tpl": "68712cafa1be89347f0d817c",
+            "parentId": "83e28d56595a5f0acdc08b8d",
+            "slotId": "mod_muzzle"
+          },
+          {
+            "_id": "3dc74cbeb124f7d39a84a14c",
+            "_tpl": "57c44f4f2459772d2c627113",
+            "parentId": "193e4ba99aa97e9f1170f7cd",
+            "slotId": "mod_reciever"
+          },
+          {
+            "_id": "53fb7441c1c2b9a943e77939",
+            "_tpl": "65118f531b90b4fc77015083",
+            "parentId": "193e4ba99aa97e9f1170f7cd",
+            "slotId": "mod_magazine"
+          },
+          {
+            "_id": "51934cd8b22cf2b1529bec61",
+            "_tpl": "6878cc5bd0c26d57bf0aa37a",
+            "parentId": "193e4ba99aa97e9f1170f7cd",
+            "slotId": "mod_pistol_grip"
+          },
+          {
+            "_id": "776268abc3f53fc16a7100c2",
+            "_tpl": "6878ccf4181ac8a5b5077236",
+            "parentId": "193e4ba99aa97e9f1170f7cd",
+            "slotId": "mod_stock"
+          },
+          {
+            "_id": "a69dc7a4021e37f9491150aa",
+            "_tpl": "5d4406a8a4b9361e4f6eb8b7",
+            "parentId": "776268abc3f53fc16a7100c2",
+            "slotId": "mod_stock_000"
+          },
+          {
+            "_id": "49425177e7b1f2e1b43cca21",
+            "_tpl": "687128c4505fed5f370b1625",
+            "parentId": "193e4ba99aa97e9f1170f7cd",
+            "slotId": "mod_handguard"
+          },
+          {
+            "_id": "dcf933a341a7cecd91e5ed8c",
+            "_tpl": "6a16f3711c209e26040a5410",
+            "parentId": "49425177e7b1f2e1b43cca21",
+            "slotId": "mod_foregrip"
+          },
+          {
+            "_id": "22e84ea2f5ce05ea2691880c",
+            "_tpl": "68712b57a1be89347f0d8179",
+            "parentId": "49425177e7b1f2e1b43cca21",
+            "slotId": "mod_mount_001"
+          },
+          {
+            "_id": "38d28344bdb7154771951a3c",
+            "_tpl": "68bedc0365e7dcf94f0cb0fc",
+            "parentId": "22e84ea2f5ce05ea2691880c",
+            "slotId": "mod_tactical",
+            "upd": {
+              "Light": {
+                "IsActive": true,
+                "SelectedMode": 1
+              }
+            }
+          },
+          {
+            "_id": "6e2823f0bb26e69c6f96b476",
+            "_tpl": "68712bd4251b8d4c6c04ec19",
+            "parentId": "49425177e7b1f2e1b43cca21",
+            "slotId": "mod_mount_002"
+          },
+          {
+            "_id": "d3ae43dc620e57ba9c8dc2b5",
+            "_tpl": "618b9643526131765025ab35",
+            "parentId": "6e2823f0bb26e69c6f96b476",
+            "slotId": "mod_scope"
+          },
+          {
+            "_id": "dfc505ab230a88dd204b7b0a",
+            "_tpl": "5b3b99475acfc432ff4dcbee",
+            "parentId": "d3ae43dc620e57ba9c8dc2b5",
+            "slotId": "mod_scope",
+            "upd": {
+              "Sight": {
+                "ScopesCurrentCalibPointIndexes": [
+                  0
+                ],
+                "ScopesSelectedModes": [
+                  0
+                ],
+                "SelectedScope": 0,
+                "ScopeZoomValue": 0
+              }
+            }
+          },
+          {
+            "_id": "125a11e9c8cb8cf4fc26a788",
+            "_tpl": "618b9671d14d6d5ab879c5ea",
+            "parentId": "d3ae43dc620e57ba9c8dc2b5",
+            "slotId": "mod_mount"
+          },
+          {
+            "_id": "210711625a7dce35c063fa7b",
+            "_tpl": "5fb6564947ce63734e3fa1da",
+            "parentId": "6e2823f0bb26e69c6f96b476",
+            "slotId": "mod_sight_rear",
+            "upd": {
+              "Sight": {
+                "ScopesCurrentCalibPointIndexes": [
+                  0
+                ],
+                "ScopesSelectedModes": [
+                  0
+                ],
+                "SelectedScope": 0,
+                "ScopeZoomValue": 0
+              }
+            }
+          },
+          {
+            "_id": "742b46e515866246a1fb6181",
+            "_tpl": "68712a7d505fed5f370b1633",
+            "parentId": "49425177e7b1f2e1b43cca21",
+            "slotId": "mod_mount_003"
+          },
+          {
+            "_id": "197f1f89b2e45211f4ce9b7e",
+            "_tpl": "5fb6567747ce63734e3fa1dc",
+            "parentId": "49425177e7b1f2e1b43cca21",
+            "slotId": "mod_sight_front",
+            "upd": {
+              "Sight": {
+                "ScopesCurrentCalibPointIndexes": [
+                  0
+                ],
+                "ScopesSelectedModes": [
+                  0
+                ],
+                "SelectedScope": 0,
+                "ScopeZoomValue": 0
+              }
+            }
+          },
+          {
+            "_id": "bd9883f0a1648e76b019410f",
+            "_tpl": "5c0d688c86f77413ae3407b2",
+            "parentId": "53fb7441c1c2b9a943e77939",
+            "slotId": "cartridges",
+            "location": 0,
+            "upd": {
+              "StackObjectsCount": 30
+            }
+          },
+          {
+            "_id": "f1701c80a0cb874eaf484104",
+            "_tpl": "5c0d688c86f77413ae3407b2",
+            "parentId": "193e4ba99aa97e9f1170f7cd",
+            "slotId": "patron_in_weapon",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ],
+        [
+          {
+            "_id": "b6f7f54ecddacd43d3186c07",
+            "_tpl": "65118f531b90b4fc77015083",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          },
+          {
+            "_id": "2ca12f48507b974037b5182f",
+            "_tpl": "5c0d688c86f77413ae3407b2",
+            "parentId": "b6f7f54ecddacd43d3186c07",
+            "slotId": "cartridges",
+            "location": 0,
+            "upd": {
+              "StackObjectsCount": 30
+            }
+          }
+        ],
+        [
+          {
+            "_id": "3f3c471e87347b4595dfd704",
+            "_tpl": "65118f531b90b4fc77015083",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          },
+          {
+            "_id": "bec72ccd42a072ba677cd845",
+            "_tpl": "5c0d688c86f77413ae3407b2",
+            "parentId": "3f3c471e87347b4595dfd704",
+            "slotId": "cartridges",
+            "location": 0,
+            "upd": {
+              "StackObjectsCount": 30
+            }
+          }
+        ],
+        [
+          {
+            "_id": "ddbb7f261c2f437fbb862e45",
+            "_tpl": "65118f531b90b4fc77015083",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          },
+          {
+            "_id": "5e00de4fb9bda82c5a4b27ae",
+            "_tpl": "5c0d688c86f77413ae3407b2",
+            "parentId": "ddbb7f261c2f437fbb862e45",
+            "slotId": "cartridges",
+            "location": 0,
+            "upd": {
+              "StackObjectsCount": 30
+            }
+          }
+        ],
+        [
+          {
+            "_id": "b1b1bb8587b3171a195e5ef9",
+            "_tpl": "5b1fa9b25acfc40018633c01",
+            "upd": {
+              "FireMode": {
+                "FireMode": "fullauto"
+              }
+            }
+          },
+          {
+            "_id": "bad96806ef851699674d47fd",
+            "_tpl": "5b1fa9ea5acfc40018633c0a",
+            "parentId": "b1b1bb8587b3171a195e5ef9",
+            "slotId": "mod_barrel"
+          },
+          {
+            "_id": "ea08a222e2743b3a39d39f78",
+            "_tpl": "5a7b4960e899ef197b331a2d",
+            "parentId": "b1b1bb8587b3171a195e5ef9",
+            "slotId": "mod_pistol_grip"
+          },
+          {
+            "_id": "6bd87372d27cf1de0beabf1b",
+            "_tpl": "5b1faa0f5acfc40dc528aeb5",
+            "parentId": "b1b1bb8587b3171a195e5ef9",
+            "slotId": "mod_reciever"
+          },
+          {
+            "_id": "9e0701e33d101484153eca97",
+            "_tpl": "5a718f958dc32e00094b97e7",
+            "parentId": "b1b1bb8587b3171a195e5ef9",
+            "slotId": "mod_magazine"
+          },
+          {
+            "_id": "89d592e7832f04106ceb13bb",
+            "_tpl": "5a7b4900e899ef197b331a2a",
+            "parentId": "b1b1bb8587b3171a195e5ef9",
+            "slotId": "mod_tactical"
+          },
+          {
+            "_id": "82f55855297cefa3d96dd361",
+            "_tpl": "57ae0171245977343c27bfcf",
+            "parentId": "89d592e7832f04106ceb13bb",
+            "slotId": "mod_scope",
+            "upd": {
+              "Sight": {
+                "ScopesCurrentCalibPointIndexes": [
+                  0
+                ],
+                "ScopesSelectedModes": [
+                  0
+                ],
+                "SelectedScope": 0,
+                "ScopeZoomValue": 0
+              }
+            }
+          },
+          {
+            "_id": "478e71dfef7f26fa631bb627",
+            "_tpl": "560d657b4bdc2da74d8b4572",
+            "parentId": "89d592e7832f04106ceb13bb",
+            "slotId": "mod_tactical",
+            "upd": {
+              "Light": {
+                "IsActive": false,
+                "SelectedMode": 1
+              }
+            }
+          },
+          {
+            "_id": "2dfc558e72ac65e87a026bb6",
+            "_tpl": "5d1c702ad7ad1a632267f429",
+            "parentId": "b1b1bb8587b3171a195e5ef9",
+            "slotId": "mod_stock"
+          },
+          {
+            "_id": "3ea002aecf862a1e1ed11e47",
+            "_tpl": "5efb0da7a29a85116f6ea05f",
+            "parentId": "9e0701e33d101484153eca97",
+            "slotId": "cartridges",
+            "location": 0,
+            "upd": {
+              "StackObjectsCount": 50
+            }
+          },
+          {
+            "_id": "a22e11050a6bf271a118f6e8",
+            "_tpl": "5efb0da7a29a85116f6ea05f",
+            "parentId": "b1b1bb8587b3171a195e5ef9",
+            "slotId": "patron_in_weapon",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ],
+        [
+          {
+            "_id": "af128c80a400da83ad1a1526",
+            "_tpl": "5a718f958dc32e00094b97e7",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          },
+          {
+            "_id": "94c0318ae2c1cb04fd027de7",
+            "_tpl": "5efb0da7a29a85116f6ea05f",
+            "parentId": "af128c80a400da83ad1a1526",
+            "slotId": "cartridges",
+            "location": 0,
+            "upd": {
+              "StackObjectsCount": 50
+            }
+          }
+        ],
+        [
+          {
+            "_id": "81e3b1703e6088396a37bdac",
+            "_tpl": "5a154d5cfcdbcb001a3b00da",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          },
+          {
+            "_id": "1a051dc33f49cc0493de8fe0",
+            "_tpl": "657f8ec5f4c82973640b234c",
+            "parentId": "81e3b1703e6088396a37bdac",
+            "slotId": "Helmet_top"
+          },
+          {
+            "_id": "f0227956cefc43eca3b45d08",
+            "_tpl": "657f8f10f4c82973640b2350",
+            "parentId": "81e3b1703e6088396a37bdac",
+            "slotId": "Helmet_back"
+          },
+          {
+            "_id": "5e12fa463be79440c2191664",
+            "_tpl": "5ea058e01dbce517f324b3e2",
+            "parentId": "81e3b1703e6088396a37bdac",
+            "slotId": "mod_nvg"
+          },
+          {
+            "_id": "5c1be7b832badfe565a7bcfd",
+            "_tpl": "5a16b8a9fcdbcb00165aa6ca",
+            "parentId": "5e12fa463be79440c2191664",
+            "slotId": "mod_nvg",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          },
+          {
+            "_id": "bf7711d0dcba4ddbc7bfc10d",
+            "_tpl": "689b889473ebd6871805edd6",
+            "parentId": "5c1be7b832badfe565a7bcfd",
+            "slotId": "mod_nvg",
+            "upd": {
+              "Togglable": {
+                "On": true
+              }
+            }
+          }
+        ],
+        [
+          {
+            "_id": "dd3742093efdc76a3bfa653c",
+            "_tpl": "69c1632ca078dbb51e0e31b5"
+          }
+        ],
+        [
+          {
+            "_id": "24faf1b1bad803a840a451eb",
+            "_tpl": "6570aead4d84f81fd002a033",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ],
+        [
+          {
+            "_id": "30eb95f543fc83a5e305e689",
+            "_tpl": "69cfef0d6242b966d40803e7"
+          },
+          {
+            "_id": "1ee226f6a37712d7a1e29d74",
+            "_tpl": "656faf0ca0dce000a2020f77",
+            "parentId": "30eb95f543fc83a5e305e689",
+            "slotId": "Front_plate",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          },
+          {
+            "_id": "34da5e61f8fec8464545e1d9",
+            "_tpl": "656faf0ca0dce000a2020f77",
+            "parentId": "30eb95f543fc83a5e305e689",
+            "slotId": "Back_plate",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          },
+          {
+            "_id": "83431bdf0aaa8a3a5ef11768",
+            "_tpl": "64afdb577bb3bfe8fe03fd1d",
+            "parentId": "30eb95f543fc83a5e305e689",
+            "slotId": "Left_side_plate",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          },
+          {
+            "_id": "cb540586a3a1e0131b4d716a",
+            "_tpl": "64afdb577bb3bfe8fe03fd1d",
+            "parentId": "30eb95f543fc83a5e305e689",
+            "slotId": "Right_side_plate",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          },
+          {
+            "_id": "13622b20a725986eee08d469",
+            "_tpl": "6575dd3e9e27f4a85e081142",
+            "parentId": "30eb95f543fc83a5e305e689",
+            "slotId": "Soft_armor_front"
+          },
+          {
+            "_id": "49a4a1278c2407e1831e3f0a",
+            "_tpl": "6575dd519e27f4a85e081146",
+            "parentId": "30eb95f543fc83a5e305e689",
+            "slotId": "Soft_armor_back"
+          },
+          {
+            "_id": "35f2c1e88ad8316c681272f1",
+            "_tpl": "6575dd64945bf78edd04c438",
+            "parentId": "30eb95f543fc83a5e305e689",
+            "slotId": "Soft_armor_left"
+          },
+          {
+            "_id": "6b1eb174d79827e48118d650",
+            "_tpl": "6575dd6e9d3a0ddf660b9047",
+            "parentId": "30eb95f543fc83a5e305e689",
+            "slotId": "soft_armor_right"
+          },
+          {
+            "_id": "aea98773f74d6ce332f166d2",
+            "_tpl": "6575dd769d3a0ddf660b904b",
+            "parentId": "30eb95f543fc83a5e305e689",
+            "slotId": "Collar"
+          },
+          {
+            "_id": "d476c503fcf72084204cc0d8",
+            "_tpl": "6575dd800546f8b1de093df6",
+            "parentId": "30eb95f543fc83a5e305e689",
+            "slotId": "Groin"
+          },
+          {
+            "_id": "ccc71cb58177ff10cc12db3d",
+            "_tpl": "6575dd94945bf78edd04c43c",
+            "parentId": "30eb95f543fc83a5e305e689",
+            "slotId": "Groin_back"
+          }
+        ],
+        [
+          {
+            "_id": "a5c80da68e29644db5501a89",
+            "_tpl": "69b124822c6ed131290d921f"
+          }
+        ],
+        [
+          {
+            "_id": "e30e028cceafc29b68724526",
+            "_tpl": "617fd91e5539a84ec44ce155",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ],
+        [
+          {
+            "_id": "95d06548feedad34826512e6",
+            "_tpl": "617fd91e5539a84ec44ce155",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ],
+        [
+          {
+            "_id": "b1c70d5766f96436d35e36ba",
+            "_tpl": "618a431df1eb8e24b8741deb",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ],
+        [
+          {
+            "_id": "eea292e4bc03eacdd7f722e6",
+            "_tpl": "618a431df1eb8e24b8741deb",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "weapon": "OMEGA III",
+      "model": "Kalashnikov PKP 7.62x54R infantry machine gun",
+      "mainAmmoTpl": "5e023d48186a883be655e551",
+      "mainMagazineCount": 2,
+      "mainMagazineCapacity": 100,
+      "sidearmMagazineCount": 2,
+      "sidearmMagazineCapacity": 50,
+      "items": [
+        [
+          {
+            "_id": "5b86b0135ca560ea1fc4d413",
+            "_tpl": "64ca3d3954fc657e230529cc",
+            "upd": {
+              "FireMode": {
+                "FireMode": "fullauto"
+              }
+            }
+          },
+          {
+            "_id": "8d37797888e750a1fe5712db",
+            "_tpl": "5b30ac585acfc433000eb79c",
+            "parentId": "5b86b0135ca560ea1fc4d413",
+            "slotId": "mod_pistolgrip"
+          },
+          {
+            "_id": "2c3c9b38e6bf880603347014",
+            "_tpl": "646372518610c40fc20204e8",
+            "parentId": "5b86b0135ca560ea1fc4d413",
+            "slotId": "mod_magazine"
+          },
+          {
+            "_id": "fdeeddcde278c43d3ac30b52",
+            "_tpl": "6a182c39b913af92800d8b5d",
+            "parentId": "5b86b0135ca560ea1fc4d413",
+            "slotId": "mod_stock"
+          },
+          {
+            "_id": "55d0e8eaafb32bce1e94beda",
+            "_tpl": "5c793fb92e221644f31bfb64",
+            "parentId": "fdeeddcde278c43d3ac30b52",
+            "slotId": "mod_stock"
+          },
+          {
+            "_id": "92c7639d36b012e24fb375c7",
+            "_tpl": "6984b82c5aab442620032fe8",
+            "parentId": "55d0e8eaafb32bce1e94beda",
+            "slotId": "mod_stock_001"
+          },
+          {
+            "_id": "7f52f3fb24bdf8d9b2580596",
+            "_tpl": "646371faf2404ab67905c8e9",
+            "parentId": "5b86b0135ca560ea1fc4d413",
+            "slotId": "mod_barrel"
+          },
+          {
+            "_id": "2b9cf754647dde5e0758b8e6",
+            "_tpl": "6492ef63cfcf7c89e701abf1",
+            "parentId": "7f52f3fb24bdf8d9b2580596",
+            "slotId": "mod_muzzle"
+          },
+          {
+            "_id": "e789e99ee814eb17b1b61bbb",
+            "_tpl": "6491c6f6ef312a876705191b",
+            "parentId": "5b86b0135ca560ea1fc4d413",
+            "slotId": "mod_handguard"
+          },
+          {
+            "_id": "a7f614477072f243e3fb96fa",
+            "_tpl": "544909bb4bdc2d6f028b4577",
+            "parentId": "e789e99ee814eb17b1b61bbb",
+            "slotId": "mod_tactical_001",
+            "upd": {
+              "Light": {
+                "IsActive": true,
+                "SelectedMode": 1
+              }
+            }
+          },
+          {
+            "_id": "6c1fefe1def12c504731940e",
+            "_tpl": "5c1cd46f2e22164bef5cfedb",
+            "parentId": "e789e99ee814eb17b1b61bbb",
+            "slotId": "mod_foregrip"
+          },
+          {
+            "_id": "5aab3eca94da541062f03ceb",
+            "_tpl": "591ee00d86f774592f7b841e",
+            "parentId": "5b86b0135ca560ea1fc4d413",
+            "slotId": "mod_scope"
+          },
+          {
+            "_id": "1078691ac4137ef06910c3be",
+            "_tpl": "5c064c400db834001d23f468",
+            "parentId": "5aab3eca94da541062f03ceb",
+            "slotId": "mod_scope"
+          },
+          {
+            "_id": "fb692d8205b54d9e8588fbba",
+            "_tpl": "618b9643526131765025ab35",
+            "parentId": "1078691ac4137ef06910c3be",
+            "slotId": "mod_scope"
+          },
+          {
+            "_id": "5d484f0431fead2ce51cfbe7",
+            "_tpl": "5b3b99475acfc432ff4dcbee",
+            "parentId": "fb692d8205b54d9e8588fbba",
+            "slotId": "mod_scope",
+            "upd": {
+              "Sight": {
+                "ScopesCurrentCalibPointIndexes": [
+                  0
+                ],
+                "ScopesSelectedModes": [
+                  0
+                ],
+                "SelectedScope": 0,
+                "ScopeZoomValue": 0
+              }
+            }
+          },
+          {
+            "_id": "d9fdb9fcf71245ffaf6abef0",
+            "_tpl": "618b9671d14d6d5ab879c5ea",
+            "parentId": "fb692d8205b54d9e8588fbba",
+            "slotId": "mod_mount"
+          },
+          {
+            "_id": "734dcea7d50b2fcd432e4468",
+            "_tpl": "5e023d48186a883be655e551",
+            "parentId": "2c3c9b38e6bf880603347014",
+            "slotId": "cartridges",
+            "location": 0,
+            "upd": {
+              "StackObjectsCount": 40
+            }
+          },
+          {
+            "_id": "a483acd2093d186011959108",
+            "_tpl": "5e023d48186a883be655e551",
+            "parentId": "2c3c9b38e6bf880603347014",
+            "slotId": "cartridges",
+            "location": 1,
+            "upd": {
+              "StackObjectsCount": 40
+            }
+          },
+          {
+            "_id": "a705c9275c9b600dc2fcd76d",
+            "_tpl": "5e023d48186a883be655e551",
+            "parentId": "2c3c9b38e6bf880603347014",
+            "slotId": "cartridges",
+            "location": 2,
+            "upd": {
+              "StackObjectsCount": 20
+            }
+          },
+          {
+            "_id": "958bd43bdaa193ccffd4914a",
+            "_tpl": "5e023d48186a883be655e551",
+            "parentId": "5b86b0135ca560ea1fc4d413",
+            "slotId": "patron_in_weapon",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ],
+        [
+          {
+            "_id": "a3438b27f35960efc5cad8b1",
+            "_tpl": "646372518610c40fc20204e8",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          },
+          {
+            "_id": "278a537645d28d7ea5415135",
+            "_tpl": "5e023d48186a883be655e551",
+            "parentId": "a3438b27f35960efc5cad8b1",
+            "slotId": "cartridges",
+            "location": 0,
+            "upd": {
+              "StackObjectsCount": 40
+            }
+          },
+          {
+            "_id": "2928e398fe95ae41e9cb7375",
+            "_tpl": "5e023d48186a883be655e551",
+            "parentId": "a3438b27f35960efc5cad8b1",
+            "slotId": "cartridges",
+            "location": 1,
+            "upd": {
+              "StackObjectsCount": 40
+            }
+          },
+          {
+            "_id": "984e9af040b1b3da6cbc6770",
+            "_tpl": "5e023d48186a883be655e551",
+            "parentId": "a3438b27f35960efc5cad8b1",
+            "slotId": "cartridges",
+            "location": 2,
+            "upd": {
+              "StackObjectsCount": 20
+            }
+          }
+        ],
+        [
+          {
+            "_id": "56dc1e8b1f857f27890cd2f7",
+            "_tpl": "5b1fa9b25acfc40018633c01",
+            "upd": {
+              "FireMode": {
+                "FireMode": "fullauto"
+              }
+            }
+          },
+          {
+            "_id": "573db68bbe0a394e1f7ce67d",
+            "_tpl": "5b1fa9ea5acfc40018633c0a",
+            "parentId": "56dc1e8b1f857f27890cd2f7",
+            "slotId": "mod_barrel"
+          },
+          {
+            "_id": "816e819e6494972271198ca1",
+            "_tpl": "5a7b4960e899ef197b331a2d",
+            "parentId": "56dc1e8b1f857f27890cd2f7",
+            "slotId": "mod_pistol_grip"
+          },
+          {
+            "_id": "2b02d39fe917655cebba4464",
+            "_tpl": "5b1faa0f5acfc40dc528aeb5",
+            "parentId": "56dc1e8b1f857f27890cd2f7",
+            "slotId": "mod_reciever"
+          },
+          {
+            "_id": "765db0178383be76d2608fb4",
+            "_tpl": "5a718f958dc32e00094b97e7",
+            "parentId": "56dc1e8b1f857f27890cd2f7",
+            "slotId": "mod_magazine"
+          },
+          {
+            "_id": "d279d6dba34c3457a1644f61",
+            "_tpl": "5a7b4900e899ef197b331a2a",
+            "parentId": "56dc1e8b1f857f27890cd2f7",
+            "slotId": "mod_tactical"
+          },
+          {
+            "_id": "40efe169619b374df67c20ef",
+            "_tpl": "57ae0171245977343c27bfcf",
+            "parentId": "d279d6dba34c3457a1644f61",
+            "slotId": "mod_scope",
+            "upd": {
+              "Sight": {
+                "ScopesCurrentCalibPointIndexes": [
+                  0
+                ],
+                "ScopesSelectedModes": [
+                  0
+                ],
+                "SelectedScope": 0,
+                "ScopeZoomValue": 0
+              }
+            }
+          },
+          {
+            "_id": "9ac87215c6e2a015a47377e8",
+            "_tpl": "560d657b4bdc2da74d8b4572",
+            "parentId": "d279d6dba34c3457a1644f61",
+            "slotId": "mod_tactical",
+            "upd": {
+              "Light": {
+                "IsActive": false,
+                "SelectedMode": 1
+              }
+            }
+          },
+          {
+            "_id": "b9a866688c703b13e6d9fb60",
+            "_tpl": "5d1c702ad7ad1a632267f429",
+            "parentId": "56dc1e8b1f857f27890cd2f7",
+            "slotId": "mod_stock"
+          },
+          {
+            "_id": "9575f8b8ecad6a9a7247ab50",
+            "_tpl": "5efb0da7a29a85116f6ea05f",
+            "parentId": "765db0178383be76d2608fb4",
+            "slotId": "cartridges",
+            "location": 0,
+            "upd": {
+              "StackObjectsCount": 50
+            }
+          },
+          {
+            "_id": "d0acfce15e6f90913eeb785f",
+            "_tpl": "5efb0da7a29a85116f6ea05f",
+            "parentId": "56dc1e8b1f857f27890cd2f7",
+            "slotId": "patron_in_weapon",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ],
+        [
+          {
+            "_id": "a530d9958a7913ce33ae6ffa",
+            "_tpl": "5a718f958dc32e00094b97e7",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          },
+          {
+            "_id": "ea6f1c9d57ce4e7905406412",
+            "_tpl": "5efb0da7a29a85116f6ea05f",
+            "parentId": "a530d9958a7913ce33ae6ffa",
+            "slotId": "cartridges",
+            "location": 0,
+            "upd": {
+              "StackObjectsCount": 50
+            }
+          }
+        ],
+        [
+          {
+            "_id": "318266b7d761724e167e16e3",
+            "_tpl": "5a154d5cfcdbcb001a3b00da",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          },
+          {
+            "_id": "f781222ca354eba7c8ab206f",
+            "_tpl": "657f8ec5f4c82973640b234c",
+            "parentId": "318266b7d761724e167e16e3",
+            "slotId": "Helmet_top"
+          },
+          {
+            "_id": "7f2706b8f92872d9265b3b60",
+            "_tpl": "657f8f10f4c82973640b2350",
+            "parentId": "318266b7d761724e167e16e3",
+            "slotId": "Helmet_back"
+          },
+          {
+            "_id": "6c6e349dfa171c184d4f810a",
+            "_tpl": "5ea058e01dbce517f324b3e2",
+            "parentId": "318266b7d761724e167e16e3",
+            "slotId": "mod_nvg"
+          },
+          {
+            "_id": "badded0a3c1989f566f79a12",
+            "_tpl": "5a16b8a9fcdbcb00165aa6ca",
+            "parentId": "6c6e349dfa171c184d4f810a",
+            "slotId": "mod_nvg",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          },
+          {
+            "_id": "71e2840bfb9f064634bcc4e9",
+            "_tpl": "689b889473ebd6871805edd6",
+            "parentId": "badded0a3c1989f566f79a12",
+            "slotId": "mod_nvg",
+            "upd": {
+              "Togglable": {
+                "On": true
+              }
+            }
+          }
+        ],
+        [
+          {
+            "_id": "4a5110b501b6ebd56ad0636e",
+            "_tpl": "69c1632ca078dbb51e0e31b5"
+          }
+        ],
+        [
+          {
+            "_id": "1e4daf63686d203ec14f537e",
+            "_tpl": "6570aead4d84f81fd002a033",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ],
+        [
+          {
+            "_id": "b5da672de157b3e8103ade7c",
+            "_tpl": "69cfef0d6242b966d40803e7"
+          },
+          {
+            "_id": "cec66fc0126783f2ee40a4fe",
+            "_tpl": "656faf0ca0dce000a2020f77",
+            "parentId": "b5da672de157b3e8103ade7c",
+            "slotId": "Front_plate",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          },
+          {
+            "_id": "1f3dc59513c13cf7ea67a78b",
+            "_tpl": "656faf0ca0dce000a2020f77",
+            "parentId": "b5da672de157b3e8103ade7c",
+            "slotId": "Back_plate",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          },
+          {
+            "_id": "5736a151b927c907cf3eedec",
+            "_tpl": "64afdb577bb3bfe8fe03fd1d",
+            "parentId": "b5da672de157b3e8103ade7c",
+            "slotId": "Left_side_plate",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          },
+          {
+            "_id": "ee69d6da56230c0e3e3ad883",
+            "_tpl": "64afdb577bb3bfe8fe03fd1d",
+            "parentId": "b5da672de157b3e8103ade7c",
+            "slotId": "Right_side_plate",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          },
+          {
+            "_id": "9e6ce3241e1d6855249a3092",
+            "_tpl": "6575dd3e9e27f4a85e081142",
+            "parentId": "b5da672de157b3e8103ade7c",
+            "slotId": "Soft_armor_front"
+          },
+          {
+            "_id": "cfa609b64a09959929a197d7",
+            "_tpl": "6575dd519e27f4a85e081146",
+            "parentId": "b5da672de157b3e8103ade7c",
+            "slotId": "Soft_armor_back"
+          },
+          {
+            "_id": "984f8026e361951d4eeb27ab",
+            "_tpl": "6575dd64945bf78edd04c438",
+            "parentId": "b5da672de157b3e8103ade7c",
+            "slotId": "Soft_armor_left"
+          },
+          {
+            "_id": "6b24518c035213e71ca04b84",
+            "_tpl": "6575dd6e9d3a0ddf660b9047",
+            "parentId": "b5da672de157b3e8103ade7c",
+            "slotId": "soft_armor_right"
+          },
+          {
+            "_id": "6ee882747ec2f13628c8a8a6",
+            "_tpl": "6575dd769d3a0ddf660b904b",
+            "parentId": "b5da672de157b3e8103ade7c",
+            "slotId": "Collar"
+          },
+          {
+            "_id": "b7e3935729277295bc675218",
+            "_tpl": "6575dd800546f8b1de093df6",
+            "parentId": "b5da672de157b3e8103ade7c",
+            "slotId": "Groin"
+          },
+          {
+            "_id": "ec8c8c113e662379d7a1f0fa",
+            "_tpl": "6575dd94945bf78edd04c43c",
+            "parentId": "b5da672de157b3e8103ade7c",
+            "slotId": "Groin_back"
+          }
+        ],
+        [
+          {
+            "_id": "3705e204f1ec3513f6a4de9f",
+            "_tpl": "69b124822c6ed131290d921f"
+          }
+        ],
+        [
+          {
+            "_id": "e1017c016e7411086a88c7c0",
+            "_tpl": "617fd91e5539a84ec44ce155",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ],
+        [
+          {
+            "_id": "b4b9d8182118d72b6bf5d46b",
+            "_tpl": "617fd91e5539a84ec44ce155",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ],
+        [
+          {
+            "_id": "56a4ccb023a8cf3826cdf781",
+            "_tpl": "618a431df1eb8e24b8741deb",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ],
+        [
+          {
+            "_id": "6ae4a786a243a572259b6310",
+            "_tpl": "618a431df1eb8e24b8741deb",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "weapon": "OMEGA IV",
+      "model": "Radian Weapons Model 1 FA 5.56x45 assault rifle",
+      "mainAmmoTpl": "601949593ae8f707c4608daa",
+      "mainMagazineCount": 4,
+      "mainMagazineCapacity": 60,
+      "sidearmMagazineCount": 2,
+      "sidearmMagazineCapacity": 50,
+      "items": [
+        [
+          {
+            "_id": "b4927d78b00238374d5758cc",
+            "_tpl": "6895bb82c4519957df062f82",
+            "upd": {
+              "FireMode": {
+                "FireMode": "fullauto"
+              }
+            }
+          },
+          {
+            "_id": "6d31f19168f2424c46e2e227",
+            "_tpl": "5b07db875acfc40dc528a5f6",
+            "parentId": "b4927d78b00238374d5758cc",
+            "slotId": "mod_pistol_grip"
+          },
+          {
+            "_id": "886283ad92be1fec97fa0f97",
+            "_tpl": "59c1383d86f774290a37e0ca",
+            "parentId": "b4927d78b00238374d5758cc",
+            "slotId": "mod_magazine"
+          },
+          {
+            "_id": "fcbf6505bb4dc77c684df2d7",
+            "_tpl": "63f5ed14534b2c3d5479a677",
+            "parentId": "b4927d78b00238374d5758cc",
+            "slotId": "mod_reciever"
+          },
+          {
+            "_id": "ac4a1c7563301704742bed96",
+            "_tpl": "618b9643526131765025ab35",
+            "parentId": "fcbf6505bb4dc77c684df2d7",
+            "slotId": "mod_scope"
+          },
+          {
+            "_id": "04e35793cb694c89ad79bf4f",
+            "_tpl": "5b3b99475acfc432ff4dcbee",
+            "parentId": "ac4a1c7563301704742bed96",
+            "slotId": "mod_scope",
+            "upd": {
+              "Sight": {
+                "ScopesCurrentCalibPointIndexes": [
+                  0
+                ],
+                "ScopesSelectedModes": [
+                  0
+                ],
+                "SelectedScope": 0,
+                "ScopeZoomValue": 0
+              }
+            }
+          },
+          {
+            "_id": "bb86832bee866cf0419562eb",
+            "_tpl": "618b9671d14d6d5ab879c5ea",
+            "parentId": "ac4a1c7563301704742bed96",
+            "slotId": "mod_mount"
+          },
+          {
+            "_id": "4657caa214e8da75329ee2a7",
+            "_tpl": "63d3d44a2a49307baf09386d",
+            "parentId": "fcbf6505bb4dc77c684df2d7",
+            "slotId": "mod_barrel"
+          },
+          {
+            "_id": "1e2f803a6c54578b0baaac65",
+            "_tpl": "68c294b9eb59c46bf6070536",
+            "parentId": "4657caa214e8da75329ee2a7",
+            "slotId": "mod_muzzle"
+          },
+          {
+            "_id": "2bccb9be6bd50835fcd27722",
+            "_tpl": "63d3ce281fe77d0f2801859e",
+            "parentId": "4657caa214e8da75329ee2a7",
+            "slotId": "mod_gas_block"
+          },
+          {
+            "_id": "25e972feb061debbb057520d",
+            "_tpl": "68a5dc0c2cd64a8b58023b87",
+            "parentId": "fcbf6505bb4dc77c684df2d7",
+            "slotId": "mod_handguard"
+          },
+          {
+            "_id": "306b6d5220ed837bba6b8fc1",
+            "_tpl": "68a6fbb07279296357007ce2",
+            "parentId": "25e972feb061debbb057520d",
+            "slotId": "mod_handguard"
+          },
+          {
+            "_id": "e1f9bdb7461cbfae843c2826",
+            "_tpl": "68a6e8fd4ac5b037cb0e9b86",
+            "parentId": "306b6d5220ed837bba6b8fc1",
+            "slotId": "mod_mount_000"
+          },
+          {
+            "_id": "9929b5774cc24429aadb6864",
+            "_tpl": "5b7be47f5acfc400170e2dd2",
+            "parentId": "e1f9bdb7461cbfae843c2826",
+            "slotId": "mod_mount"
+          },
+          {
+            "_id": "03582ba92bad7f036178c0f1",
+            "_tpl": "68bedc0365e7dcf94f0cb0fc",
+            "parentId": "9929b5774cc24429aadb6864",
+            "slotId": "mod_tactical",
+            "upd": {
+              "Light": {
+                "IsActive": true,
+                "SelectedMode": 1
+              }
+            }
+          },
+          {
+            "_id": "40a72a357713f8f22806aa1b",
+            "_tpl": "665d5d9e338229cfd6078da1",
+            "parentId": "306b6d5220ed837bba6b8fc1",
+            "slotId": "mod_foregrip"
+          },
+          {
+            "_id": "d7a1d57589efc904bfc84c82",
+            "_tpl": "5fb6564947ce63734e3fa1da",
+            "parentId": "fcbf6505bb4dc77c684df2d7",
+            "slotId": "mod_sight_rear",
+            "upd": {
+              "Sight": {
+                "ScopesCurrentCalibPointIndexes": [
+                  0
+                ],
+                "ScopesSelectedModes": [
+                  0
+                ],
+                "SelectedScope": 0,
+                "ScopeZoomValue": 0
+              }
+            }
+          },
+          {
+            "_id": "56a661f35498086c7631ea83",
+            "_tpl": "5a33ca0fc4a282000d72292f",
+            "parentId": "b4927d78b00238374d5758cc",
+            "slotId": "mod_stock"
+          },
+          {
+            "_id": "964d3903ca8dc9d27cc15105",
+            "_tpl": "5d44069ca4b9361ebd26fc37",
+            "parentId": "56a661f35498086c7631ea83",
+            "slotId": "mod_stock"
+          },
+          {
+            "_id": "8a658b1a45b940a4cfe267b4",
+            "_tpl": "6895bf08e2d16810ba0bf43e",
+            "parentId": "b4927d78b00238374d5758cc",
+            "slotId": "mod_charge"
+          },
+          {
+            "_id": "b7233463194f94d279fa56d6",
+            "_tpl": "601949593ae8f707c4608daa",
+            "parentId": "886283ad92be1fec97fa0f97",
+            "slotId": "cartridges",
+            "location": 0,
+            "upd": {
+              "StackObjectsCount": 60
+            }
+          },
+          {
+            "_id": "c821787179551ced8cea2ccb",
+            "_tpl": "601949593ae8f707c4608daa",
+            "parentId": "b4927d78b00238374d5758cc",
+            "slotId": "patron_in_weapon",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ],
+        [
+          {
+            "_id": "49a06cca64b8d43496ccecc3",
+            "_tpl": "59c1383d86f774290a37e0ca",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          },
+          {
+            "_id": "bdaecda934ad89918479e38e",
+            "_tpl": "601949593ae8f707c4608daa",
+            "parentId": "49a06cca64b8d43496ccecc3",
+            "slotId": "cartridges",
+            "location": 0,
+            "upd": {
+              "StackObjectsCount": 60
+            }
+          }
+        ],
+        [
+          {
+            "_id": "73f1be5892331c4b1f390a73",
+            "_tpl": "59c1383d86f774290a37e0ca",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          },
+          {
+            "_id": "5448d9f9aa74d7c77a6ab942",
+            "_tpl": "601949593ae8f707c4608daa",
+            "parentId": "73f1be5892331c4b1f390a73",
+            "slotId": "cartridges",
+            "location": 0,
+            "upd": {
+              "StackObjectsCount": 60
+            }
+          }
+        ],
+        [
+          {
+            "_id": "43f321e0124fab52e3d86aff",
+            "_tpl": "59c1383d86f774290a37e0ca",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          },
+          {
+            "_id": "ede726a6494b49528daa41a3",
+            "_tpl": "601949593ae8f707c4608daa",
+            "parentId": "43f321e0124fab52e3d86aff",
+            "slotId": "cartridges",
+            "location": 0,
+            "upd": {
+              "StackObjectsCount": 60
+            }
+          }
+        ],
+        [
+          {
+            "_id": "4e20581d2eb00bb0047e6ba7",
+            "_tpl": "5b1fa9b25acfc40018633c01",
+            "upd": {
+              "FireMode": {
+                "FireMode": "fullauto"
+              }
+            }
+          },
+          {
+            "_id": "5e964a34d8fadc7c23d75e82",
+            "_tpl": "5b1fa9ea5acfc40018633c0a",
+            "parentId": "4e20581d2eb00bb0047e6ba7",
+            "slotId": "mod_barrel"
+          },
+          {
+            "_id": "2c1c6b035c455550b6e2700d",
+            "_tpl": "5a7b4960e899ef197b331a2d",
+            "parentId": "4e20581d2eb00bb0047e6ba7",
+            "slotId": "mod_pistol_grip"
+          },
+          {
+            "_id": "55a0ffec6684051323ff380d",
+            "_tpl": "5b1faa0f5acfc40dc528aeb5",
+            "parentId": "4e20581d2eb00bb0047e6ba7",
+            "slotId": "mod_reciever"
+          },
+          {
+            "_id": "900d373457b87aa6b7639538",
+            "_tpl": "5a718f958dc32e00094b97e7",
+            "parentId": "4e20581d2eb00bb0047e6ba7",
+            "slotId": "mod_magazine"
+          },
+          {
+            "_id": "fbff44b6986fb34a1edd62a0",
+            "_tpl": "5a7b4900e899ef197b331a2a",
+            "parentId": "4e20581d2eb00bb0047e6ba7",
+            "slotId": "mod_tactical"
+          },
+          {
+            "_id": "f2d3d031f28d9d49788fb1d7",
+            "_tpl": "57ae0171245977343c27bfcf",
+            "parentId": "fbff44b6986fb34a1edd62a0",
+            "slotId": "mod_scope",
+            "upd": {
+              "Sight": {
+                "ScopesCurrentCalibPointIndexes": [
+                  0
+                ],
+                "ScopesSelectedModes": [
+                  0
+                ],
+                "SelectedScope": 0,
+                "ScopeZoomValue": 0
+              }
+            }
+          },
+          {
+            "_id": "2905ec679d770b53b4fa3741",
+            "_tpl": "560d657b4bdc2da74d8b4572",
+            "parentId": "fbff44b6986fb34a1edd62a0",
+            "slotId": "mod_tactical",
+            "upd": {
+              "Light": {
+                "IsActive": false,
+                "SelectedMode": 1
+              }
+            }
+          },
+          {
+            "_id": "843930cea00ce001d643f4ba",
+            "_tpl": "5d1c702ad7ad1a632267f429",
+            "parentId": "4e20581d2eb00bb0047e6ba7",
+            "slotId": "mod_stock"
+          },
+          {
+            "_id": "dac1fa63b0bee9772cebe4cc",
+            "_tpl": "5efb0da7a29a85116f6ea05f",
+            "parentId": "900d373457b87aa6b7639538",
+            "slotId": "cartridges",
+            "location": 0,
+            "upd": {
+              "StackObjectsCount": 50
+            }
+          },
+          {
+            "_id": "72bc62dff0c7e7c076022910",
+            "_tpl": "5efb0da7a29a85116f6ea05f",
+            "parentId": "4e20581d2eb00bb0047e6ba7",
+            "slotId": "patron_in_weapon",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ],
+        [
+          {
+            "_id": "56149708c6ae044c80466344",
+            "_tpl": "5a718f958dc32e00094b97e7",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          },
+          {
+            "_id": "c13ac4d7cbbd7cf392d4bb28",
+            "_tpl": "5efb0da7a29a85116f6ea05f",
+            "parentId": "56149708c6ae044c80466344",
+            "slotId": "cartridges",
+            "location": 0,
+            "upd": {
+              "StackObjectsCount": 50
+            }
+          }
+        ],
+        [
+          {
+            "_id": "711dc5365198287e0fb0716c",
+            "_tpl": "5a154d5cfcdbcb001a3b00da",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          },
+          {
+            "_id": "da393b094b3e0112e27d7c52",
+            "_tpl": "657f8ec5f4c82973640b234c",
+            "parentId": "711dc5365198287e0fb0716c",
+            "slotId": "Helmet_top"
+          },
+          {
+            "_id": "7e6d4d3a79f2f7f0709ac5cf",
+            "_tpl": "657f8f10f4c82973640b2350",
+            "parentId": "711dc5365198287e0fb0716c",
+            "slotId": "Helmet_back"
+          },
+          {
+            "_id": "4d1cf0c5cdd9768fc9d7fc12",
+            "_tpl": "5ea058e01dbce517f324b3e2",
+            "parentId": "711dc5365198287e0fb0716c",
+            "slotId": "mod_nvg"
+          },
+          {
+            "_id": "8e632e118d05f0783808584d",
+            "_tpl": "5a16b8a9fcdbcb00165aa6ca",
+            "parentId": "4d1cf0c5cdd9768fc9d7fc12",
+            "slotId": "mod_nvg",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          },
+          {
+            "_id": "a6f8e1a7f8c5ca4df665f567",
+            "_tpl": "689b889473ebd6871805edd6",
+            "parentId": "8e632e118d05f0783808584d",
+            "slotId": "mod_nvg",
+            "upd": {
+              "Togglable": {
+                "On": true
+              }
+            }
+          }
+        ],
+        [
+          {
+            "_id": "b1825d1f37c1d7bb87118ca0",
+            "_tpl": "69c1632ca078dbb51e0e31b5"
+          }
+        ],
+        [
+          {
+            "_id": "dfae353010e6cbc4c8d3c0eb",
+            "_tpl": "6570aead4d84f81fd002a033",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ],
+        [
+          {
+            "_id": "87f16429bdb923bda09076c5",
+            "_tpl": "69cfef0d6242b966d40803e7"
+          },
+          {
+            "_id": "97aa6d2bd11f5f924052d4d0",
+            "_tpl": "656faf0ca0dce000a2020f77",
+            "parentId": "87f16429bdb923bda09076c5",
+            "slotId": "Front_plate",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          },
+          {
+            "_id": "dbb07fe0db0b9867c244b978",
+            "_tpl": "656faf0ca0dce000a2020f77",
+            "parentId": "87f16429bdb923bda09076c5",
+            "slotId": "Back_plate",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          },
+          {
+            "_id": "c1fb75b768f95d15ebd78c01",
+            "_tpl": "64afdb577bb3bfe8fe03fd1d",
+            "parentId": "87f16429bdb923bda09076c5",
+            "slotId": "Left_side_plate",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          },
+          {
+            "_id": "98a8ebe62efc659d0030cb8c",
+            "_tpl": "64afdb577bb3bfe8fe03fd1d",
+            "parentId": "87f16429bdb923bda09076c5",
+            "slotId": "Right_side_plate",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          },
+          {
+            "_id": "f4409c9c1fddf70b9e99c897",
+            "_tpl": "6575dd3e9e27f4a85e081142",
+            "parentId": "87f16429bdb923bda09076c5",
+            "slotId": "Soft_armor_front"
+          },
+          {
+            "_id": "b81b4ab53b083cd8dd55ed78",
+            "_tpl": "6575dd519e27f4a85e081146",
+            "parentId": "87f16429bdb923bda09076c5",
+            "slotId": "Soft_armor_back"
+          },
+          {
+            "_id": "bf97c4ec0094419fc7141e86",
+            "_tpl": "6575dd64945bf78edd04c438",
+            "parentId": "87f16429bdb923bda09076c5",
+            "slotId": "Soft_armor_left"
+          },
+          {
+            "_id": "4ebb8180689dd60a63bdeade",
+            "_tpl": "6575dd6e9d3a0ddf660b9047",
+            "parentId": "87f16429bdb923bda09076c5",
+            "slotId": "soft_armor_right"
+          },
+          {
+            "_id": "12b25db7c58c0b2dc6033d40",
+            "_tpl": "6575dd769d3a0ddf660b904b",
+            "parentId": "87f16429bdb923bda09076c5",
+            "slotId": "Collar"
+          },
+          {
+            "_id": "2ce1f6e7a17382d0c0a99695",
+            "_tpl": "6575dd800546f8b1de093df6",
+            "parentId": "87f16429bdb923bda09076c5",
+            "slotId": "Groin"
+          },
+          {
+            "_id": "9950672f066250e1a7c3482d",
+            "_tpl": "6575dd94945bf78edd04c43c",
+            "parentId": "87f16429bdb923bda09076c5",
+            "slotId": "Groin_back"
+          }
+        ],
+        [
+          {
+            "_id": "fc6f149eb4bad20cf096768e",
+            "_tpl": "69b124822c6ed131290d921f"
+          }
+        ],
+        [
+          {
+            "_id": "49f3bb619b57285739eea0e5",
+            "_tpl": "617fd91e5539a84ec44ce155",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ],
+        [
+          {
+            "_id": "13dddf7537f0ae5077ad07d5",
+            "_tpl": "617fd91e5539a84ec44ce155",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ],
+        [
+          {
+            "_id": "6d585517c07ee7efe59fd37c",
+            "_tpl": "618a431df1eb8e24b8741deb",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ],
+        [
+          {
+            "_id": "b67099693e0b88270c2d0241",
+            "_tpl": "618a431df1eb8e24b8741deb",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "weapon": "OMEGA V",
+      "model": "Desert Tech MDR 7.62x51 assault rifle",
+      "mainAmmoTpl": "5efb0c1bd79ff02a1f5e68d9",
+      "mainMagazineCount": 4,
+      "mainMagazineCapacity": 50,
+      "sidearmMagazineCount": 2,
+      "sidearmMagazineCapacity": 50,
+      "items": [
+        [
+          {
+            "_id": "a292f0b47ecb1079313167d3",
+            "_tpl": "5dcbd56fdbd3d91b3e5468d5",
+            "upd": {
+              "FireMode": {
+                "FireMode": "fullauto"
+              }
+            }
+          },
+          {
+            "_id": "49d056cc388219809d04a29b",
+            "_tpl": "5dcbd6dddbd3d91b3e5468de",
+            "parentId": "a292f0b47ecb1079313167d3",
+            "slotId": "mod_pistol_grip"
+          },
+          {
+            "_id": "ed2abe60773c5e3e90f61783",
+            "_tpl": "6761770e48fa5c377e06fc3c",
+            "parentId": "a292f0b47ecb1079313167d3",
+            "slotId": "mod_magazine"
+          },
+          {
+            "_id": "ef81791d391cb2e029d4232e",
+            "_tpl": "680f5953b93ecb502102816a",
+            "parentId": "a292f0b47ecb1079313167d3",
+            "slotId": "mod_handguard"
+          },
+          {
+            "_id": "3a274f736a238fb8bfda2332",
+            "_tpl": "651a8bf3a8520e48047bf708",
+            "parentId": "ef81791d391cb2e029d4232e",
+            "slotId": "mod_mount_000"
+          },
+          {
+            "_id": "68d62cfa895502cdf3e79c6d",
+            "_tpl": "6269220d70b6c02e665f2635",
+            "parentId": "ef81791d391cb2e029d4232e",
+            "slotId": "mod_mount_002"
+          },
+          {
+            "_id": "d12a20f8743ce1d3efb1d62a",
+            "_tpl": "544909bb4bdc2d6f028b4577",
+            "parentId": "68d62cfa895502cdf3e79c6d",
+            "slotId": "mod_tactical",
+            "upd": {
+              "Light": {
+                "IsActive": true,
+                "SelectedMode": 1
+              }
+            }
+          },
+          {
+            "_id": "6dee1f8b622144028b0f19dc",
+            "_tpl": "5fb6567747ce63734e3fa1dc",
+            "parentId": "ef81791d391cb2e029d4232e",
+            "slotId": "mod_sight_front",
+            "upd": {
+              "Sight": {
+                "ScopesCurrentCalibPointIndexes": [
+                  0
+                ],
+                "ScopesSelectedModes": [
+                  0
+                ],
+                "SelectedScope": 0,
+                "ScopeZoomValue": 0
+              }
+            }
+          },
+          {
+            "_id": "7f2616ad9deb501dc9f97802",
+            "_tpl": "680f6d9a4d7624d36e06527b",
+            "parentId": "ef81791d391cb2e029d4232e",
+            "slotId": "mod_bipod"
+          },
+          {
+            "_id": "32bb4c380fba2bb24230dbf2",
+            "_tpl": "5dcbe9431e1f4616d354987e",
+            "parentId": "a292f0b47ecb1079313167d3",
+            "slotId": "mod_barrel"
+          },
+          {
+            "_id": "d8255136158d1c0037af28f9",
+            "_tpl": "6a158e63060f61ca2c03e096",
+            "parentId": "32bb4c380fba2bb24230dbf2",
+            "slotId": "mod_muzzle"
+          },
+          {
+            "_id": "fd0952b011e0726c9973dc7b",
+            "_tpl": "6a158e4abf497aade10030e0",
+            "parentId": "d8255136158d1c0037af28f9",
+            "slotId": "mod_muzzle"
+          },
+          {
+            "_id": "a37046344c56d20d1afedefe",
+            "_tpl": "618b9643526131765025ab35",
+            "parentId": "a292f0b47ecb1079313167d3",
+            "slotId": "mod_scope"
+          },
+          {
+            "_id": "e9c8a4d797ab51edbca3af9c",
+            "_tpl": "5b3b99475acfc432ff4dcbee",
+            "parentId": "a37046344c56d20d1afedefe",
+            "slotId": "mod_scope",
+            "upd": {
+              "Sight": {
+                "ScopesCurrentCalibPointIndexes": [
+                  0
+                ],
+                "ScopesSelectedModes": [
+                  0
+                ],
+                "SelectedScope": 0,
+                "ScopeZoomValue": 0
+              }
+            }
+          },
+          {
+            "_id": "20df03e1d6dcd3d246247ad8",
+            "_tpl": "618b9671d14d6d5ab879c5ea",
+            "parentId": "a37046344c56d20d1afedefe",
+            "slotId": "mod_mount"
+          },
+          {
+            "_id": "3aab604472f12c7b5370c588",
+            "_tpl": "5fb6564947ce63734e3fa1da",
+            "parentId": "a292f0b47ecb1079313167d3",
+            "slotId": "mod_sight_rear",
+            "upd": {
+              "Sight": {
+                "ScopesCurrentCalibPointIndexes": [
+                  0
+                ],
+                "ScopesSelectedModes": [
+                  0
+                ],
+                "SelectedScope": 0,
+                "ScopeZoomValue": 0
+              }
+            }
+          },
+          {
+            "_id": "051a4ee81bcc99369aa2189f",
+            "_tpl": "5efb0c1bd79ff02a1f5e68d9",
+            "parentId": "ed2abe60773c5e3e90f61783",
+            "slotId": "cartridges",
+            "location": 0,
+            "upd": {
+              "StackObjectsCount": 50
+            }
+          },
+          {
+            "_id": "7660c92b540d5699f9750c84",
+            "_tpl": "5efb0c1bd79ff02a1f5e68d9",
+            "parentId": "a292f0b47ecb1079313167d3",
+            "slotId": "patron_in_weapon",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ],
+        [
+          {
+            "_id": "c2f10988a0293241886c730a",
+            "_tpl": "6761770e48fa5c377e06fc3c",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          },
+          {
+            "_id": "ba102160d6d3cf3cce90d881",
+            "_tpl": "5efb0c1bd79ff02a1f5e68d9",
+            "parentId": "c2f10988a0293241886c730a",
+            "slotId": "cartridges",
+            "location": 0,
+            "upd": {
+              "StackObjectsCount": 50
+            }
+          }
+        ],
+        [
+          {
+            "_id": "cda2f7993f17a3fe3bca9384",
+            "_tpl": "6761770e48fa5c377e06fc3c",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          },
+          {
+            "_id": "5f5a0f365d4fadbd8d43d473",
+            "_tpl": "5efb0c1bd79ff02a1f5e68d9",
+            "parentId": "cda2f7993f17a3fe3bca9384",
+            "slotId": "cartridges",
+            "location": 0,
+            "upd": {
+              "StackObjectsCount": 50
+            }
+          }
+        ],
+        [
+          {
+            "_id": "6c66693c0e407133ba6cb4b2",
+            "_tpl": "6761770e48fa5c377e06fc3c",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          },
+          {
+            "_id": "4b5628eda746249dea9a97a9",
+            "_tpl": "5efb0c1bd79ff02a1f5e68d9",
+            "parentId": "6c66693c0e407133ba6cb4b2",
+            "slotId": "cartridges",
+            "location": 0,
+            "upd": {
+              "StackObjectsCount": 50
+            }
+          }
+        ],
+        [
+          {
+            "_id": "9368d7df757e65074b08d086",
+            "_tpl": "5b1fa9b25acfc40018633c01",
+            "upd": {
+              "FireMode": {
+                "FireMode": "fullauto"
+              }
+            }
+          },
+          {
+            "_id": "2883e8be0f15907555198c2c",
+            "_tpl": "5b1fa9ea5acfc40018633c0a",
+            "parentId": "9368d7df757e65074b08d086",
+            "slotId": "mod_barrel"
+          },
+          {
+            "_id": "86e0bc29866fb2b010018e6f",
+            "_tpl": "5a7b4960e899ef197b331a2d",
+            "parentId": "9368d7df757e65074b08d086",
+            "slotId": "mod_pistol_grip"
+          },
+          {
+            "_id": "12427be5a973f444afe9d71e",
+            "_tpl": "5b1faa0f5acfc40dc528aeb5",
+            "parentId": "9368d7df757e65074b08d086",
+            "slotId": "mod_reciever"
+          },
+          {
+            "_id": "82cdb19335f5dc9ed513568f",
+            "_tpl": "5a718f958dc32e00094b97e7",
+            "parentId": "9368d7df757e65074b08d086",
+            "slotId": "mod_magazine"
+          },
+          {
+            "_id": "01223adc046f58988fa61ffc",
+            "_tpl": "5a7b4900e899ef197b331a2a",
+            "parentId": "9368d7df757e65074b08d086",
+            "slotId": "mod_tactical"
+          },
+          {
+            "_id": "ebd3766bf809b0a10c7dbf2e",
+            "_tpl": "57ae0171245977343c27bfcf",
+            "parentId": "01223adc046f58988fa61ffc",
+            "slotId": "mod_scope",
+            "upd": {
+              "Sight": {
+                "ScopesCurrentCalibPointIndexes": [
+                  0
+                ],
+                "ScopesSelectedModes": [
+                  0
+                ],
+                "SelectedScope": 0,
+                "ScopeZoomValue": 0
+              }
+            }
+          },
+          {
+            "_id": "ca3c41f68ef55fcc4c2e10b5",
+            "_tpl": "560d657b4bdc2da74d8b4572",
+            "parentId": "01223adc046f58988fa61ffc",
+            "slotId": "mod_tactical",
+            "upd": {
+              "Light": {
+                "IsActive": false,
+                "SelectedMode": 1
+              }
+            }
+          },
+          {
+            "_id": "aafa1a36f718924f3b45a1a8",
+            "_tpl": "5d1c702ad7ad1a632267f429",
+            "parentId": "9368d7df757e65074b08d086",
+            "slotId": "mod_stock"
+          },
+          {
+            "_id": "bdabf42d40c48e3ca80145e4",
+            "_tpl": "5efb0da7a29a85116f6ea05f",
+            "parentId": "82cdb19335f5dc9ed513568f",
+            "slotId": "cartridges",
+            "location": 0,
+            "upd": {
+              "StackObjectsCount": 50
+            }
+          },
+          {
+            "_id": "610eab67683de5ec98a98939",
+            "_tpl": "5efb0da7a29a85116f6ea05f",
+            "parentId": "9368d7df757e65074b08d086",
+            "slotId": "patron_in_weapon",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ],
+        [
+          {
+            "_id": "b9642cc32c3aab991491d20a",
+            "_tpl": "5a718f958dc32e00094b97e7",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          },
+          {
+            "_id": "0773a0572ac3ae7517175ac8",
+            "_tpl": "5efb0da7a29a85116f6ea05f",
+            "parentId": "b9642cc32c3aab991491d20a",
+            "slotId": "cartridges",
+            "location": 0,
+            "upd": {
+              "StackObjectsCount": 50
+            }
+          }
+        ],
+        [
+          {
+            "_id": "395edf9c36b9bdf708df1f23",
+            "_tpl": "5a154d5cfcdbcb001a3b00da",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          },
+          {
+            "_id": "f5b08480cbd6ac7ce3515126",
+            "_tpl": "657f8ec5f4c82973640b234c",
+            "parentId": "395edf9c36b9bdf708df1f23",
+            "slotId": "Helmet_top"
+          },
+          {
+            "_id": "8188992c3d597a4663ac339d",
+            "_tpl": "657f8f10f4c82973640b2350",
+            "parentId": "395edf9c36b9bdf708df1f23",
+            "slotId": "Helmet_back"
+          },
+          {
+            "_id": "e0e186c8b224f5cba55391a8",
+            "_tpl": "5ea058e01dbce517f324b3e2",
+            "parentId": "395edf9c36b9bdf708df1f23",
+            "slotId": "mod_nvg"
+          },
+          {
+            "_id": "9075edd2195fce25b66da5d1",
+            "_tpl": "5a16b8a9fcdbcb00165aa6ca",
+            "parentId": "e0e186c8b224f5cba55391a8",
+            "slotId": "mod_nvg",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          },
+          {
+            "_id": "bb7c528ea1e3ab19d2d1540c",
+            "_tpl": "689b889473ebd6871805edd6",
+            "parentId": "9075edd2195fce25b66da5d1",
+            "slotId": "mod_nvg",
+            "upd": {
+              "Togglable": {
+                "On": true
+              }
+            }
+          }
+        ],
+        [
+          {
+            "_id": "354dfc9ca927afd9ff8dd83d",
+            "_tpl": "69c1632ca078dbb51e0e31b5"
+          }
+        ],
+        [
+          {
+            "_id": "228f0d0a97aaa23c9851335a",
+            "_tpl": "6570aead4d84f81fd002a033",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ],
+        [
+          {
+            "_id": "1d457767e7391b40285af5e8",
+            "_tpl": "69cfef0d6242b966d40803e7"
+          },
+          {
+            "_id": "c4106d11fc17999c151044b6",
+            "_tpl": "656faf0ca0dce000a2020f77",
+            "parentId": "1d457767e7391b40285af5e8",
+            "slotId": "Front_plate",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          },
+          {
+            "_id": "050bc21a83c3247c89dd3cf4",
+            "_tpl": "656faf0ca0dce000a2020f77",
+            "parentId": "1d457767e7391b40285af5e8",
+            "slotId": "Back_plate",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          },
+          {
+            "_id": "851ebfaf4c51ab6f5229c1c5",
+            "_tpl": "64afdb577bb3bfe8fe03fd1d",
+            "parentId": "1d457767e7391b40285af5e8",
+            "slotId": "Left_side_plate",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          },
+          {
+            "_id": "5e26c00f4735977f36929a3f",
+            "_tpl": "64afdb577bb3bfe8fe03fd1d",
+            "parentId": "1d457767e7391b40285af5e8",
+            "slotId": "Right_side_plate",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          },
+          {
+            "_id": "cc1527c19019c52c38ca6efe",
+            "_tpl": "6575dd3e9e27f4a85e081142",
+            "parentId": "1d457767e7391b40285af5e8",
+            "slotId": "Soft_armor_front"
+          },
+          {
+            "_id": "ec1dd82445961d7f4b0115b9",
+            "_tpl": "6575dd519e27f4a85e081146",
+            "parentId": "1d457767e7391b40285af5e8",
+            "slotId": "Soft_armor_back"
+          },
+          {
+            "_id": "e89a11e550af57bf5ea9a3fa",
+            "_tpl": "6575dd64945bf78edd04c438",
+            "parentId": "1d457767e7391b40285af5e8",
+            "slotId": "Soft_armor_left"
+          },
+          {
+            "_id": "00976c898d0e0c9458a4f12f",
+            "_tpl": "6575dd6e9d3a0ddf660b9047",
+            "parentId": "1d457767e7391b40285af5e8",
+            "slotId": "soft_armor_right"
+          },
+          {
+            "_id": "d175e8187026e015a8348bcf",
+            "_tpl": "6575dd769d3a0ddf660b904b",
+            "parentId": "1d457767e7391b40285af5e8",
+            "slotId": "Collar"
+          },
+          {
+            "_id": "a690b1ad63f5edc9d87729bb",
+            "_tpl": "6575dd800546f8b1de093df6",
+            "parentId": "1d457767e7391b40285af5e8",
+            "slotId": "Groin"
+          },
+          {
+            "_id": "17453c51a053fac89d8997b0",
+            "_tpl": "6575dd94945bf78edd04c43c",
+            "parentId": "1d457767e7391b40285af5e8",
+            "slotId": "Groin_back"
+          }
+        ],
+        [
+          {
+            "_id": "4f8e3e5a02495d8b658bffff",
+            "_tpl": "69b124822c6ed131290d921f"
+          }
+        ],
+        [
+          {
+            "_id": "90d2949c18185a7db20c4ba5",
+            "_tpl": "617fd91e5539a84ec44ce155",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ],
+        [
+          {
+            "_id": "f8e46a60b2971d5fc1f46a0c",
+            "_tpl": "617fd91e5539a84ec44ce155",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ],
+        [
+          {
+            "_id": "e57d0bc94e6cff5fa60b5254",
+            "_tpl": "618a431df1eb8e24b8741deb",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ],
+        [
+          {
+            "_id": "73f4aef4e0b23b911af09d94",
+            "_tpl": "618a431df1eb8e24b8741deb",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      ]
+    },
+    {
+      "weapon": "OMEGA VI",
+      "model": "SWORD International Mk-18 .338 LM marksman rifle",
+      "mainAmmoTpl": "5fc382a9d724d907e2077dab",
+      "mainMagazineCount": 4,
+      "mainMagazineCapacity": 10,
+      "sidearmMagazineCount": 2,
+      "sidearmMagazineCapacity": 50,
+      "items": [
+        [
+          {
+            "_id": "d022af27e86c7040cc71f555",
+            "_tpl": "5fc22d7c187fea44d52eda44",
+            "upd": {
+              "FireMode": {
+                "FireMode": "single"
+              }
+            }
+          },
+          {
+            "_id": "701a7e049d7c44c241fe163f",
+            "_tpl": "6985eb089edef67ade080b72",
+            "parentId": "d022af27e86c7040cc71f555",
+            "slotId": "mod_pistol_grip"
+          },
+          {
+            "_id": "f6fbff10f4c80ddf58b97922",
+            "_tpl": "5fc23426900b1d5091531e15",
+            "parentId": "d022af27e86c7040cc71f555",
+            "slotId": "mod_magazine"
+          },
+          {
+            "_id": "839b1861b06f9f2cc9446c3c",
+            "_tpl": "5c793fc42e221600114ca25d",
+            "parentId": "d022af27e86c7040cc71f555",
+            "slotId": "mod_stock_001"
+          },
+          {
+            "_id": "a3c15d5c3c3b5899bea9fe3b",
+            "_tpl": "6985ec9fc848f05f4600f6b9",
+            "parentId": "839b1861b06f9f2cc9446c3c",
+            "slotId": "mod_stock_003"
+          },
+          {
+            "_id": "2bc7d8374731763c3bd204c5",
+            "_tpl": "5fc278107283c4046c581489",
+            "parentId": "d022af27e86c7040cc71f555",
+            "slotId": "mod_reciever"
+          },
+          {
+            "_id": "6b9a0280a27f2e70b0f7dc97",
+            "_tpl": "618bab21526131765025ab3f",
+            "parentId": "2bc7d8374731763c3bd204c5",
+            "slotId": "mod_scope"
+          },
+          {
+            "_id": "60c05e802c9e5b4667884cdf",
+            "_tpl": "618ba27d9008e4636a67f61d",
+            "parentId": "6b9a0280a27f2e70b0f7dc97",
+            "slotId": "mod_scope",
+            "upd": {
+              "Sight": {
+                "ScopesCurrentCalibPointIndexes": [
+                  0
+                ],
+                "ScopesSelectedModes": [
+                  0
+                ],
+                "SelectedScope": 0,
+                "ScopeZoomValue": 0
+              }
+            }
+          },
+          {
+            "_id": "d765925508809166b33a55c3",
+            "_tpl": "618ba91477b82356f91ae0e8",
+            "parentId": "6b9a0280a27f2e70b0f7dc97",
+            "slotId": "mod_mount"
+          },
+          {
+            "_id": "efbe6ea4be48423dec9f6c0a",
+            "_tpl": "5fc23678ab884124df0cd590",
+            "parentId": "2bc7d8374731763c3bd204c5",
+            "slotId": "mod_barrel"
+          },
+          {
+            "_id": "26bbd90f9066c99203986351",
+            "_tpl": "612e0d81290d254f5e6b291a",
+            "parentId": "efbe6ea4be48423dec9f6c0a",
+            "slotId": "mod_muzzle"
+          },
+          {
+            "_id": "17d9d9b2e3f7335a06311631",
+            "_tpl": "612e0e04568c120fdd294258",
+            "parentId": "26bbd90f9066c99203986351",
+            "slotId": "mod_muzzle"
+          },
+          {
+            "_id": "b9e6afb80816b832b3cf0340",
+            "_tpl": "5fc2360f900b1d5091531e19",
+            "parentId": "efbe6ea4be48423dec9f6c0a",
+            "slotId": "mod_gas_block"
+          },
+          {
+            "_id": "734c32afdc3b085d0d6c13bd",
+            "_tpl": "5fc235db2770a0045c59c683",
+            "parentId": "2bc7d8374731763c3bd204c5",
+            "slotId": "mod_handguard"
+          },
+          {
+            "_id": "cc67bad45f0bf808e1272c50",
+            "_tpl": "6269220d70b6c02e665f2635",
+            "parentId": "734c32afdc3b085d0d6c13bd",
+            "slotId": "mod_mount_002"
+          },
+          {
+            "_id": "c8698e14d820f490919f9bef",
+            "_tpl": "544909bb4bdc2d6f028b4577",
+            "parentId": "cc67bad45f0bf808e1272c50",
+            "slotId": "mod_tactical",
+            "upd": {
+              "Light": {
+                "IsActive": true,
+                "SelectedMode": 1
+              }
+            }
+          },
+          {
+            "_id": "7494f3b5c8c89c00931e95e8",
+            "_tpl": "5fb6567747ce63734e3fa1dc",
+            "parentId": "734c32afdc3b085d0d6c13bd",
+            "slotId": "mod_sight_front",
+            "upd": {
+              "Sight": {
+                "ScopesCurrentCalibPointIndexes": [
+                  0
+                ],
+                "ScopesSelectedModes": [
+                  0
+                ],
+                "SelectedScope": 0,
+                "ScopeZoomValue": 0
+              }
+            }
+          },
+          {
+            "_id": "90e1fbbdf143dfef8a66dbd3",
+            "_tpl": "5b7be4895acfc400170e2dd5",
+            "parentId": "734c32afdc3b085d0d6c13bd",
+            "slotId": "mod_foregrip"
+          },
+          {
+            "_id": "783ee3654127f4fa17c41c09",
+            "_tpl": "655dccfdbdcc6b5df71382b6",
+            "parentId": "90e1fbbdf143dfef8a66dbd3",
+            "slotId": "mod_foregrip"
+          },
+          {
+            "_id": "9f420465d9ce1eb59c1d44eb",
+            "_tpl": "5fb6564947ce63734e3fa1da",
+            "parentId": "2bc7d8374731763c3bd204c5",
+            "slotId": "mod_sight_rear",
+            "upd": {
+              "Sight": {
+                "ScopesCurrentCalibPointIndexes": [
+                  0
+                ],
+                "ScopesSelectedModes": [
+                  0
+                ],
+                "SelectedScope": 0,
+                "ScopeZoomValue": 0
+              }
+            }
+          },
+          {
+            "_id": "677e8c57a0e3e7ad5de1e684",
+            "_tpl": "5fc382a9d724d907e2077dab",
+            "parentId": "f6fbff10f4c80ddf58b97922",
+            "slotId": "cartridges",
+            "location": 0,
+            "upd": {
+              "StackObjectsCount": 10
+            }
+          },
+          {
+            "_id": "43fa249c90747b28f6c71840",
+            "_tpl": "5fc382a9d724d907e2077dab",
+            "parentId": "d022af27e86c7040cc71f555",
+            "slotId": "patron_in_weapon",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ],
+        [
+          {
+            "_id": "c2969f870bfd150a25396025",
+            "_tpl": "5fc23426900b1d5091531e15",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          },
+          {
+            "_id": "5e24d177d7c8e4ef338703d5",
+            "_tpl": "5fc382a9d724d907e2077dab",
+            "parentId": "c2969f870bfd150a25396025",
+            "slotId": "cartridges",
+            "location": 0,
+            "upd": {
+              "StackObjectsCount": 10
+            }
+          }
+        ],
+        [
+          {
+            "_id": "e6ca3aad8d87813dece81de8",
+            "_tpl": "5fc23426900b1d5091531e15",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          },
+          {
+            "_id": "234e528b44bd3c22950bef71",
+            "_tpl": "5fc382a9d724d907e2077dab",
+            "parentId": "e6ca3aad8d87813dece81de8",
+            "slotId": "cartridges",
+            "location": 0,
+            "upd": {
+              "StackObjectsCount": 10
+            }
+          }
+        ],
+        [
+          {
+            "_id": "b608f6cbd41e80cfa245135c",
+            "_tpl": "5fc23426900b1d5091531e15",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          },
+          {
+            "_id": "17e35274019c2934bdbd9c89",
+            "_tpl": "5fc382a9d724d907e2077dab",
+            "parentId": "b608f6cbd41e80cfa245135c",
+            "slotId": "cartridges",
+            "location": 0,
+            "upd": {
+              "StackObjectsCount": 10
+            }
+          }
+        ],
+        [
+          {
+            "_id": "f38b0960bab20676d431a1a0",
+            "_tpl": "5b1fa9b25acfc40018633c01",
+            "upd": {
+              "FireMode": {
+                "FireMode": "fullauto"
+              }
+            }
+          },
+          {
+            "_id": "878c66268aacb664ae474fc4",
+            "_tpl": "5b1fa9ea5acfc40018633c0a",
+            "parentId": "f38b0960bab20676d431a1a0",
+            "slotId": "mod_barrel"
+          },
+          {
+            "_id": "a2b62b16977a31ed42304252",
+            "_tpl": "5a7b4960e899ef197b331a2d",
+            "parentId": "f38b0960bab20676d431a1a0",
+            "slotId": "mod_pistol_grip"
+          },
+          {
+            "_id": "367cbdca27f89e4bd128daf7",
+            "_tpl": "5b1faa0f5acfc40dc528aeb5",
+            "parentId": "f38b0960bab20676d431a1a0",
+            "slotId": "mod_reciever"
+          },
+          {
+            "_id": "b6fa51f10067e5889bcdef72",
+            "_tpl": "5a718f958dc32e00094b97e7",
+            "parentId": "f38b0960bab20676d431a1a0",
+            "slotId": "mod_magazine"
+          },
+          {
+            "_id": "e31c397bfd2289e3a3c0bd0a",
+            "_tpl": "5a7b4900e899ef197b331a2a",
+            "parentId": "f38b0960bab20676d431a1a0",
+            "slotId": "mod_tactical"
+          },
+          {
+            "_id": "6592ddc4152ba903374eba90",
+            "_tpl": "57ae0171245977343c27bfcf",
+            "parentId": "e31c397bfd2289e3a3c0bd0a",
+            "slotId": "mod_scope",
+            "upd": {
+              "Sight": {
+                "ScopesCurrentCalibPointIndexes": [
+                  0
+                ],
+                "ScopesSelectedModes": [
+                  0
+                ],
+                "SelectedScope": 0,
+                "ScopeZoomValue": 0
+              }
+            }
+          },
+          {
+            "_id": "d4d82fcd052af685527512b7",
+            "_tpl": "560d657b4bdc2da74d8b4572",
+            "parentId": "e31c397bfd2289e3a3c0bd0a",
+            "slotId": "mod_tactical",
+            "upd": {
+              "Light": {
+                "IsActive": false,
+                "SelectedMode": 1
+              }
+            }
+          },
+          {
+            "_id": "e5661f9a32b625935df86fef",
+            "_tpl": "5d1c702ad7ad1a632267f429",
+            "parentId": "f38b0960bab20676d431a1a0",
+            "slotId": "mod_stock"
+          },
+          {
+            "_id": "98f611ce29a091496e6fc3e7",
+            "_tpl": "5efb0da7a29a85116f6ea05f",
+            "parentId": "b6fa51f10067e5889bcdef72",
+            "slotId": "cartridges",
+            "location": 0,
+            "upd": {
+              "StackObjectsCount": 50
+            }
+          },
+          {
+            "_id": "be7860683cb0dd824d0fa701",
+            "_tpl": "5efb0da7a29a85116f6ea05f",
+            "parentId": "f38b0960bab20676d431a1a0",
+            "slotId": "patron_in_weapon",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ],
+        [
+          {
+            "_id": "835bdd906a7ee16637d834f3",
+            "_tpl": "5a718f958dc32e00094b97e7",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          },
+          {
+            "_id": "36284b3e5e9e91f204fa14d7",
+            "_tpl": "5efb0da7a29a85116f6ea05f",
+            "parentId": "835bdd906a7ee16637d834f3",
+            "slotId": "cartridges",
+            "location": 0,
+            "upd": {
+              "StackObjectsCount": 50
+            }
+          }
+        ],
+        [
+          {
+            "_id": "f219a4b0ebc113adb3efd0e4",
+            "_tpl": "5a154d5cfcdbcb001a3b00da",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          },
+          {
+            "_id": "dfd03593b1ca1f3674f7496e",
+            "_tpl": "657f8ec5f4c82973640b234c",
+            "parentId": "f219a4b0ebc113adb3efd0e4",
+            "slotId": "Helmet_top"
+          },
+          {
+            "_id": "fef862b7dfe8638d1195e05b",
+            "_tpl": "657f8f10f4c82973640b2350",
+            "parentId": "f219a4b0ebc113adb3efd0e4",
+            "slotId": "Helmet_back"
+          },
+          {
+            "_id": "c23b803052a17dfe2218f150",
+            "_tpl": "5ea058e01dbce517f324b3e2",
+            "parentId": "f219a4b0ebc113adb3efd0e4",
+            "slotId": "mod_nvg"
+          },
+          {
+            "_id": "70590cc907a34965e937f68b",
+            "_tpl": "5a16b8a9fcdbcb00165aa6ca",
+            "parentId": "c23b803052a17dfe2218f150",
+            "slotId": "mod_nvg",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          },
+          {
+            "_id": "3cacf419049d114e82a88fa1",
+            "_tpl": "689b889473ebd6871805edd6",
+            "parentId": "70590cc907a34965e937f68b",
+            "slotId": "mod_nvg",
+            "upd": {
+              "Togglable": {
+                "On": true
+              }
+            }
+          }
+        ],
+        [
+          {
+            "_id": "f7587f55117a549f3db95c64",
+            "_tpl": "69c1632ca078dbb51e0e31b5"
+          }
+        ],
+        [
+          {
+            "_id": "6521e8acb311233a0c5b5d3a",
+            "_tpl": "6570aead4d84f81fd002a033",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ],
+        [
+          {
+            "_id": "16122b01a309d26ad04ab9cc",
+            "_tpl": "69cfef0d6242b966d40803e7"
+          },
+          {
+            "_id": "290f83e00af5c55c9cdcde92",
+            "_tpl": "656faf0ca0dce000a2020f77",
+            "parentId": "16122b01a309d26ad04ab9cc",
+            "slotId": "Front_plate",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          },
+          {
+            "_id": "dcf0d47fd4bd522bc5960803",
+            "_tpl": "656faf0ca0dce000a2020f77",
+            "parentId": "16122b01a309d26ad04ab9cc",
+            "slotId": "Back_plate",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          },
+          {
+            "_id": "1d797c445377cf8669231b0f",
+            "_tpl": "64afdb577bb3bfe8fe03fd1d",
+            "parentId": "16122b01a309d26ad04ab9cc",
+            "slotId": "Left_side_plate",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          },
+          {
+            "_id": "7db081133305655ca4771ed3",
+            "_tpl": "64afdb577bb3bfe8fe03fd1d",
+            "parentId": "16122b01a309d26ad04ab9cc",
+            "slotId": "Right_side_plate",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          },
+          {
+            "_id": "66025a4bacbb34604b316e25",
+            "_tpl": "6575dd3e9e27f4a85e081142",
+            "parentId": "16122b01a309d26ad04ab9cc",
+            "slotId": "Soft_armor_front"
+          },
+          {
+            "_id": "e4cbec80fc12b65cae851dcd",
+            "_tpl": "6575dd519e27f4a85e081146",
+            "parentId": "16122b01a309d26ad04ab9cc",
+            "slotId": "Soft_armor_back"
+          },
+          {
+            "_id": "62c48429a96a0d25015c3df0",
+            "_tpl": "6575dd64945bf78edd04c438",
+            "parentId": "16122b01a309d26ad04ab9cc",
+            "slotId": "Soft_armor_left"
+          },
+          {
+            "_id": "5bf72178d368c89a9934221d",
+            "_tpl": "6575dd6e9d3a0ddf660b9047",
+            "parentId": "16122b01a309d26ad04ab9cc",
+            "slotId": "soft_armor_right"
+          },
+          {
+            "_id": "f38954762c43a45e99622f1c",
+            "_tpl": "6575dd769d3a0ddf660b904b",
+            "parentId": "16122b01a309d26ad04ab9cc",
+            "slotId": "Collar"
+          },
+          {
+            "_id": "05c2df89aafe6cb40d81e57a",
+            "_tpl": "6575dd800546f8b1de093df6",
+            "parentId": "16122b01a309d26ad04ab9cc",
+            "slotId": "Groin"
+          },
+          {
+            "_id": "93f1d90dfce6eb88e3f25792",
+            "_tpl": "6575dd94945bf78edd04c43c",
+            "parentId": "16122b01a309d26ad04ab9cc",
+            "slotId": "Groin_back"
+          }
+        ],
+        [
+          {
+            "_id": "0cee6068e78faae43560d95a",
+            "_tpl": "69b124822c6ed131290d921f"
+          }
+        ],
+        [
+          {
+            "_id": "8fa79daa8099f2cbf4e75270",
+            "_tpl": "617fd91e5539a84ec44ce155",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ],
+        [
+          {
+            "_id": "9679dfc6b29c515838b086c2",
+            "_tpl": "617fd91e5539a84ec44ce155",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ],
+        [
+          {
+            "_id": "f24fc854a949f24441e05ff7",
+            "_tpl": "618a431df1eb8e24b8741deb",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ],
+        [
+          {
+            "_id": "b47d03875dd303da42481ba9",
+            "_tpl": "618a431df1eb8e24b8741deb",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      ]
+    }
+  ],
+  "missions": [
+    {
+      "id": "1-1",
+      "weapon": "OMEGA I",
+      "title": "肃清",
+      "description": "街区：消灭葛朗台。",
+      "rewardRub": 15000000,
+      "objectives": [
+        {
+          "label": "葛朗台",
+          "role": "bossKolontay",
+          "count": 1,
+          "map": "tarkovstreets"
+        }
+      ]
+    },
+    {
+      "id": "1-2",
+      "weapon": "OMEGA I",
+      "title": "清场",
+      "description": "实验室：消灭10名PMC。",
+      "rewardRub": 20000000,
+      "objectives": [
+        {
+          "label": "PMC",
+          "role": "",
+          "count": 10,
+          "map": "laboratory"
+        }
+      ]
+    },
+    {
+      "id": "1-3",
+      "weapon": "OMEGA I",
+      "title": "斩首",
+      "description": "储备站：消灭格鲁哈。",
+      "rewardRub": 20000000,
+      "objectives": [
+        {
+          "label": "格鲁哈",
+          "role": "bossGluhar",
+          "count": 1,
+          "map": "rezervbase"
+        }
+      ]
+    },
+    {
+      "id": "2-1",
+      "weapon": "OMEGA II",
+      "title": "清场",
+      "description": "实验室：消灭10名PMC。",
+      "rewardRub": 20000000,
+      "objectives": [
+        {
+          "label": "PMC",
+          "role": "",
+          "count": 10,
+          "map": "laboratory"
+        }
+      ]
+    },
+    {
+      "id": "2-2",
+      "weapon": "OMEGA II",
+      "title": "暴君",
+      "description": "立交桥：消灭Killa。",
+      "rewardRub": 15000000,
+      "objectives": [
+        {
+          "label": "Killa",
+          "role": "bossKilla",
+          "count": 1,
+          "map": "interchange"
+        }
+      ]
+    },
+    {
+      "id": "2-3",
+      "weapon": "OMEGA II",
+      "title": "联合行动",
+      "description": "街区：消灭葛朗台。立交桥：消灭Killa。",
+      "rewardRub": 30000000,
+      "objectives": [
+        {
+          "label": "葛朗台",
+          "role": "bossKolontay",
+          "count": 1,
+          "map": "tarkovstreets"
+        },
+        {
+          "label": "Killa",
+          "role": "bossKilla",
+          "count": 1,
+          "map": "interchange"
+        }
+      ]
+    },
+    {
+      "id": "3-1",
+      "weapon": "OMEGA III",
+      "title": "清剿",
+      "description": "街区：消灭卡班。",
+      "rewardRub": 10000000,
+      "objectives": [
+        {
+          "label": "卡班",
+          "role": "bossBoar",
+          "count": 1,
+          "map": "tarkovstreets"
+        }
+      ]
+    },
+    {
+      "id": "3-2",
+      "weapon": "OMEGA III",
+      "title": "斩首",
+      "description": "储备站：消灭格鲁哈。",
+      "rewardRub": 20000000,
+      "objectives": [
+        {
+          "label": "格鲁哈",
+          "role": "bossGluhar",
+          "count": 1,
+          "map": "rezervbase"
+        }
+      ]
+    },
+    {
+      "id": "3-3",
+      "weapon": "OMEGA III",
+      "title": "联合行动",
+      "description": "街区：消灭卡班。街区：消灭葛朗台。储备站：消灭格鲁哈。",
+      "rewardRub": 45000000,
+      "objectives": [
+        {
+          "label": "卡班",
+          "role": "bossBoar",
+          "count": 1,
+          "map": "tarkovstreets"
+        },
+        {
+          "label": "葛朗台",
+          "role": "bossKolontay",
+          "count": 1,
+          "map": "tarkovstreets"
+        },
+        {
+          "label": "格鲁哈",
+          "role": "bossGluhar",
+          "count": 1,
+          "map": "rezervbase"
+        }
+      ]
+    },
+    {
+      "id": "4-1",
+      "weapon": "OMEGA IV",
+      "title": "清场",
+      "description": "实验室：消灭10名PMC。",
+      "rewardRub": 20000000,
+      "objectives": [
+        {
+          "label": "PMC",
+          "role": "",
+          "count": 10,
+          "map": "laboratory"
+        }
+      ]
+    },
+    {
+      "id": "4-2",
+      "weapon": "OMEGA IV",
+      "title": "联合行动",
+      "description": "街区：消灭卡班。街区：消灭葛朗台。",
+      "rewardRub": 25000000,
+      "objectives": [
+        {
+          "label": "卡班",
+          "role": "bossBoar",
+          "count": 1,
+          "map": "tarkovstreets"
+        },
+        {
+          "label": "葛朗台",
+          "role": "bossKolontay",
+          "count": 1,
+          "map": "tarkovstreets"
+        }
+      ]
+    },
+    {
+      "id": "4-3",
+      "weapon": "OMEGA IV",
+      "title": "暴君",
+      "description": "立交桥：消灭Killa。",
+      "rewardRub": 15000000,
+      "objectives": [
+        {
+          "label": "Killa",
+          "role": "bossKilla",
+          "count": 1,
+          "map": "interchange"
+        }
+      ]
+    },
+    {
+      "id": "5-1",
+      "weapon": "OMEGA V",
+      "title": "斩首",
+      "description": "储备站：消灭格鲁哈。",
+      "rewardRub": 20000000,
+      "objectives": [
+        {
+          "label": "格鲁哈",
+          "role": "bossGluhar",
+          "count": 1,
+          "map": "rezervbase"
+        }
+      ]
+    },
+    {
+      "id": "5-2",
+      "weapon": "OMEGA V",
+      "title": "清场",
+      "description": "实验室：消灭10名Raider。",
+      "rewardRub": 10000000,
+      "objectives": [
+        {
+          "label": "Raider",
+          "role": "pmcBot",
+          "count": 10,
+          "map": "laboratory"
+        }
+      ]
+    },
+    {
+      "id": "5-3",
+      "weapon": "OMEGA V",
+      "title": "联合行动",
+      "description": "街区：消灭卡班。储备站：消灭格鲁哈。",
+      "rewardRub": 30000000,
+      "objectives": [
+        {
+          "label": "卡班",
+          "role": "bossBoar",
+          "count": 1,
+          "map": "tarkovstreets"
+        },
+        {
+          "label": "格鲁哈",
+          "role": "bossGluhar",
+          "count": 1,
+          "map": "rezervbase"
+        }
+      ]
+    },
+    {
+      "id": "6-1",
+      "weapon": "OMEGA VI",
+      "title": "清场",
+      "description": "实验室：消灭5名PMC。",
+      "rewardRub": 20000000,
+      "objectives": [
+        {
+          "label": "PMC",
+          "role": "",
+          "count": 5,
+          "map": "laboratory"
+        }
+      ]
+    },
+    {
+      "id": "6-2",
+      "weapon": "OMEGA VI",
+      "title": "斩首",
+      "description": "储备站：消灭格鲁哈。",
+      "rewardRub": 20000000,
+      "objectives": [
+        {
+          "label": "格鲁哈",
+          "role": "bossGluhar",
+          "count": 1,
+          "map": "rezervbase"
+        }
+      ]
+    },
+    {
+      "id": "6-3",
+      "weapon": "OMEGA VI",
+      "title": "清剿",
+      "description": "街区：消灭卡班。",
+      "rewardRub": 10000000,
+      "objectives": [
+        {
+          "label": "卡班",
+          "role": "bossBoar",
+          "count": 1,
+          "map": "tarkovstreets"
+        }
+      ]
+    }
+  ],
+  "legacyPilot": {
+    "id": "6-2",
+    "weapon": "OMEGA VI",
+    "title": "猎犬",
+    "description": "Knight、Big Pipe、Birdeye。一个不留。",
+    "objectives": [
+      {
+        "label": "Knight",
+        "role": "bossKnight",
+        "count": 1,
+        "map": ""
+      },
+      {
+        "label": "Big Pipe",
+        "role": "followerBigPipe",
+        "count": 1,
+        "map": ""
+      },
+      {
+        "label": "Birdeye",
+        "role": "followerBirdEye",
+        "count": 1,
+        "map": ""
+      }
+    ],
+    "rewardRub": 2000000
+  }
+}

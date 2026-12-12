@@ -1,0 +1,27 @@
+{
+  "price": 100000,
+  "items": [
+    {
+      "template": "544fb45d4bdc2dee738b4568",
+      "count": 2
+    },
+    {
+      "template": "5e831507ea0a7c419c2f9bd9",
+      "count": 2
+    },
+    {
+      "template": "544fb3364bdc2d34748b456a",
+      "count": 2
+    },
+    {
+      "template": "5751a25924597722c463c472",
+      "count": 1,
+      "requiredFullResource": 2
+    },
+    {
+      "template": "5755383e24597772cb798966",
+      "count": 1,
+      "requiredFullResource": 3
+    }
+  ]
+}

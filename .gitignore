@@ -1,0 +1,7 @@
+bin/
+obj/
+*.log
+*.bak
+**/profiles/
+**/runtime-*.json
+**/ready.json
