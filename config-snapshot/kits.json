@@ -18,16 +18,31 @@
     "tpl": "66bb00000000000000000311",
     "offer": "66bb00000000000000000314",
     "marker": "localbroker_alpha_weapon_v1",
-    "name": "ALPHA Weapon Kit",
-    "short": "ALPHA W",
-    "cn": "ALPHA 主武器箱",
-    "cnShort": "主武器箱",
+    "name": "ALPHA I",
+    "short": "ALPHA I",
+    "cn": "ALPHA I 武器箱",
+    "cnShort": "ALPHA I",
     "description": "Unpack in stash. Weapon with three empty magazines.",
     "cnDescription": "仓库内拆包。武器及三个空弹匣。",
     "base": "665730fa4de4820934746c48",
     "price": 500000,
     "level": 3,
     "preset": "ALPHA"
+  },
+  {
+    "tpl": "11c37643c2361e72f417a650",
+    "offer": "e61fbcdc74c94b12bc41a6ee",
+    "marker": "localbroker_alpha_ii_v1",
+    "name": "ALPHA II",
+    "short": "ALPHA II",
+    "cn": "ALPHA II 武器箱",
+    "cnShort": "ALPHA II",
+    "description": "Unpack in stash. Weapon with three empty 40-round magazines (one installed, two spare).",
+    "cnDescription": "仓库内拆包。武器及三个40发空弹匣（枪上一个，备用两个）。",
+    "base": "665730fa4de4820934746c48",
+    "price": 200000,
+    "level": 3,
+    "preset": "ALPHA II"
   },
   {
     "tpl": "66bb00000000000000000315",
@@ -73,5 +88,20 @@
     "price": 100000,
     "level": 3,
     "preset": "BETA III"
+  },
+  {
+    "tpl": "55df45535b9c6c6adbeb618e",
+    "offer": "6510d9b1104c2f620917e6b1",
+    "marker": "localbroker_beta_iv_v1",
+    "name": "BETA IV",
+    "short": "BETA IV",
+    "cn": "BETA IV 武器箱",
+    "cnShort": "BETA IV",
+    "description": "Unpack in stash. Weapon only, empty internal magazine.",
+    "cnDescription": "仓库内拆包。仅整枪，内置弹仓为空。",
+    "base": "665888282c4a1b73af576b77",
+    "price": 75000,
+    "level": 3,
+    "preset": "BETA IV"
   }
 ]

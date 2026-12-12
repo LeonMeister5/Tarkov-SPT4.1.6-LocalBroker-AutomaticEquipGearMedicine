@@ -184,10 +184,10 @@
     {
       "name": "OMEGA I",
       "model": "Custom Guns NL545 (GP) 5.45x39 assault rifle",
-      "root": "1b00befad09cd2aed1e2f4c8",
+      "root": "1d4d69d86878341f732361e1",
       "items": [
         {
-          "_id": "1b00befad09cd2aed1e2f4c8",
+          "_id": "1d4d69d86878341f732361e1",
           "_tpl": "68c2940aecc41cc5490bd40e",
           "upd": {
             "FireMode": {
@@ -196,105 +196,57 @@
           }
         },
         {
-          "_id": "be818d2a16f1098c85cd9ac4",
+          "_id": "74b4f35563345af6634e7430",
           "_tpl": "6985eb089edef67ade080b72",
-          "parentId": "1b00befad09cd2aed1e2f4c8",
+          "parentId": "1d4d69d86878341f732361e1",
           "slotId": "mod_pistol_grip"
         },
         {
-          "_id": "4ebfb57ac1672e141ee4f7b7",
+          "_id": "3d95815e90cd1f731304e273",
           "_tpl": "5bed625c0db834001c062946",
-          "parentId": "1b00befad09cd2aed1e2f4c8",
+          "parentId": "1d4d69d86878341f732361e1",
           "slotId": "mod_magazine"
         },
         {
-          "_id": "d6d8cf13b87331045b42493b",
+          "_id": "3c8f15eaafdc9891b5f4f65f",
           "_tpl": "68c294360f5ebd68290d6c16",
-          "parentId": "1b00befad09cd2aed1e2f4c8",
+          "parentId": "1d4d69d86878341f732361e1",
           "slotId": "mod_reciever"
         },
         {
-          "_id": "792167df3119b35d468c5b53",
+          "_id": "fecae12fffe66c89f8957c97",
+          "_tpl": "5c793fc42e221600114ca25d",
+          "parentId": "1d4d69d86878341f732361e1",
+          "slotId": "mod_stock_001"
+        },
+        {
+          "_id": "a0b4a556b84b7ecd6718d978",
+          "_tpl": "68c16f15efac701f800dfd36",
+          "parentId": "1d4d69d86878341f732361e1",
+          "slotId": "mod_charge"
+        },
+        {
+          "_id": "29377895566f9bceea9ae7c2",
           "_tpl": "618bab21526131765025ab3f",
-          "parentId": "d6d8cf13b87331045b42493b",
+          "parentId": "3c8f15eaafdc9891b5f4f65f",
           "slotId": "mod_scope"
         },
         {
-          "_id": "08b3e6f1c1b91b637ea168cb",
-          "_tpl": "618ba27d9008e4636a67f61d",
-          "parentId": "792167df3119b35d468c5b53",
-          "slotId": "mod_scope",
-          "upd": {
-            "Sight": {
-              "ScopesCurrentCalibPointIndexes": [
-                0
-              ],
-              "ScopesSelectedModes": [
-                0
-              ],
-              "SelectedScope": 0,
-              "ScopeZoomValue": 0
-            }
-          }
-        },
-        {
-          "_id": "635c4a8ee071465aaa66fd31",
-          "_tpl": "618ba91477b82356f91ae0e8",
-          "parentId": "792167df3119b35d468c5b53",
-          "slotId": "mod_mount"
-        },
-        {
-          "_id": "4a07553517f51846ff92ee0a",
+          "_id": "63530853c18f3904ca503599",
           "_tpl": "68c294750f5ebd68290d6c1c",
-          "parentId": "d6d8cf13b87331045b42493b",
+          "parentId": "3c8f15eaafdc9891b5f4f65f",
           "slotId": "mod_barrel"
         },
         {
-          "_id": "dfb06d63d647ee10d4ca8160",
-          "_tpl": "68c294b9eb59c46bf6070536",
-          "parentId": "4a07553517f51846ff92ee0a",
-          "slotId": "mod_muzzle"
-        },
-        {
-          "_id": "a910131e855ebe663af2d2df",
-          "_tpl": "68c2a99647eb77c6310b170f",
-          "parentId": "4a07553517f51846ff92ee0a",
-          "slotId": "mod_gas_block"
-        },
-        {
-          "_id": "32127f9c399be831bce9e36d",
+          "_id": "9a8c353118e705894fe1d0e5",
           "_tpl": "5c6d11152e2216000f2003e7",
-          "parentId": "d6d8cf13b87331045b42493b",
+          "parentId": "3c8f15eaafdc9891b5f4f65f",
           "slotId": "mod_handguard"
         },
         {
-          "_id": "3c4636796f4e5e20f3cd9dc0",
-          "_tpl": "5b7be47f5acfc400170e2dd2",
-          "parentId": "32127f9c399be831bce9e36d",
-          "slotId": "mod_mount_002"
-        },
-        {
-          "_id": "9f1e28f2f5ae86f37cc6043d",
-          "_tpl": "68bedc0365e7dcf94f0cb0fc",
-          "parentId": "3c4636796f4e5e20f3cd9dc0",
-          "slotId": "mod_tactical",
-          "upd": {
-            "Light": {
-              "IsActive": true,
-              "SelectedMode": 1
-            }
-          }
-        },
-        {
-          "_id": "c6ede66ea89df7872464b6c7",
-          "_tpl": "651a8bf3a8520e48047bf708",
-          "parentId": "32127f9c399be831bce9e36d",
-          "slotId": "mod_foregrip"
-        },
-        {
-          "_id": "81c1e583c296657746007f23",
+          "_id": "0d93f5744cecb938c7cd4232",
           "_tpl": "5fb6564947ce63734e3fa1da",
-          "parentId": "d6d8cf13b87331045b42493b",
+          "parentId": "3c8f15eaafdc9891b5f4f65f",
           "slotId": "mod_sight_rear",
           "upd": {
             "Sight": {
@@ -310,32 +262,80 @@
           }
         },
         {
-          "_id": "76b36d4a43404060d843d11b",
-          "_tpl": "5c793fc42e221600114ca25d",
-          "parentId": "1b00befad09cd2aed1e2f4c8",
-          "slotId": "mod_stock_001"
-        },
-        {
-          "_id": "354e3a43214be55031bc45d7",
+          "_id": "13e171d1de84397f5db2721a",
           "_tpl": "6985ec9fc848f05f4600f6b9",
-          "parentId": "76b36d4a43404060d843d11b",
+          "parentId": "fecae12fffe66c89f8957c97",
           "slotId": "mod_stock_003"
         },
         {
-          "_id": "4cba4b161a811e6f7cadee9a",
-          "_tpl": "68c16f15efac701f800dfd36",
-          "parentId": "1b00befad09cd2aed1e2f4c8",
-          "slotId": "mod_charge"
+          "_id": "a982f1f09e80d3643bbf6952",
+          "_tpl": "618ba27d9008e4636a67f61d",
+          "parentId": "29377895566f9bceea9ae7c2",
+          "slotId": "mod_scope",
+          "upd": {
+            "Sight": {
+              "ScopesCurrentCalibPointIndexes": [
+                0
+              ],
+              "ScopesSelectedModes": [
+                0
+              ],
+              "SelectedScope": 0,
+              "ScopeZoomValue": 0
+            }
+          }
+        },
+        {
+          "_id": "b40c4c409dbbe2630b7a1829",
+          "_tpl": "618ba91477b82356f91ae0e8",
+          "parentId": "29377895566f9bceea9ae7c2",
+          "slotId": "mod_mount"
+        },
+        {
+          "_id": "1736e9e728f75acdd0139e5e",
+          "_tpl": "68c294b9eb59c46bf6070536",
+          "parentId": "63530853c18f3904ca503599",
+          "slotId": "mod_muzzle"
+        },
+        {
+          "_id": "c4df244398545a7baf56b6e9",
+          "_tpl": "68c2a99647eb77c6310b170f",
+          "parentId": "63530853c18f3904ca503599",
+          "slotId": "mod_gas_block"
+        },
+        {
+          "_id": "cd1521934e4ccd5963187b98",
+          "_tpl": "5b7be47f5acfc400170e2dd2",
+          "parentId": "9a8c353118e705894fe1d0e5",
+          "slotId": "mod_mount_002"
+        },
+        {
+          "_id": "fe846383c189c6dc2dcaddde",
+          "_tpl": "651a8bf3a8520e48047bf708",
+          "parentId": "9a8c353118e705894fe1d0e5",
+          "slotId": "mod_foregrip"
+        },
+        {
+          "_id": "17129b349b40c933b42212ab",
+          "_tpl": "68bedc0365e7dcf94f0cb0fc",
+          "parentId": "cd1521934e4ccd5963187b98",
+          "slotId": "mod_tactical",
+          "upd": {
+            "Light": {
+              "IsActive": true,
+              "SelectedMode": 0
+            }
+          }
         }
       ]
     },
     {
       "name": "OMEGA II",
       "model": "AS VAL MOD.4 9x39 special assault rifle",
-      "root": "2afa7f98ea0229b5c739f83d",
+      "root": "309c8a69e1d5fd6949a81752",
       "items": [
         {
-          "_id": "2afa7f98ea0229b5c739f83d",
+          "_id": "309c8a69e1d5fd6949a81752",
           "_tpl": "6871284e9a353bb50606f3ed",
           "upd": {
             "FireMode": {
@@ -347,94 +347,82 @@
           }
         },
         {
-          "_id": "09ba90a38cf3d16f47c1f7b7",
+          "_id": "348681366af838fea8d9c2a7",
           "_tpl": "68712ce2251b8d4c6c04ec1f",
-          "parentId": "2afa7f98ea0229b5c739f83d",
+          "parentId": "309c8a69e1d5fd6949a81752",
           "slotId": "mod_muzzle"
         },
         {
-          "_id": "3fa53b73444e6d65aa9d8f09",
-          "_tpl": "68712cafa1be89347f0d817c",
-          "parentId": "09ba90a38cf3d16f47c1f7b7",
-          "slotId": "mod_muzzle"
-        },
-        {
-          "_id": "74d573c3d45cdef0190e331e",
+          "_id": "4d1c994067b1a1601944fc50",
           "_tpl": "57c44f4f2459772d2c627113",
-          "parentId": "2afa7f98ea0229b5c739f83d",
+          "parentId": "309c8a69e1d5fd6949a81752",
           "slotId": "mod_reciever"
         },
         {
-          "_id": "b500678322e23a54a449e387",
+          "_id": "6d5942b2179f40c23b07d992",
           "_tpl": "65118f531b90b4fc77015083",
-          "parentId": "2afa7f98ea0229b5c739f83d",
+          "parentId": "309c8a69e1d5fd6949a81752",
           "slotId": "mod_magazine"
         },
         {
-          "_id": "5e2d5552d5cd92cf8c71004a",
+          "_id": "36c79ca9532e4b954a29c514",
           "_tpl": "6878cc5bd0c26d57bf0aa37a",
-          "parentId": "2afa7f98ea0229b5c739f83d",
+          "parentId": "309c8a69e1d5fd6949a81752",
           "slotId": "mod_pistol_grip"
         },
         {
-          "_id": "4e9ce449e5ed63cf7d96379f",
+          "_id": "0d01d25b713134aa6518a154",
           "_tpl": "6878ccf4181ac8a5b5077236",
-          "parentId": "2afa7f98ea0229b5c739f83d",
+          "parentId": "309c8a69e1d5fd6949a81752",
           "slotId": "mod_stock"
         },
         {
-          "_id": "a4bd879c0bf13ffc99236573",
-          "_tpl": "5d4406a8a4b9361e4f6eb8b7",
-          "parentId": "4e9ce449e5ed63cf7d96379f",
-          "slotId": "mod_stock_000"
-        },
-        {
-          "_id": "1eff7e0b2d8ebb074769cbdc",
+          "_id": "c139dfc272d6a535279e000a",
           "_tpl": "687128c4505fed5f370b1625",
-          "parentId": "2afa7f98ea0229b5c739f83d",
+          "parentId": "309c8a69e1d5fd6949a81752",
           "slotId": "mod_handguard"
         },
         {
-          "_id": "7baa7a1bfb3745a0d66722bf",
+          "_id": "73c7ef084f3a58f3cb324d04",
+          "_tpl": "68712cafa1be89347f0d817c",
+          "parentId": "348681366af838fea8d9c2a7",
+          "slotId": "mod_muzzle"
+        },
+        {
+          "_id": "752bbaf590d1a5de5695e8cc",
+          "_tpl": "5d4406a8a4b9361e4f6eb8b7",
+          "parentId": "0d01d25b713134aa6518a154",
+          "slotId": "mod_stock_000"
+        },
+        {
+          "_id": "b03bd34ebd34e6242bcbd525",
           "_tpl": "6a16f3711c209e26040a5410",
-          "parentId": "1eff7e0b2d8ebb074769cbdc",
+          "parentId": "c139dfc272d6a535279e000a",
           "slotId": "mod_foregrip"
         },
         {
-          "_id": "d360e33d3023269a9684458d",
+          "_id": "c65d30302cb4c58fe46b3118",
           "_tpl": "68712b57a1be89347f0d8179",
-          "parentId": "1eff7e0b2d8ebb074769cbdc",
+          "parentId": "c139dfc272d6a535279e000a",
           "slotId": "mod_mount_001"
         },
         {
-          "_id": "f2c5524b553a3bed0062339f",
-          "_tpl": "68bedc0365e7dcf94f0cb0fc",
-          "parentId": "d360e33d3023269a9684458d",
-          "slotId": "mod_tactical",
-          "upd": {
-            "Light": {
-              "IsActive": true,
-              "SelectedMode": 1
-            }
-          }
-        },
-        {
-          "_id": "1c40dc1899aa520d15171d71",
+          "_id": "b842b509b75e05b8b5e2eabf",
           "_tpl": "68712bd4251b8d4c6c04ec19",
-          "parentId": "1eff7e0b2d8ebb074769cbdc",
+          "parentId": "c139dfc272d6a535279e000a",
           "slotId": "mod_mount_002"
         },
         {
-          "_id": "cd94d9a7d17c4d2f88fcb304",
-          "_tpl": "618b9643526131765025ab35",
-          "parentId": "1c40dc1899aa520d15171d71",
-          "slotId": "mod_scope"
+          "_id": "b4b36034ff679bfcc23d7b5b",
+          "_tpl": "68712a7d505fed5f370b1633",
+          "parentId": "c139dfc272d6a535279e000a",
+          "slotId": "mod_mount_003"
         },
         {
-          "_id": "450ec07423eaa68f34428216",
-          "_tpl": "5b3b99475acfc432ff4dcbee",
-          "parentId": "cd94d9a7d17c4d2f88fcb304",
-          "slotId": "mod_scope",
+          "_id": "e069adb5aceaef2155e66390",
+          "_tpl": "5fb6567747ce63734e3fa1dc",
+          "parentId": "c139dfc272d6a535279e000a",
+          "slotId": "mod_sight_front",
           "upd": {
             "Sight": {
               "ScopesCurrentCalibPointIndexes": [
@@ -449,15 +437,27 @@
           }
         },
         {
-          "_id": "f9f06254810c90e8736bbbca",
-          "_tpl": "618b9671d14d6d5ab879c5ea",
-          "parentId": "cd94d9a7d17c4d2f88fcb304",
-          "slotId": "mod_mount"
+          "_id": "a52669c18658054837afa641",
+          "_tpl": "68bedc0365e7dcf94f0cb0fc",
+          "parentId": "c65d30302cb4c58fe46b3118",
+          "slotId": "mod_tactical",
+          "upd": {
+            "Light": {
+              "IsActive": true,
+              "SelectedMode": 1
+            }
+          }
         },
         {
-          "_id": "ed13809293e7751b54db1009",
+          "_id": "49a454e8d4478c217bff80b1",
+          "_tpl": "618b9643526131765025ab35",
+          "parentId": "b842b509b75e05b8b5e2eabf",
+          "slotId": "mod_scope"
+        },
+        {
+          "_id": "8ac5e4c4486c0296f0c89280",
           "_tpl": "5fb6564947ce63734e3fa1da",
-          "parentId": "1c40dc1899aa520d15171d71",
+          "parentId": "b842b509b75e05b8b5e2eabf",
           "slotId": "mod_sight_rear",
           "upd": {
             "Sight": {
@@ -473,16 +473,10 @@
           }
         },
         {
-          "_id": "908cd2baaa9d43b9b2baa4f4",
-          "_tpl": "68712a7d505fed5f370b1633",
-          "parentId": "1eff7e0b2d8ebb074769cbdc",
-          "slotId": "mod_mount_003"
-        },
-        {
-          "_id": "3d8c0b214d398fe63e2260a7",
-          "_tpl": "5fb6567747ce63734e3fa1dc",
-          "parentId": "1eff7e0b2d8ebb074769cbdc",
-          "slotId": "mod_sight_front",
+          "_id": "7ef10fa6c300cef181d6be9a",
+          "_tpl": "5b3b99475acfc432ff4dcbee",
+          "parentId": "49a454e8d4478c217bff80b1",
+          "slotId": "mod_scope",
           "upd": {
             "Sight": {
               "ScopesCurrentCalibPointIndexes": [
@@ -495,16 +489,22 @@
               "ScopeZoomValue": 0
             }
           }
+        },
+        {
+          "_id": "5b7d7e0601ccc6e320160e45",
+          "_tpl": "618b9671d14d6d5ab879c5ea",
+          "parentId": "49a454e8d4478c217bff80b1",
+          "slotId": "mod_mount"
         }
       ]
     },
     {
       "name": "OMEGA III",
       "model": "Kalashnikov PKP 7.62x54R infantry machine gun",
-      "root": "b3f21646d1a6b92cd82c189d",
+      "root": "6b5ac313a4ef377d2d0806bf",
       "items": [
         {
-          "_id": "b3f21646d1a6b92cd82c189d",
+          "_id": "6b5ac313a4ef377d2d0806bf",
           "_tpl": "64ca3d3954fc657e230529cc",
           "upd": {
             "FireMode": {
@@ -513,93 +513,93 @@
           }
         },
         {
-          "_id": "ec11bae13a461ea450de94b6",
+          "_id": "861598e903db701637690147",
           "_tpl": "5b30ac585acfc433000eb79c",
-          "parentId": "b3f21646d1a6b92cd82c189d",
+          "parentId": "6b5ac313a4ef377d2d0806bf",
           "slotId": "mod_pistolgrip"
         },
         {
-          "_id": "7b3562f0c7622bf4d431de42",
+          "_id": "2f2a0d402d4d8d611c15b791",
           "_tpl": "646372518610c40fc20204e8",
-          "parentId": "b3f21646d1a6b92cd82c189d",
+          "parentId": "6b5ac313a4ef377d2d0806bf",
           "slotId": "mod_magazine"
         },
         {
-          "_id": "2c1987abc37d0ba3676615a7",
+          "_id": "e6d8863bc71ff3548abb713e",
           "_tpl": "6a182c39b913af92800d8b5d",
-          "parentId": "b3f21646d1a6b92cd82c189d",
+          "parentId": "6b5ac313a4ef377d2d0806bf",
           "slotId": "mod_stock"
         },
         {
-          "_id": "6710b14f176f92ca9ee08e80",
-          "_tpl": "5c793fb92e221644f31bfb64",
-          "parentId": "2c1987abc37d0ba3676615a7",
-          "slotId": "mod_stock"
-        },
-        {
-          "_id": "3dad0a9e288976e22b204242",
-          "_tpl": "6984b82c5aab442620032fe8",
-          "parentId": "6710b14f176f92ca9ee08e80",
-          "slotId": "mod_stock_001"
-        },
-        {
-          "_id": "e77013d1f45e4b96ce6afb9e",
+          "_id": "3664f1e95a07e57e24c9d6fd",
           "_tpl": "646371faf2404ab67905c8e9",
-          "parentId": "b3f21646d1a6b92cd82c189d",
+          "parentId": "6b5ac313a4ef377d2d0806bf",
           "slotId": "mod_barrel"
         },
         {
-          "_id": "d0adefb1f6913c6ab285564b",
-          "_tpl": "6492ef63cfcf7c89e701abf1",
-          "parentId": "e77013d1f45e4b96ce6afb9e",
-          "slotId": "mod_muzzle"
-        },
-        {
-          "_id": "cb15b1170a2b015436f4e6ab",
+          "_id": "fae2fa7932ba5756b7faf156",
           "_tpl": "6491c6f6ef312a876705191b",
-          "parentId": "b3f21646d1a6b92cd82c189d",
+          "parentId": "6b5ac313a4ef377d2d0806bf",
           "slotId": "mod_handguard"
         },
         {
-          "_id": "037c2a73f98e83844c0140a1",
+          "_id": "037f797cc83d02ede54747fe",
+          "_tpl": "591ee00d86f774592f7b841e",
+          "parentId": "6b5ac313a4ef377d2d0806bf",
+          "slotId": "mod_scope"
+        },
+        {
+          "_id": "6d1ea5c42a8be82f20a7514c",
+          "_tpl": "5c793fb92e221644f31bfb64",
+          "parentId": "e6d8863bc71ff3548abb713e",
+          "slotId": "mod_stock"
+        },
+        {
+          "_id": "713c43e49a88a011f9d7a5b8",
+          "_tpl": "6492ef63cfcf7c89e701abf1",
+          "parentId": "3664f1e95a07e57e24c9d6fd",
+          "slotId": "mod_muzzle"
+        },
+        {
+          "_id": "3baf3b5db80cfe8b13e7bd9a",
           "_tpl": "544909bb4bdc2d6f028b4577",
-          "parentId": "cb15b1170a2b015436f4e6ab",
+          "parentId": "fae2fa7932ba5756b7faf156",
           "slotId": "mod_tactical_001",
           "upd": {
             "Light": {
               "IsActive": true,
-              "SelectedMode": 1
+              "SelectedMode": 0
             }
           }
         },
         {
-          "_id": "e746bbd2269e4413ed0a48a4",
+          "_id": "bab6dd00ab2be92b95b5a385",
           "_tpl": "5c1cd46f2e22164bef5cfedb",
-          "parentId": "cb15b1170a2b015436f4e6ab",
+          "parentId": "fae2fa7932ba5756b7faf156",
           "slotId": "mod_foregrip"
         },
         {
-          "_id": "a594ba435b282ff17655cd21",
-          "_tpl": "591ee00d86f774592f7b841e",
-          "parentId": "b3f21646d1a6b92cd82c189d",
-          "slotId": "mod_scope"
-        },
-        {
-          "_id": "a95d26dff0973d25b69f92ec",
+          "_id": "7d88f980135da7293220d9b2",
           "_tpl": "5c064c400db834001d23f468",
-          "parentId": "a594ba435b282ff17655cd21",
+          "parentId": "037f797cc83d02ede54747fe",
           "slotId": "mod_scope"
         },
         {
-          "_id": "84f4e6ba4b6828f441eb6b27",
+          "_id": "da5e8ea4a0c8970022ac5527",
+          "_tpl": "6984b82c5aab442620032fe8",
+          "parentId": "6d1ea5c42a8be82f20a7514c",
+          "slotId": "mod_stock_001"
+        },
+        {
+          "_id": "620a61f908433f5cee2696f3",
           "_tpl": "618b9643526131765025ab35",
-          "parentId": "a95d26dff0973d25b69f92ec",
+          "parentId": "7d88f980135da7293220d9b2",
           "slotId": "mod_scope"
         },
         {
-          "_id": "ff5e6ddae54f49ea4dc7081c",
+          "_id": "3b996e5e9a200a78a3d6dea7",
           "_tpl": "5b3b99475acfc432ff4dcbee",
-          "parentId": "84f4e6ba4b6828f441eb6b27",
+          "parentId": "620a61f908433f5cee2696f3",
           "slotId": "mod_scope",
           "upd": {
             "Sight": {
@@ -615,9 +615,9 @@
           }
         },
         {
-          "_id": "97ecdb1e5d450a8db101c4fd",
+          "_id": "44547576e67a45a218a6cfcf",
           "_tpl": "618b9671d14d6d5ab879c5ea",
-          "parentId": "84f4e6ba4b6828f441eb6b27",
+          "parentId": "620a61f908433f5cee2696f3",
           "slotId": "mod_mount"
         }
       ]
@@ -625,10 +625,10 @@
     {
       "name": "OMEGA IV",
       "model": "Radian Weapons Model 1 FA 5.56x45 assault rifle",
-      "root": "b234b5f334d4b40d4089cb96",
+      "root": "01bc3a7609568c1ca8e17e45",
       "items": [
         {
-          "_id": "b234b5f334d4b40d4089cb96",
+          "_id": "01bc3a7609568c1ca8e17e45",
           "_tpl": "6895bb82c4519957df062f82",
           "upd": {
             "FireMode": {
@@ -637,117 +637,57 @@
           }
         },
         {
-          "_id": "936dcdb6826e363a5af99b29",
+          "_id": "ce7802cc085edf2339c1c930",
           "_tpl": "5b07db875acfc40dc528a5f6",
-          "parentId": "b234b5f334d4b40d4089cb96",
+          "parentId": "01bc3a7609568c1ca8e17e45",
           "slotId": "mod_pistol_grip"
         },
         {
-          "_id": "b69a4cc788f735717de71f99",
+          "_id": "509c0fc1ffaa6baa668a1d04",
           "_tpl": "59c1383d86f774290a37e0ca",
-          "parentId": "b234b5f334d4b40d4089cb96",
+          "parentId": "01bc3a7609568c1ca8e17e45",
           "slotId": "mod_magazine"
         },
         {
-          "_id": "1bcd1713e0e758c0a4976c0e",
+          "_id": "c231706e99c841768fcab93d",
           "_tpl": "63f5ed14534b2c3d5479a677",
-          "parentId": "b234b5f334d4b40d4089cb96",
+          "parentId": "01bc3a7609568c1ca8e17e45",
           "slotId": "mod_reciever"
         },
         {
-          "_id": "ef0a2f8715a6a21f96f6c56e",
+          "_id": "ef131919b025281d1370c517",
+          "_tpl": "5a33ca0fc4a282000d72292f",
+          "parentId": "01bc3a7609568c1ca8e17e45",
+          "slotId": "mod_stock"
+        },
+        {
+          "_id": "18aec449c58a86a0e4ce43b6",
+          "_tpl": "6895bf08e2d16810ba0bf43e",
+          "parentId": "01bc3a7609568c1ca8e17e45",
+          "slotId": "mod_charge"
+        },
+        {
+          "_id": "a9904740ab324c58ed8eecf3",
           "_tpl": "618b9643526131765025ab35",
-          "parentId": "1bcd1713e0e758c0a4976c0e",
+          "parentId": "c231706e99c841768fcab93d",
           "slotId": "mod_scope"
         },
         {
-          "_id": "2f350d5dd04a95bfdf685728",
-          "_tpl": "5b3b99475acfc432ff4dcbee",
-          "parentId": "ef0a2f8715a6a21f96f6c56e",
-          "slotId": "mod_scope",
-          "upd": {
-            "Sight": {
-              "ScopesCurrentCalibPointIndexes": [
-                0
-              ],
-              "ScopesSelectedModes": [
-                0
-              ],
-              "SelectedScope": 0,
-              "ScopeZoomValue": 0
-            }
-          }
-        },
-        {
-          "_id": "1de7ebc64753f1a484f8b2f0",
-          "_tpl": "618b9671d14d6d5ab879c5ea",
-          "parentId": "ef0a2f8715a6a21f96f6c56e",
-          "slotId": "mod_mount"
-        },
-        {
-          "_id": "ec292ba61920fc15bcc07920",
+          "_id": "f59ecb25f740795fc98e203a",
           "_tpl": "63d3d44a2a49307baf09386d",
-          "parentId": "1bcd1713e0e758c0a4976c0e",
+          "parentId": "c231706e99c841768fcab93d",
           "slotId": "mod_barrel"
         },
         {
-          "_id": "1d63314ecb3bf74a3fc015af",
-          "_tpl": "68c294b9eb59c46bf6070536",
-          "parentId": "ec292ba61920fc15bcc07920",
-          "slotId": "mod_muzzle"
-        },
-        {
-          "_id": "663cbed525b66af38cf715f2",
-          "_tpl": "63d3ce281fe77d0f2801859e",
-          "parentId": "ec292ba61920fc15bcc07920",
-          "slotId": "mod_gas_block"
-        },
-        {
-          "_id": "1adb39a76bb7a484844da187",
+          "_id": "82cb6ef8672b5877526aba21",
           "_tpl": "68a5dc0c2cd64a8b58023b87",
-          "parentId": "1bcd1713e0e758c0a4976c0e",
+          "parentId": "c231706e99c841768fcab93d",
           "slotId": "mod_handguard"
         },
         {
-          "_id": "feb5cd18ec9e42a3badbd8d6",
-          "_tpl": "68a6fbb07279296357007ce2",
-          "parentId": "1adb39a76bb7a484844da187",
-          "slotId": "mod_handguard"
-        },
-        {
-          "_id": "05a954e5ef8a8e1a2d319e01",
-          "_tpl": "68a6e8fd4ac5b037cb0e9b86",
-          "parentId": "feb5cd18ec9e42a3badbd8d6",
-          "slotId": "mod_mount_000"
-        },
-        {
-          "_id": "57e01fce99cb39730665a0b6",
-          "_tpl": "5b7be47f5acfc400170e2dd2",
-          "parentId": "05a954e5ef8a8e1a2d319e01",
-          "slotId": "mod_mount"
-        },
-        {
-          "_id": "aae1f86cad3a69a7ff4b8c98",
-          "_tpl": "68bedc0365e7dcf94f0cb0fc",
-          "parentId": "57e01fce99cb39730665a0b6",
-          "slotId": "mod_tactical",
-          "upd": {
-            "Light": {
-              "IsActive": true,
-              "SelectedMode": 1
-            }
-          }
-        },
-        {
-          "_id": "9cd391903a1ec644ccc46165",
-          "_tpl": "665d5d9e338229cfd6078da1",
-          "parentId": "feb5cd18ec9e42a3badbd8d6",
-          "slotId": "mod_foregrip"
-        },
-        {
-          "_id": "ddaa1c5178c2ce7791c0c479",
+          "_id": "ae3a508a58cf7a7dd09645a8",
           "_tpl": "5fb6564947ce63734e3fa1da",
-          "parentId": "1bcd1713e0e758c0a4976c0e",
+          "parentId": "c231706e99c841768fcab93d",
           "slotId": "mod_sight_rear",
           "upd": {
             "Sight": {
@@ -763,32 +703,92 @@
           }
         },
         {
-          "_id": "6440bd84c7c867ef38f5213c",
-          "_tpl": "5a33ca0fc4a282000d72292f",
-          "parentId": "b234b5f334d4b40d4089cb96",
-          "slotId": "mod_stock"
-        },
-        {
-          "_id": "0efa00c8afca8f21baa42feb",
+          "_id": "65e0412bd72e3bd879fa1a8f",
           "_tpl": "5d44069ca4b9361ebd26fc37",
-          "parentId": "6440bd84c7c867ef38f5213c",
+          "parentId": "ef131919b025281d1370c517",
           "slotId": "mod_stock"
         },
         {
-          "_id": "711dcfd3343136a5567f7914",
-          "_tpl": "6895bf08e2d16810ba0bf43e",
-          "parentId": "b234b5f334d4b40d4089cb96",
-          "slotId": "mod_charge"
+          "_id": "5d2d41147f5a0e87db6a8de7",
+          "_tpl": "5b3b99475acfc432ff4dcbee",
+          "parentId": "a9904740ab324c58ed8eecf3",
+          "slotId": "mod_scope",
+          "upd": {
+            "Sight": {
+              "ScopesCurrentCalibPointIndexes": [
+                0
+              ],
+              "ScopesSelectedModes": [
+                0
+              ],
+              "SelectedScope": 0,
+              "ScopeZoomValue": 0
+            }
+          }
+        },
+        {
+          "_id": "26f05bf22a6938607a2d1d63",
+          "_tpl": "618b9671d14d6d5ab879c5ea",
+          "parentId": "a9904740ab324c58ed8eecf3",
+          "slotId": "mod_mount"
+        },
+        {
+          "_id": "36370c8f3b3029c78ea36d5e",
+          "_tpl": "68c294b9eb59c46bf6070536",
+          "parentId": "f59ecb25f740795fc98e203a",
+          "slotId": "mod_muzzle"
+        },
+        {
+          "_id": "19dad47314e506ce9ea1a5ff",
+          "_tpl": "63d3ce281fe77d0f2801859e",
+          "parentId": "f59ecb25f740795fc98e203a",
+          "slotId": "mod_gas_block"
+        },
+        {
+          "_id": "11286658a75f52cddfcbc713",
+          "_tpl": "68a6fbb07279296357007ce2",
+          "parentId": "82cb6ef8672b5877526aba21",
+          "slotId": "mod_handguard"
+        },
+        {
+          "_id": "fd01d348cade7347e7ce928e",
+          "_tpl": "68a6e8fd4ac5b037cb0e9b86",
+          "parentId": "11286658a75f52cddfcbc713",
+          "slotId": "mod_mount_000"
+        },
+        {
+          "_id": "82238f1fccbf146fd84b6f4d",
+          "_tpl": "665d5d9e338229cfd6078da1",
+          "parentId": "11286658a75f52cddfcbc713",
+          "slotId": "mod_foregrip"
+        },
+        {
+          "_id": "c3ccafff81771bd5fe27f131",
+          "_tpl": "5b7be47f5acfc400170e2dd2",
+          "parentId": "fd01d348cade7347e7ce928e",
+          "slotId": "mod_mount"
+        },
+        {
+          "_id": "66cfd28a651187548d154a9a",
+          "_tpl": "68bedc0365e7dcf94f0cb0fc",
+          "parentId": "c3ccafff81771bd5fe27f131",
+          "slotId": "mod_tactical",
+          "upd": {
+            "Light": {
+              "IsActive": true,
+              "SelectedMode": 0
+            }
+          }
         }
       ]
     },
     {
       "name": "OMEGA V",
       "model": "Desert Tech MDR 7.62x51 assault rifle",
-      "root": "90c8ddbc5fed638493f9e750",
+      "root": "b0cb56ebfb80cd3a564bea6e",
       "items": [
         {
-          "_id": "90c8ddbc5fed638493f9e750",
+          "_id": "b0cb56ebfb80cd3a564bea6e",
           "_tpl": "5dcbd56fdbd3d91b3e5468d5",
           "upd": {
             "FireMode": {
@@ -797,51 +797,69 @@
           }
         },
         {
-          "_id": "63606babdc19d14b3d6bd6cd",
+          "_id": "5311c92185af2b602dcffd36",
           "_tpl": "5dcbd6dddbd3d91b3e5468de",
-          "parentId": "90c8ddbc5fed638493f9e750",
+          "parentId": "b0cb56ebfb80cd3a564bea6e",
           "slotId": "mod_pistol_grip"
         },
         {
-          "_id": "b8800c920f94d04dda87f298",
+          "_id": "2bec12a42ef8d00d8d1bdc41",
           "_tpl": "6761770e48fa5c377e06fc3c",
-          "parentId": "90c8ddbc5fed638493f9e750",
+          "parentId": "b0cb56ebfb80cd3a564bea6e",
           "slotId": "mod_magazine"
         },
         {
-          "_id": "235cf2b6a178fbf1675ef4af",
+          "_id": "8d5ec373135c637f3db697c5",
           "_tpl": "680f5953b93ecb502102816a",
-          "parentId": "90c8ddbc5fed638493f9e750",
+          "parentId": "b0cb56ebfb80cd3a564bea6e",
           "slotId": "mod_handguard"
         },
         {
-          "_id": "0bc3c0ff6fbfdf6655b782db",
-          "_tpl": "651a8bf3a8520e48047bf708",
-          "parentId": "235cf2b6a178fbf1675ef4af",
-          "slotId": "mod_mount_000"
+          "_id": "28c0f54a170c5df682b90520",
+          "_tpl": "5dcbe9431e1f4616d354987e",
+          "parentId": "b0cb56ebfb80cd3a564bea6e",
+          "slotId": "mod_barrel"
         },
         {
-          "_id": "539ef4cfa5b9c2bf38b9229d",
-          "_tpl": "6269220d70b6c02e665f2635",
-          "parentId": "235cf2b6a178fbf1675ef4af",
-          "slotId": "mod_mount_002"
+          "_id": "f407f5cde36e746d573fb782",
+          "_tpl": "618b9643526131765025ab35",
+          "parentId": "b0cb56ebfb80cd3a564bea6e",
+          "slotId": "mod_scope"
         },
         {
-          "_id": "9392cefd660daa560eeffc1f",
-          "_tpl": "544909bb4bdc2d6f028b4577",
-          "parentId": "539ef4cfa5b9c2bf38b9229d",
-          "slotId": "mod_tactical",
+          "_id": "f1731df3084e88e0683568ed",
+          "_tpl": "5fb6564947ce63734e3fa1da",
+          "parentId": "b0cb56ebfb80cd3a564bea6e",
+          "slotId": "mod_sight_rear",
           "upd": {
-            "Light": {
-              "IsActive": true,
-              "SelectedMode": 1
+            "Sight": {
+              "ScopesCurrentCalibPointIndexes": [
+                0
+              ],
+              "ScopesSelectedModes": [
+                0
+              ],
+              "SelectedScope": 0,
+              "ScopeZoomValue": 0
             }
           }
         },
         {
-          "_id": "195d46504e322f138f532853",
+          "_id": "0e4100a84e534b6cfa0257e6",
+          "_tpl": "651a8bf3a8520e48047bf708",
+          "parentId": "8d5ec373135c637f3db697c5",
+          "slotId": "mod_mount_000"
+        },
+        {
+          "_id": "fb5fcb11a38a2d1a56a169c6",
+          "_tpl": "6269220d70b6c02e665f2635",
+          "parentId": "8d5ec373135c637f3db697c5",
+          "slotId": "mod_mount_002"
+        },
+        {
+          "_id": "dd2d921f57faec87c8617920",
           "_tpl": "5fb6567747ce63734e3fa1dc",
-          "parentId": "235cf2b6a178fbf1675ef4af",
+          "parentId": "8d5ec373135c637f3db697c5",
           "slotId": "mod_sight_front",
           "upd": {
             "Sight": {
@@ -857,39 +875,21 @@
           }
         },
         {
-          "_id": "7b047d9464b862d0f2ce0653",
+          "_id": "388dbf963c9bff9a0ae5bdd5",
           "_tpl": "680f6d9a4d7624d36e06527b",
-          "parentId": "235cf2b6a178fbf1675ef4af",
+          "parentId": "8d5ec373135c637f3db697c5",
           "slotId": "mod_bipod"
         },
         {
-          "_id": "71b7b957494bd9d2378d79c7",
-          "_tpl": "5dcbe9431e1f4616d354987e",
-          "parentId": "90c8ddbc5fed638493f9e750",
-          "slotId": "mod_barrel"
-        },
-        {
-          "_id": "291d1d7d5cdfed8a5271233d",
+          "_id": "04cefc1a1194c7967e902a4f",
           "_tpl": "6a158e63060f61ca2c03e096",
-          "parentId": "71b7b957494bd9d2378d79c7",
+          "parentId": "28c0f54a170c5df682b90520",
           "slotId": "mod_muzzle"
         },
         {
-          "_id": "a488db9f5e7f169d07c859a6",
-          "_tpl": "6a158e4abf497aade10030e0",
-          "parentId": "291d1d7d5cdfed8a5271233d",
-          "slotId": "mod_muzzle"
-        },
-        {
-          "_id": "bc0c732e9c514ea2c734d94a",
-          "_tpl": "618b9643526131765025ab35",
-          "parentId": "90c8ddbc5fed638493f9e750",
-          "slotId": "mod_scope"
-        },
-        {
-          "_id": "284dece8f01c46d5cd12ce89",
+          "_id": "6129e3ce85b5d52aa4419fc5",
           "_tpl": "5b3b99475acfc432ff4dcbee",
-          "parentId": "bc0c732e9c514ea2c734d94a",
+          "parentId": "f407f5cde36e746d573fb782",
           "slotId": "mod_scope",
           "upd": {
             "Sight": {
@@ -905,38 +905,38 @@
           }
         },
         {
-          "_id": "45091cf25ea4415c0b2b3232",
+          "_id": "48ee20546f0e3203e1ec93a2",
           "_tpl": "618b9671d14d6d5ab879c5ea",
-          "parentId": "bc0c732e9c514ea2c734d94a",
+          "parentId": "f407f5cde36e746d573fb782",
           "slotId": "mod_mount"
         },
         {
-          "_id": "63d3eba8d6a63616267ad477",
-          "_tpl": "5fb6564947ce63734e3fa1da",
-          "parentId": "90c8ddbc5fed638493f9e750",
-          "slotId": "mod_sight_rear",
+          "_id": "1aaef5336f8d6e376fcccd30",
+          "_tpl": "544909bb4bdc2d6f028b4577",
+          "parentId": "fb5fcb11a38a2d1a56a169c6",
+          "slotId": "mod_tactical",
           "upd": {
-            "Sight": {
-              "ScopesCurrentCalibPointIndexes": [
-                0
-              ],
-              "ScopesSelectedModes": [
-                0
-              ],
-              "SelectedScope": 0,
-              "ScopeZoomValue": 0
+            "Light": {
+              "IsActive": true,
+              "SelectedMode": 1
             }
           }
+        },
+        {
+          "_id": "dc3a095ca5cafa141576953f",
+          "_tpl": "6a158e4abf497aade10030e0",
+          "parentId": "04cefc1a1194c7967e902a4f",
+          "slotId": "mod_muzzle"
         }
       ]
     },
     {
       "name": "OMEGA VI",
       "model": "SWORD International Mk-18 .338 LM marksman rifle",
-      "root": "e3c1aaa7791dbefff0125fb6",
+      "root": "9e4ea7d5f114e5f6436f03e0",
       "items": [
         {
-          "_id": "e3c1aaa7791dbefff0125fb6",
+          "_id": "9e4ea7d5f114e5f6436f03e0",
           "_tpl": "5fc22d7c187fea44d52eda44",
           "upd": {
             "FireMode": {
@@ -945,45 +945,75 @@
           }
         },
         {
-          "_id": "6fa15d7a3a4362dc1fbdc631",
+          "_id": "15163dcb7e061eb97136a9ac",
           "_tpl": "6985eb089edef67ade080b72",
-          "parentId": "e3c1aaa7791dbefff0125fb6",
+          "parentId": "9e4ea7d5f114e5f6436f03e0",
           "slotId": "mod_pistol_grip"
         },
         {
-          "_id": "b474c0ff5803334033826107",
+          "_id": "1b4d57acd1c35d6359335f52",
           "_tpl": "5fc23426900b1d5091531e15",
-          "parentId": "e3c1aaa7791dbefff0125fb6",
+          "parentId": "9e4ea7d5f114e5f6436f03e0",
           "slotId": "mod_magazine"
         },
         {
-          "_id": "ebcc379d0cc8782dfbb6e0ef",
+          "_id": "77c0bf42f228a9d884646120",
           "_tpl": "5c793fc42e221600114ca25d",
-          "parentId": "e3c1aaa7791dbefff0125fb6",
+          "parentId": "9e4ea7d5f114e5f6436f03e0",
           "slotId": "mod_stock_001"
         },
         {
-          "_id": "c7d4d6980239af422145d3f5",
-          "_tpl": "6985ec9fc848f05f4600f6b9",
-          "parentId": "ebcc379d0cc8782dfbb6e0ef",
-          "slotId": "mod_stock_003"
-        },
-        {
-          "_id": "23c547201e948845c9934e90",
+          "_id": "8ad339b6117973f807fff1a0",
           "_tpl": "5fc278107283c4046c581489",
-          "parentId": "e3c1aaa7791dbefff0125fb6",
+          "parentId": "9e4ea7d5f114e5f6436f03e0",
           "slotId": "mod_reciever"
         },
         {
-          "_id": "a8148027f2592aea50beed8a",
+          "_id": "312f3c63e16d350e40f9d126",
+          "_tpl": "6985ec9fc848f05f4600f6b9",
+          "parentId": "77c0bf42f228a9d884646120",
+          "slotId": "mod_stock_003"
+        },
+        {
+          "_id": "b82c9b029e40ca1feb83c7df",
           "_tpl": "618bab21526131765025ab3f",
-          "parentId": "23c547201e948845c9934e90",
+          "parentId": "8ad339b6117973f807fff1a0",
           "slotId": "mod_scope"
         },
         {
-          "_id": "45d36809928b19902ee7931c",
+          "_id": "6b4c10b637e00b6511874fba",
+          "_tpl": "5fc23678ab884124df0cd590",
+          "parentId": "8ad339b6117973f807fff1a0",
+          "slotId": "mod_barrel"
+        },
+        {
+          "_id": "69265042736124333f39ea4a",
+          "_tpl": "5fc235db2770a0045c59c683",
+          "parentId": "8ad339b6117973f807fff1a0",
+          "slotId": "mod_handguard"
+        },
+        {
+          "_id": "2716345347cc04834d55783c",
+          "_tpl": "5fb6564947ce63734e3fa1da",
+          "parentId": "8ad339b6117973f807fff1a0",
+          "slotId": "mod_sight_rear",
+          "upd": {
+            "Sight": {
+              "ScopesCurrentCalibPointIndexes": [
+                0
+              ],
+              "ScopesSelectedModes": [
+                0
+              ],
+              "SelectedScope": 0,
+              "ScopeZoomValue": 0
+            }
+          }
+        },
+        {
+          "_id": "7e4caa529cad30391fc3bf6d",
           "_tpl": "618ba27d9008e4636a67f61d",
-          "parentId": "a8148027f2592aea50beed8a",
+          "parentId": "b82c9b029e40ca1feb83c7df",
           "slotId": "mod_scope",
           "upd": {
             "Sight": {
@@ -999,63 +1029,33 @@
           }
         },
         {
-          "_id": "51d765d385b4a5df1a49ae68",
+          "_id": "46fcedfd3b57bad9a3acec1d",
           "_tpl": "618ba91477b82356f91ae0e8",
-          "parentId": "a8148027f2592aea50beed8a",
+          "parentId": "b82c9b029e40ca1feb83c7df",
           "slotId": "mod_mount"
         },
         {
-          "_id": "9cb2385f94c164a310ca265e",
-          "_tpl": "5fc23678ab884124df0cd590",
-          "parentId": "23c547201e948845c9934e90",
-          "slotId": "mod_barrel"
-        },
-        {
-          "_id": "734dbd14bd897b98ec975240",
+          "_id": "ba77fa346435c7beecbf6ad8",
           "_tpl": "612e0d81290d254f5e6b291a",
-          "parentId": "9cb2385f94c164a310ca265e",
+          "parentId": "6b4c10b637e00b6511874fba",
           "slotId": "mod_muzzle"
         },
         {
-          "_id": "e3b4ab4e751ab2d98f812882",
-          "_tpl": "612e0e04568c120fdd294258",
-          "parentId": "734dbd14bd897b98ec975240",
-          "slotId": "mod_muzzle"
-        },
-        {
-          "_id": "b0d25dd6842656208caa5406",
+          "_id": "6354ce82fd87c720aff8f117",
           "_tpl": "5fc2360f900b1d5091531e19",
-          "parentId": "9cb2385f94c164a310ca265e",
+          "parentId": "6b4c10b637e00b6511874fba",
           "slotId": "mod_gas_block"
         },
         {
-          "_id": "26c522b347bb76df69306e9e",
-          "_tpl": "5fc235db2770a0045c59c683",
-          "parentId": "23c547201e948845c9934e90",
-          "slotId": "mod_handguard"
-        },
-        {
-          "_id": "90d7b9d742a0b783508cf05c",
+          "_id": "3629f057aeb5c1ac68700f34",
           "_tpl": "6269220d70b6c02e665f2635",
-          "parentId": "26c522b347bb76df69306e9e",
+          "parentId": "69265042736124333f39ea4a",
           "slotId": "mod_mount_002"
         },
         {
-          "_id": "49c83c5e241ae9670a92c3e7",
-          "_tpl": "544909bb4bdc2d6f028b4577",
-          "parentId": "90d7b9d742a0b783508cf05c",
-          "slotId": "mod_tactical",
-          "upd": {
-            "Light": {
-              "IsActive": true,
-              "SelectedMode": 1
-            }
-          }
-        },
-        {
-          "_id": "9e0761ef9c973030d6ccdc9d",
+          "_id": "515757880f73295e2dd4710a",
           "_tpl": "5fb6567747ce63734e3fa1dc",
-          "parentId": "26c522b347bb76df69306e9e",
+          "parentId": "69265042736124333f39ea4a",
           "slotId": "mod_sight_front",
           "upd": {
             "Sight": {
@@ -1071,44 +1071,44 @@
           }
         },
         {
-          "_id": "7e49c044086eec970c899468",
+          "_id": "76ac5501039b40a52241279b",
           "_tpl": "5b7be4895acfc400170e2dd5",
-          "parentId": "26c522b347bb76df69306e9e",
+          "parentId": "69265042736124333f39ea4a",
           "slotId": "mod_foregrip"
         },
         {
-          "_id": "900ba2eb3d673811a994d40e",
-          "_tpl": "655dccfdbdcc6b5df71382b6",
-          "parentId": "7e49c044086eec970c899468",
-          "slotId": "mod_foregrip"
+          "_id": "debeea4f1ea2a60dbb756461",
+          "_tpl": "612e0e04568c120fdd294258",
+          "parentId": "ba77fa346435c7beecbf6ad8",
+          "slotId": "mod_muzzle"
         },
         {
-          "_id": "a867f7a130ca78980d0990e8",
-          "_tpl": "5fb6564947ce63734e3fa1da",
-          "parentId": "23c547201e948845c9934e90",
-          "slotId": "mod_sight_rear",
+          "_id": "04e186d8fa0ad0d9193a822e",
+          "_tpl": "544909bb4bdc2d6f028b4577",
+          "parentId": "3629f057aeb5c1ac68700f34",
+          "slotId": "mod_tactical",
           "upd": {
-            "Sight": {
-              "ScopesCurrentCalibPointIndexes": [
-                0
-              ],
-              "ScopesSelectedModes": [
-                0
-              ],
-              "SelectedScope": 0,
-              "ScopeZoomValue": 0
+            "Light": {
+              "IsActive": true,
+              "SelectedMode": 3
             }
           }
+        },
+        {
+          "_id": "f6d2bec3c7b97d14f1fa506c",
+          "_tpl": "655dccfdbdcc6b5df71382b6",
+          "parentId": "76ac5501039b40a52241279b",
+          "slotId": "mod_foregrip"
         }
       ]
     },
     {
       "name": "OMEGA VII",
       "model": "Glock 18C 9x19 machine pistol",
-      "root": "612a31f97be553e23f7f3ed5",
+      "root": "a43398adb4faa74cb4e2287f",
       "items": [
         {
-          "_id": "612a31f97be553e23f7f3ed5",
+          "_id": "a43398adb4faa74cb4e2287f",
           "_tpl": "5b1fa9b25acfc40018633c01",
           "upd": {
             "FireMode": {
@@ -1117,39 +1117,63 @@
           }
         },
         {
-          "_id": "1ce6fe44ad59659f3ae6c9be",
+          "_id": "35a87fe65c895611246f646b",
           "_tpl": "5b1fa9ea5acfc40018633c0a",
-          "parentId": "612a31f97be553e23f7f3ed5",
+          "parentId": "a43398adb4faa74cb4e2287f",
           "slotId": "mod_barrel"
         },
         {
-          "_id": "b51869705a64e54236041e2a",
+          "_id": "13b3623d52ccb1716629459d",
           "_tpl": "5a7b4960e899ef197b331a2d",
-          "parentId": "612a31f97be553e23f7f3ed5",
+          "parentId": "a43398adb4faa74cb4e2287f",
           "slotId": "mod_pistol_grip"
         },
         {
-          "_id": "7964802de2f90c8ea634af22",
+          "_id": "f445c783cff31527e4a9aa0b",
           "_tpl": "5b1faa0f5acfc40dc528aeb5",
-          "parentId": "612a31f97be553e23f7f3ed5",
+          "parentId": "a43398adb4faa74cb4e2287f",
           "slotId": "mod_reciever"
         },
         {
-          "_id": "e96337010354e9b9dbe89ebb",
+          "_id": "af3dead3df41c7d5cbb1e5f5",
           "_tpl": "5a718f958dc32e00094b97e7",
-          "parentId": "612a31f97be553e23f7f3ed5",
+          "parentId": "a43398adb4faa74cb4e2287f",
           "slotId": "mod_magazine"
         },
         {
-          "_id": "b0a4d279a5bf61f8aaa50e7b",
+          "_id": "dd71af77579047504155758f",
           "_tpl": "5a7b4900e899ef197b331a2a",
-          "parentId": "612a31f97be553e23f7f3ed5",
+          "parentId": "a43398adb4faa74cb4e2287f",
           "slotId": "mod_tactical"
         },
         {
-          "_id": "abade57883e32fa80222c2c9",
-          "_tpl": "57ae0171245977343c27bfcf",
-          "parentId": "b0a4d279a5bf61f8aaa50e7b",
+          "_id": "9c157f29e1ead1a5e3fe8615",
+          "_tpl": "5d1c702ad7ad1a632267f429",
+          "parentId": "a43398adb4faa74cb4e2287f",
+          "slotId": "mod_stock"
+        },
+        {
+          "_id": "78df298361fd98cc97fb9c86",
+          "_tpl": "5a33b2c9c4a282000c5a9511",
+          "parentId": "dd71af77579047504155758f",
+          "slotId": "mod_scope"
+        },
+        {
+          "_id": "b417aca17ed4b44b7095a490",
+          "_tpl": "560d657b4bdc2da74d8b4572",
+          "parentId": "dd71af77579047504155758f",
+          "slotId": "mod_tactical",
+          "upd": {
+            "Light": {
+              "IsActive": true,
+              "SelectedMode": 1
+            }
+          }
+        },
+        {
+          "_id": "4577a65ccaabcd5e42e6216b",
+          "_tpl": "688b44cb28bf8d85cd0ff108",
+          "parentId": "78df298361fd98cc97fb9c86",
           "slotId": "mod_scope",
           "upd": {
             "Sight": {
@@ -1163,24 +1187,6 @@
               "ScopeZoomValue": 0
             }
           }
-        },
-        {
-          "_id": "cca7e494ed137f0f6abb3067",
-          "_tpl": "560d657b4bdc2da74d8b4572",
-          "parentId": "b0a4d279a5bf61f8aaa50e7b",
-          "slotId": "mod_tactical",
-          "upd": {
-            "Light": {
-              "IsActive": false,
-              "SelectedMode": 1
-            }
-          }
-        },
-        {
-          "_id": "82defbbfb3cfeb28af2619df",
-          "_tpl": "5d1c702ad7ad1a632267f429",
-          "parentId": "612a31f97be553e23f7f3ed5",
-          "slotId": "mod_stock"
         }
       ]
     }
