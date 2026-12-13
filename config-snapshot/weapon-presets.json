@@ -102,6 +102,629 @@
       }
     ]
   ],
+  "ALPHA II": [
+    [
+      {
+        "tpl": "5bd70322209c4d00d7167b8f",
+        "parent": -1,
+        "slot": "",
+        "fullAuto": true,
+        "folded": false
+      },
+      {
+        "tpl": "5ba26586d4351e44f824b340",
+        "parent": 0,
+        "slot": "mod_magazine"
+      },
+      {
+        "tpl": "5ba26acdd4351e003562908e",
+        "parent": 0,
+        "slot": "mod_muzzle"
+      },
+      {
+        "tpl": "5ba26ae8d4351e00367f9bdb",
+        "parent": 2,
+        "slot": "mod_muzzle"
+      },
+      {
+        "tpl": "5fb6567747ce63734e3fa1dc",
+        "parent": 0,
+        "slot": "mod_sight_front",
+        "sight": true
+      },
+      {
+        "tpl": "5fb6564947ce63734e3fa1da",
+        "parent": 0,
+        "slot": "mod_sight_rear",
+        "sight": true
+      },
+      {
+        "tpl": "58d2664f86f7747fec5834f6",
+        "parent": 0,
+        "slot": "mod_scope"
+      },
+      {
+        "tpl": "58d268fc86f774111273f8c2",
+        "parent": 6,
+        "slot": "mod_scope",
+        "sight": true
+      },
+      {
+        "tpl": "6272370ee4013c5d7e31f418",
+        "parent": 0,
+        "slot": "mod_tactical_002",
+        "laserMode": 0
+      },
+      {
+        "tpl": "5bd704e7209c4d00d7167c31",
+        "parent": 0,
+        "slot": "mod_stock"
+      },
+      {
+        "tpl": "655df24fdf80b12750626d0a",
+        "parent": 0,
+        "slot": "mod_foregrip"
+      }
+    ],
+    [
+      {
+        "tpl": "5ba26586d4351e44f824b340",
+        "parent": -1,
+        "slot": ""
+      }
+    ],
+    [
+      {
+        "tpl": "5ba26586d4351e44f824b340",
+        "parent": -1,
+        "slot": ""
+      }
+    ]
+  ],
+  "BETA IV": [
+    [
+      {
+        "tpl": "56dee2bdd2720bc8328b4567",
+        "parent": -1,
+        "slot": ""
+      },
+      {
+        "tpl": "56deec93d2720bec348b4568",
+        "parent": 0,
+        "slot": "mod_barrel"
+      },
+      {
+        "tpl": "560838c94bdc2d77798b4569",
+        "parent": 1,
+        "slot": "mod_muzzle"
+      },
+      {
+        "tpl": "56deed6ed2720b4c698b4583",
+        "parent": 0,
+        "slot": "mod_handguard"
+      },
+      {
+        "tpl": "56deeefcd2720bc8328b4568",
+        "parent": 0,
+        "slot": "mod_magazine"
+      },
+      {
+        "tpl": "5bfe7fb30db8340018089fed",
+        "parent": 0,
+        "slot": "mod_stock"
+      },
+      {
+        "tpl": "5bfe86a20db834001d23e8f7",
+        "parent": 5,
+        "slot": "mod_stock"
+      },
+      {
+        "tpl": "5bfe89510db834001808a127",
+        "parent": 6,
+        "slot": "mod_stock"
+      },
+      {
+        "tpl": "606587d11246154cad35d635",
+        "parent": 7,
+        "slot": "mod_stock_000"
+      },
+      {
+        "tpl": "55d48a634bdc2d8b2f8b456a",
+        "parent": 0,
+        "slot": "mod_mount"
+      },
+      {
+        "tpl": "58d2664f86f7747fec5834f6",
+        "parent": 9,
+        "slot": "mod_scope"
+      },
+      {
+        "tpl": "58d268fc86f774111273f8c2",
+        "parent": 10,
+        "slot": "mod_scope",
+        "sight": true
+      },
+      {
+        "tpl": "55d48ebc4bdc2d8c2f8b456c",
+        "parent": 0,
+        "slot": "mod_mount_000"
+      },
+      {
+        "tpl": "6272370ee4013c5d7e31f418",
+        "parent": 12,
+        "slot": "mod_tactical_002",
+        "laserMode": 0
+      }
+    ]
+  ],
+  "BETA III": [
+    [
+      {
+        "tpl": "5fb64bc92b1b027b1f50bcf2",
+        "parent": -1,
+        "slot": "",
+        "fullAuto": true,
+        "folded": false
+      },
+      {
+        "tpl": "5fb651dc85f90547f674b6f4",
+        "parent": 0,
+        "slot": "mod_magazine"
+      },
+      {
+        "tpl": "5fb6567747ce63734e3fa1dc",
+        "parent": 0,
+        "slot": "mod_sight_front",
+        "sight": true
+      },
+      {
+        "tpl": "5fb6564947ce63734e3fa1da",
+        "parent": 0,
+        "slot": "mod_sight_rear",
+        "sight": true
+      },
+      {
+        "tpl": "58d2664f86f7747fec5834f6",
+        "parent": 0,
+        "slot": "mod_scope"
+      },
+      {
+        "tpl": "58d268fc86f774111273f8c2",
+        "parent": 4,
+        "slot": "mod_scope",
+        "sight": true
+      },
+      {
+        "tpl": "5fb6558ad6f0b2136f2d7eb7",
+        "parent": 0,
+        "slot": "mod_stock"
+      },
+      {
+        "tpl": "5fb653962b1b027b1f50bd03",
+        "parent": 0,
+        "slot": "mod_barrel"
+      },
+      {
+        "tpl": "5fb65424956329274326f316",
+        "parent": 7,
+        "slot": "mod_muzzle"
+      },
+      {
+        "tpl": "5fbb976df9986c4cff3fe5f2",
+        "parent": 0,
+        "slot": "mod_mount"
+      },
+      {
+        "tpl": "5c791e872e2216001219c40a",
+        "parent": 9,
+        "slot": "mod_foregrip"
+      },
+      {
+        "tpl": "5fce0f9b55375d18a253eff2",
+        "parent": 0,
+        "slot": "mod_mount_001"
+      },
+      {
+        "tpl": "5fce0f9b55375d18a253eff2",
+        "parent": 0,
+        "slot": "mod_mount_002"
+      },
+      {
+        "tpl": "6272370ee4013c5d7e31f418",
+        "parent": 12,
+        "slot": "mod_tactical",
+        "laserMode": 0
+      }
+    ],
+    [
+      {
+        "tpl": "5fb651dc85f90547f674b6f4",
+        "parent": -1,
+        "slot": ""
+      }
+    ],
+    [
+      {
+        "tpl": "5fb651dc85f90547f674b6f4",
+        "parent": -1,
+        "slot": ""
+      }
+    ]
+  ],
+  "BETA VI": [
+    [
+      {
+        "tpl": "57c44b372459772d2b39b8ce",
+        "parent": -1,
+        "slot": "",
+        "fullAuto": true,
+        "folded": false
+      },
+      {
+        "tpl": "57c44dd02459772d2e0ae249",
+        "parent": 0,
+        "slot": "mod_muzzle"
+      },
+      {
+        "tpl": "57c44f4f2459772d2c627113",
+        "parent": 0,
+        "slot": "mod_reciever"
+      },
+      {
+        "tpl": "65118f531b90b4fc77015083",
+        "parent": 0,
+        "slot": "mod_magazine"
+      },
+      {
+        "tpl": "6878cc5bd0c26d57bf0aa37a",
+        "parent": 0,
+        "slot": "mod_pistol_grip"
+      },
+      {
+        "tpl": "6878ccf4181ac8a5b5077236",
+        "parent": 0,
+        "slot": "mod_stock"
+      },
+      {
+        "tpl": "6130ca3fd92c473c77020dbd",
+        "parent": 0,
+        "slot": "mod_charge"
+      },
+      {
+        "tpl": "65f1b1176dbd6c5ba2082eed",
+        "parent": 0,
+        "slot": "mod_mount_004"
+      },
+      {
+        "tpl": "6565bb7eb4b12a56eb04b084",
+        "parent": 0,
+        "slot": "mod_handguard"
+      },
+      {
+        "tpl": "59eb7ebe86f7740b373438ce",
+        "parent": 1,
+        "slot": "mod_mount_000"
+      },
+      {
+        "tpl": "5d4406a8a4b9361e4f6eb8b7",
+        "parent": 5,
+        "slot": "mod_stock_000"
+      },
+      {
+        "tpl": "65f1b2a5c14a07890801fc70",
+        "parent": 7,
+        "slot": "mod_mount"
+      },
+      {
+        "tpl": "6272370ee4013c5d7e31f418",
+        "parent": 9,
+        "slot": "mod_tactical_001",
+        "laserMode": 0
+      },
+      {
+        "tpl": "5c791e872e2216001219c40a",
+        "parent": 9,
+        "slot": "mod_foregrip"
+      },
+      {
+        "tpl": "58d2664f86f7747fec5834f6",
+        "parent": 11,
+        "slot": "mod_scope"
+      },
+      {
+        "tpl": "58d268fc86f774111273f8c2",
+        "parent": 14,
+        "slot": "mod_scope",
+        "sight": true
+      }
+    ],
+    [
+      {
+        "tpl": "65118f531b90b4fc77015083",
+        "parent": -1,
+        "slot": ""
+      }
+    ],
+    [
+      {
+        "tpl": "65118f531b90b4fc77015083",
+        "parent": -1,
+        "slot": ""
+      }
+    ]
+  ],
+  "BETA VIII": [
+    [
+      {
+        "tpl": "6410733d5dd49d77bd07847e",
+        "parent": -1,
+        "slot": "",
+        "fullAuto": true
+      },
+      {
+        "tpl": "6888ac0f5978b35e90010b49",
+        "parent": 0,
+        "slot": "mod_stock"
+      },
+      {
+        "tpl": "6410758c857473525b08bb77",
+        "parent": 0,
+        "slot": "mod_barrel"
+      },
+      {
+        "tpl": "641074a07fd350b98c0b3f96",
+        "parent": 0,
+        "slot": "mod_magazine"
+      },
+      {
+        "tpl": "64119cdbdcf48d656f0aa272",
+        "parent": 0,
+        "slot": "mod_reciever"
+      },
+      {
+        "tpl": "64119d1f2c6d6f921a0929f8",
+        "parent": 2,
+        "slot": "mod_muzzle"
+      },
+      {
+        "tpl": "64119d90dcf48d656f0aa275",
+        "parent": 2,
+        "slot": "mod_sight_rear",
+        "sight": true
+      },
+      {
+        "tpl": "64119d672c6d6f921a0929fb",
+        "parent": 5,
+        "slot": "mod_sight_front",
+        "sight": true
+      }
+    ],
+    [
+      {
+        "tpl": "641074a07fd350b98c0b3f96",
+        "parent": -1,
+        "slot": ""
+      }
+    ],
+    [
+      {
+        "tpl": "641074a07fd350b98c0b3f96",
+        "parent": -1,
+        "slot": ""
+      }
+    ]
+  ],
+  "BETA V": [
+    [
+      {
+        "tpl": "5a0ec13bfcdbcb00165aa685",
+        "parent": -1,
+        "slot": "",
+        "fullAuto": true
+      },
+      {
+        "tpl": "5b237e425acfc4771e1be0b6",
+        "parent": 0,
+        "slot": "mod_gas_block"
+      },
+      {
+        "tpl": "5f633f68f5750b524b45f112",
+        "parent": 0,
+        "slot": "mod_muzzle"
+      },
+      {
+        "tpl": "5b30ac585acfc433000eb79c",
+        "parent": 0,
+        "slot": "mod_pistol_grip"
+      },
+      {
+        "tpl": "5d2c770c48f0354b4a07c100",
+        "parent": 0,
+        "slot": "mod_reciever"
+      },
+      {
+        "tpl": "628a7b23b0f75035732dd565",
+        "parent": 0,
+        "slot": "mod_sight_rear",
+        "sight": true
+      },
+      {
+        "tpl": "5b0e794b5acfc47a877359b2",
+        "parent": 0,
+        "slot": "mod_stock"
+      },
+      {
+        "tpl": "5c6175362e221600133e3b94",
+        "parent": 0,
+        "slot": "mod_magazine"
+      },
+      {
+        "tpl": "6130ca3fd92c473c77020dbd",
+        "parent": 0,
+        "slot": "mod_charge"
+      },
+      {
+        "tpl": "65f1b1176dbd6c5ba2082eed",
+        "parent": 0,
+        "slot": "mod_mount_000"
+      },
+      {
+        "tpl": "5b4736a986f774040571e998",
+        "parent": 1,
+        "slot": "mod_mount_001"
+      },
+      {
+        "tpl": "5b4736b986f77405cb415c10",
+        "parent": 1,
+        "slot": "mod_mount_002"
+      },
+      {
+        "tpl": "58d2664f86f7747fec5834f6",
+        "parent": 4,
+        "slot": "mod_scope"
+      },
+      {
+        "tpl": "6272370ee4013c5d7e31f418",
+        "parent": 10,
+        "slot": "mod_tactical",
+        "laserMode": 0
+      },
+      {
+        "tpl": "5b057b4f5acfc4771e1bd3e9",
+        "parent": 11,
+        "slot": "mod_foregrip"
+      },
+      {
+        "tpl": "58d268fc86f774111273f8c2",
+        "parent": 12,
+        "slot": "mod_scope",
+        "sight": true
+      }
+    ],
+    [
+      {
+        "tpl": "5c6175362e221600133e3b94",
+        "parent": -1,
+        "slot": ""
+      }
+    ]
+  ],
+  "BETA VII": [
+    [
+      {
+        "tpl": "5fbcc1d9016cce60e8341ab3",
+        "parent": -1,
+        "slot": "",
+        "fullAuto": true
+      },
+      {
+        "tpl": "5b07db875acfc40dc528a5f6",
+        "parent": 0,
+        "slot": "mod_pistol_grip"
+      },
+      {
+        "tpl": "59c1383d86f774290a37e0ca",
+        "parent": 0,
+        "slot": "mod_magazine"
+      },
+      {
+        "tpl": "5fbcc3e4d6fa9c00c571bb58",
+        "parent": 0,
+        "slot": "mod_reciever"
+      },
+      {
+        "tpl": "68badb6458dbe419740b1520",
+        "parent": 0,
+        "slot": "mod_stock"
+      },
+      {
+        "tpl": "5fbcc640016cce60e8341acc",
+        "parent": 0,
+        "slot": "mod_charge"
+      },
+      {
+        "tpl": "58d2664f86f7747fec5834f6",
+        "parent": 3,
+        "slot": "mod_scope"
+      },
+      {
+        "tpl": "5fbbfacda56d053a3543f799",
+        "parent": 3,
+        "slot": "mod_barrel"
+      },
+      {
+        "tpl": "5fbc226eca32ed67276c155d",
+        "parent": 3,
+        "slot": "mod_handguard"
+      },
+      {
+        "tpl": "5fb6564947ce63734e3fa1da",
+        "parent": 3,
+        "slot": "mod_sight_rear",
+        "sight": true
+      },
+      {
+        "tpl": "68badc0366a72211fe004bc7",
+        "parent": 4,
+        "slot": "mod_stock_000"
+      },
+      {
+        "tpl": "58d268fc86f774111273f8c2",
+        "parent": 6,
+        "slot": "mod_scope",
+        "sight": true
+      },
+      {
+        "tpl": "5fbc22ccf24b94483f726483",
+        "parent": 7,
+        "slot": "mod_muzzle"
+      },
+      {
+        "tpl": "5fbc210bf24b94483f726481",
+        "parent": 7,
+        "slot": "mod_gas_block"
+      },
+      {
+        "tpl": "59e0bdb186f774156f04ce82",
+        "parent": 8,
+        "slot": "mod_mount_001"
+      },
+      {
+        "tpl": "5fb6567747ce63734e3fa1dc",
+        "parent": 8,
+        "slot": "mod_sight_front",
+        "sight": true
+      },
+      {
+        "tpl": "5fc0f9b5d724d907e2077d82",
+        "parent": 8,
+        "slot": "mod_foregrip"
+      },
+      {
+        "tpl": "5fbcbd02900b1d5091531dd3",
+        "parent": 12,
+        "slot": "mod_muzzle_000"
+      },
+      {
+        "tpl": "5fbe760793164a5b6278efc8",
+        "parent": 12,
+        "slot": "mod_muzzle_001"
+      },
+      {
+        "tpl": "6272370ee4013c5d7e31f418",
+        "parent": 14,
+        "slot": "mod_tactical",
+        "laserMode": 0
+      }
+    ],
+    [
+      {
+        "tpl": "59c1383d86f774290a37e0ca",
+        "parent": -1,
+        "slot": ""
+      }
+    ]
+  ],
   "BETA I": [
     [
       {
@@ -310,255 +933,6 @@
         "tpl": "55d482194bdc2d1d4e8b456b",
         "parent": -1,
         "slot": ""
-      }
-    ]
-  ],
-  "BETA III": [
-    [
-      {
-        "tpl": "5fb64bc92b1b027b1f50bcf2",
-        "parent": -1,
-        "slot": "",
-        "fullAuto": true,
-        "folded": false
-      },
-      {
-        "tpl": "5fb651dc85f90547f674b6f4",
-        "parent": 0,
-        "slot": "mod_magazine"
-      },
-      {
-        "tpl": "5fb6567747ce63734e3fa1dc",
-        "parent": 0,
-        "slot": "mod_sight_front",
-        "sight": true
-      },
-      {
-        "tpl": "5fb6564947ce63734e3fa1da",
-        "parent": 0,
-        "slot": "mod_sight_rear",
-        "sight": true
-      },
-      {
-        "tpl": "58d2664f86f7747fec5834f6",
-        "parent": 0,
-        "slot": "mod_scope"
-      },
-      {
-        "tpl": "58d268fc86f774111273f8c2",
-        "parent": 4,
-        "slot": "mod_scope",
-        "sight": true
-      },
-      {
-        "tpl": "5fb6558ad6f0b2136f2d7eb7",
-        "parent": 0,
-        "slot": "mod_stock"
-      },
-      {
-        "tpl": "5fb653962b1b027b1f50bd03",
-        "parent": 0,
-        "slot": "mod_barrel"
-      },
-      {
-        "tpl": "5fb65424956329274326f316",
-        "parent": 7,
-        "slot": "mod_muzzle"
-      },
-      {
-        "tpl": "5fbb976df9986c4cff3fe5f2",
-        "parent": 0,
-        "slot": "mod_mount"
-      },
-      {
-        "tpl": "5c791e872e2216001219c40a",
-        "parent": 9,
-        "slot": "mod_foregrip"
-      },
-      {
-        "tpl": "5fce0f9b55375d18a253eff2",
-        "parent": 0,
-        "slot": "mod_mount_001"
-      },
-      {
-        "tpl": "5fce0f9b55375d18a253eff2",
-        "parent": 0,
-        "slot": "mod_mount_002"
-      },
-      {
-        "tpl": "6272370ee4013c5d7e31f418",
-        "parent": 12,
-        "slot": "mod_tactical",
-        "laserMode": 0
-      }
-    ],
-    [
-      {
-        "tpl": "5fb651dc85f90547f674b6f4",
-        "parent": -1,
-        "slot": ""
-      }
-    ],
-    [
-      {
-        "tpl": "5fb651dc85f90547f674b6f4",
-        "parent": -1,
-        "slot": ""
-      }
-    ]
-  ],
-  "ALPHA II": [
-    [
-      {
-        "tpl": "5bd70322209c4d00d7167b8f",
-        "parent": -1,
-        "slot": "",
-        "fullAuto": true,
-        "folded": false
-      },
-      {
-        "tpl": "5ba26586d4351e44f824b340",
-        "parent": 0,
-        "slot": "mod_magazine"
-      },
-      {
-        "tpl": "5ba26acdd4351e003562908e",
-        "parent": 0,
-        "slot": "mod_muzzle"
-      },
-      {
-        "tpl": "5ba26ae8d4351e00367f9bdb",
-        "parent": 2,
-        "slot": "mod_muzzle"
-      },
-      {
-        "tpl": "5fb6567747ce63734e3fa1dc",
-        "parent": 0,
-        "slot": "mod_sight_front",
-        "sight": true
-      },
-      {
-        "tpl": "5fb6564947ce63734e3fa1da",
-        "parent": 0,
-        "slot": "mod_sight_rear",
-        "sight": true
-      },
-      {
-        "tpl": "58d2664f86f7747fec5834f6",
-        "parent": 0,
-        "slot": "mod_scope"
-      },
-      {
-        "tpl": "58d268fc86f774111273f8c2",
-        "parent": 6,
-        "slot": "mod_scope",
-        "sight": true
-      },
-      {
-        "tpl": "6272370ee4013c5d7e31f418",
-        "parent": 0,
-        "slot": "mod_tactical_002",
-        "laserMode": 0
-      },
-      {
-        "tpl": "5bd704e7209c4d00d7167c31",
-        "parent": 0,
-        "slot": "mod_stock"
-      },
-      {
-        "tpl": "655df24fdf80b12750626d0a",
-        "parent": 0,
-        "slot": "mod_foregrip"
-      }
-    ],
-    [
-      {
-        "tpl": "5ba26586d4351e44f824b340",
-        "parent": -1,
-        "slot": ""
-      }
-    ],
-    [
-      {
-        "tpl": "5ba26586d4351e44f824b340",
-        "parent": -1,
-        "slot": ""
-      }
-    ]
-  ],
-  "BETA IV": [
-    [
-      {
-        "tpl": "56dee2bdd2720bc8328b4567",
-        "parent": -1,
-        "slot": ""
-      },
-      {
-        "tpl": "56deec93d2720bec348b4568",
-        "parent": 0,
-        "slot": "mod_barrel"
-      },
-      {
-        "tpl": "560838c94bdc2d77798b4569",
-        "parent": 1,
-        "slot": "mod_muzzle"
-      },
-      {
-        "tpl": "56deed6ed2720b4c698b4583",
-        "parent": 0,
-        "slot": "mod_handguard"
-      },
-      {
-        "tpl": "56deeefcd2720bc8328b4568",
-        "parent": 0,
-        "slot": "mod_magazine"
-      },
-      {
-        "tpl": "5bfe7fb30db8340018089fed",
-        "parent": 0,
-        "slot": "mod_stock"
-      },
-      {
-        "tpl": "5bfe86a20db834001d23e8f7",
-        "parent": 5,
-        "slot": "mod_stock"
-      },
-      {
-        "tpl": "5bfe89510db834001808a127",
-        "parent": 6,
-        "slot": "mod_stock"
-      },
-      {
-        "tpl": "606587d11246154cad35d635",
-        "parent": 7,
-        "slot": "mod_stock_000"
-      },
-      {
-        "tpl": "55d48a634bdc2d8b2f8b456a",
-        "parent": 0,
-        "slot": "mod_mount"
-      },
-      {
-        "tpl": "58d2664f86f7747fec5834f6",
-        "parent": 9,
-        "slot": "mod_scope"
-      },
-      {
-        "tpl": "58d268fc86f774111273f8c2",
-        "parent": 10,
-        "slot": "mod_scope",
-        "sight": true
-      },
-      {
-        "tpl": "55d48ebc4bdc2d8c2f8b456c",
-        "parent": 0,
-        "slot": "mod_mount_000"
-      },
-      {
-        "tpl": "6272370ee4013c5d7e31f418",
-        "parent": 12,
-        "slot": "mod_tactical_002",
-        "laserMode": 0
       }
     ]
   ]

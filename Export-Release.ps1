@@ -1,41 +1,41 @@
-﻿param([string]$SptRoot = "$env:USERPROFILE\Desktop\SPT", [string]$ServerRoot = "")
+﻿param([string]$SptRoot = "$env:USERPROFILE\Desktop\SPT", [string]$Version = 'v1.2.0')
 $ErrorActionPreference = 'Stop'
-if (!$ServerRoot) { $ServerRoot = Join-Path $SptRoot 'SPT_Runtime' }
-$broker = Join-Path $ServerRoot 'user\mods\LocalBroker'
-$quick = Join-Path $ServerRoot 'user\mods\LocalBrokerQuickEquip'
-$game = $SptRoot
-if (!(Test-Path (Join-Path $game 'BepInEx\plugins'))) {
-    $game = (Get-ChildItem $SptRoot -Recurse -Directory -Filter BepInEx | Select-Object -First 1).Parent.FullName
+$server = Join-Path $SptRoot 'SPT_Runtime'
+$mods = Join-Path $server 'user\mods'
+$plugins = Join-Path $SptRoot 'BepInEx\plugins'
+$broker = Join-Path $mods 'LocalBroker'
+$files = @('alpha-equipment.json','barters.json','kits.json','manual-prices.json','materials.json','medical-kit.json','omega-loadouts.json','prices.json','weapon-presets.json','weekly-missions.json')
+$expected = @{'barters.json'='B5FBA5FDB99162A59A1E53518FA8FAD9ABB4CC41CF4B24C7E9FDDB9E3349CEA3'; 'kits.json'='DA20E564C40120FABF32956B808ADE88B4833377039DFA20A0586EACC2750E28'; 'weapon-presets.json'='B0025BCE292824A96FEE1516DCCA3337A835E4EBFCD51C0B2E357C8AF3494B33'}
+foreach ($n in $expected.Keys) {
+    if ((Get-FileHash -LiteralPath (Join-Path $broker $n)).Hash -ne $expected[$n]) { throw "Installed $n does not match the latest update. Install all updates before exporting." }
 }
-$plugins = Join-Path $game 'BepInEx\plugins'
-$dest = Join-Path "$env:USERPROFILE\Downloads" ('SPT-LocalBroker-Release-' + (Get-Date -Format yyyyMMdd-HHmmss))
+$addon = Join-Path $mods 'LocalBrokerKitFootprints\LocalBrokerKitFootprints.dll'
+$built = Join-Path $env:USERPROFILE 'Downloads\LocalBroker-GreenBeta-GP\build\LocalBrokerKitFootprints.dll'
+if (!(Test-Path -LiteralPath $built -PathType Leaf)) { throw "Latest addon build missing: $built. Run the GreenBeta-GP installer first." }
+if ((Get-FileHash -LiteralPath $addon).Hash -ne (Get-FileHash -LiteralPath $built).Hash) { throw 'Installed addon is not the latest build.' }
+$dest = Join-Path "$env:USERPROFILE\Downloads" ('LocalBroker-export-' + (Get-Date -Format yyyyMMdd-HHmmss))
 $release = Join-Path $dest 'release'
 function CopyRequired($from, $to) {
     if (!(Test-Path -LiteralPath $from -PathType Leaf)) { throw "Required file missing: $from" }
     New-Item -ItemType Directory -Path (Split-Path $to -Parent) -Force | Out-Null
     Copy-Item -LiteralPath $from -Destination $to -Force
+    if ((Get-FileHash -LiteralPath $from).Hash -ne (Get-FileHash -LiteralPath $to).Hash) { throw "Copy verification failed: $to" }
 }
-$names = @('LocalBroker.dll','alpha-equipment.json','barters.json','kits.json','manual-prices.json','materials.json','medical-kit.json','omega-loadouts.json','prices.json','weapon-presets.json','weekly-missions.json')
-foreach ($n in $names) { CopyRequired (Join-Path $broker $n) (Join-Path $release "user\mods\LocalBroker\$n") }
-foreach ($n in @('LocalBrokerQuickEquip.dll','equipment-layout.json')) { CopyRequired (Join-Path $quick $n) (Join-Path $release "user\mods\LocalBrokerQuickEquip\$n") }
+foreach ($n in ($files + 'LocalBroker.dll')) { CopyRequired (Join-Path $broker $n) (Join-Path $release "user\mods\LocalBroker\$n") }
+CopyRequired $addon (Join-Path $release 'user\mods\LocalBrokerKitFootprints\LocalBrokerKitFootprints.dll')
+foreach ($n in @('LocalBrokerQuickEquip.dll','equipment-layout.json')) { CopyRequired (Join-Path $mods "LocalBrokerQuickEquip\$n") (Join-Path $release "user\mods\LocalBrokerQuickEquip\$n") }
 $client = @(Get-ChildItem $plugins -Recurse -File -Filter '*.dll' | Where-Object { $_.BaseName -match '^LocalBroker([. _-]?Client)?$' })
-if ($client.Count -ne 1) { throw "Expected one LocalBroker client DLL, found $($client.Count). Check BepInEx plugins." }
 $qe = @(Get-ChildItem $plugins -Recurse -File -Filter 'QuickEquipClient.dll')
-if ($qe.Count -ne 1) { throw "Expected one QuickEquip client DLL, found $($qe.Count)." }
+if ($client.Count -ne 1 -or $qe.Count -ne 1) { throw 'Expected exactly one Broker and one QuickEquip client DLL.' }
 foreach ($dll in @($client[0],$qe[0])) {
     $relative = $dll.FullName.Substring($plugins.Length).TrimStart('\')
     CopyRequired $dll.FullName (Join-Path $release "BepInEx\plugins\$relative")
 }
-Copy-Item (Join-Path $PSScriptRoot 'README.md') $dest
-Copy-Item (Join-Path $PSScriptRoot '.gitignore') $dest
-Copy-Item (Join-Path $PSScriptRoot 'source') $dest -Recurse
-# Export only our own client plugin source if ilspycmd is available.
-if (Get-Command ilspycmd -ErrorAction SilentlyContinue) {
-    $clientSrc = Join-Path $dest 'source\LocalBroker.Client'
-    & ilspycmd -p -o $clientSrc $client[0].FullName
-    if ($LASTEXITCODE -ne 0) { Write-Warning 'Client source export failed; release DLL is included.' }
-} else { Write-Warning 'ilspycmd unavailable; client source not exported.' }
-$zip = "$dest.zip"
+foreach ($n in $files) { CopyRequired (Join-Path $broker $n) (Join-Path $PSScriptRoot "config-snapshot\$n") }
+CopyRequired (Join-Path $mods 'LocalBrokerQuickEquip\equipment-layout.json') (Join-Path $PSScriptRoot 'source\QuickEquip\equipment-layout.json')
+CopyRequired (Join-Path $PSScriptRoot 'README.md') (Join-Path $dest 'README.md')
+$zip = Join-Path "$env:USERPROFILE\Downloads" "LocalBroker-SPT4.1.6-$Version.zip"
+if (Test-Path -LiteralPath $zip) { throw "Release archive already exists: $zip" }
 Compress-Archive -Path (Join-Path $dest '*') -DestinationPath $zip -CompressionLevel Optimal
-Write-Host "Release folder: $dest" -ForegroundColor Green
-Write-Host "Release ZIP: $zip" -ForegroundColor Green
+Get-FileHash -LiteralPath $zip
+Write-Host "Release ZIP: $zip"

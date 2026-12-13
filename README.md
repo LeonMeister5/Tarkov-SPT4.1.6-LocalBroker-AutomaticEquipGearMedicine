@@ -1,13 +1,21 @@
-# LocalBroker
+# LocalBroker — SPT 4.1.6
 
-A custom trader for SPT 4.1.6 with barters, equipment kits, weekly missions and one-click equipment setup.
+Custom trader with ammunition barters, weapon and equipment kits, weekly OMEGA missions and optional QuickEquip.
 
-## Install
+## v1.2.0
 
-Close SPT. Extract `release/` into your SPT installation: copy `BepInEx` to the game root and `user/mods` to the server root. QuickEquip is optional.
+- Eight BETA weapon kits, named by weapon and registered in caliber order.
+- Added AKMN, AS VAL, MCX and AVT-40 kits.
+- Native secure-container visuals: Kappa for equipment, Gamma for ALPHA weapons and Alpha for BETA weapons. BETA backgrounds are green.
+- Additional LL1 ammunition exchanges: 7.62x39 BP, SP-6, .300 AP and 7BT1.
+- Exchange 50 M80A1 or 100 AP SX for one GP coin; M80 is excluded.
 
-Edit the JSON files in `user/mods/LocalBroker` to customize trades and kits. Edit `equipment-layout.json` in `LocalBrokerQuickEquip` to customize the rig layout. Hotkeys are handled separately by AutoHotkeys.
+## Installation
+
+Close game and server. In the release archive, copy `release/BepInEx` to the game root and `release/user/mods` to the server root (normally `SPT_Runtime`). Replace existing files. Keep `LocalBrokerKitFootprints` alongside `LocalBroker`: it supplies the new crate visuals. QuickEquip is optional; its client and server components must be installed together. Back up profiles before changing mods.
+
+Customize trades and kits using the JSON files in `user/mods/LocalBroker`. Hotkeys are handled separately by AutoHotkeys. Personal weapon-preset renaming is not part of the public release.
 
 ## Source
 
-`source/` includes recovered LocalBroker server source and QuickEquip source. LocalBroker server source is a decompiled snapshot and is not guaranteed to rebuild. Client source exported locally is also decompiled.
+`source/` includes recovered LocalBroker server source, QuickEquip source and the KitFootprints add-on source. The recovered source is a decompiled snapshot and is not guaranteed to rebuild. `config-snapshot/` contains the exported configuration. The release exporter copies installed binaries rather than rebuilding them. No game assemblies or profiles are distributed.

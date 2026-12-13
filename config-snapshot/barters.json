@@ -675,5 +675,77 @@
         "count": 60
       }
     ]
+  },
+  {
+    "id": "2cd15342d20c96f65c589572",
+    "level": 1,
+    "output": "59e0d99486f7744a32234762",
+    "count": 100,
+    "inputs": [
+      {
+        "template": "6768c25aa7b238f14a08d3f6",
+        "count": 50
+      }
+    ]
+  },
+  {
+    "id": "72f2a711963de49eaffb9114",
+    "level": 1,
+    "output": "57a0e5022459774d1673f889",
+    "count": 95,
+    "inputs": [
+      {
+        "template": "6768c25aa7b238f14a08d3f6",
+        "count": 50
+      }
+    ]
+  },
+  {
+    "id": "73754a8c064578c0530265d2",
+    "level": 1,
+    "output": "5fd20ff893a8961fc660a954",
+    "count": 105,
+    "inputs": [
+      {
+        "template": "6768c25aa7b238f14a08d3f6",
+        "count": 50
+      }
+    ]
+  },
+  {
+    "id": "321590e6817473b2fee14f65",
+    "level": 1,
+    "output": "5e023d34e8a400319a28ed44",
+    "count": 50,
+    "inputs": [
+      {
+        "template": "6768c25aa7b238f14a08d3f6",
+        "count": 50
+      }
+    ]
+  },
+  {
+    "id": "b000852312042834824c6359",
+    "level": 1,
+    "output": "5d235b4d86f7742e017bc88a",
+    "count": 1,
+    "inputs": [
+      {
+        "template": "6768c25aa7b238f14a08d3f6",
+        "count": 50
+      }
+    ]
+  },
+  {
+    "id": "afc0d2688a3bd8fb63a875b4",
+    "level": 1,
+    "output": "5d235b4d86f7742e017bc88a",
+    "count": 1,
+    "inputs": [
+      {
+        "template": "5ba26835d4351e0035628ff5",
+        "count": 100
+      }
+    ]
   }
 ]
