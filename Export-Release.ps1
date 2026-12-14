@@ -1,4 +1,4 @@
-﻿param([string]$SptRoot = "$env:USERPROFILE\Desktop\SPT", [string]$Version = 'v1.2.1')
+﻿param([string]$SptRoot = "$env:USERPROFILE\Desktop\SPT", [string]$Version = 'v1.2.2')
 $ErrorActionPreference = 'Stop'
 $server = Join-Path $SptRoot 'SPT_Runtime'
 $mods = Join-Path $server 'user\mods'
@@ -6,8 +6,9 @@ $plugins = Join-Path $SptRoot 'BepInEx\plugins'
 $broker = Join-Path $mods 'LocalBroker'
 $files = @('alpha-equipment.json','barters.json','kits.json','manual-prices.json','materials.json','medical-kit.json','omega-loadouts.json','prices.json','weapon-presets.json','weekly-missions.json')
 $expected = @{'barters.json'='B5FBA5FDB99162A59A1E53518FA8FAD9ABB4CC41CF4B24C7E9FDDB9E3349CEA3'; 'kits.json'='DA20E564C40120FABF32956B808ADE88B4833377039DFA20A0586EACC2750E28'; 'weapon-presets.json'='B0025BCE292824A96FEE1516DCCA3337A835E4EBFCD51C0B2E357C8AF3494B33'}
-if ($Version -eq 'v1.2.1') { $expected['omega-loadouts.json'] = 'C6EFE007BDF59BD6E1A9B0C5E69BBBEA13E832939486D5935F959D85779821B6' }
-if ($Version -eq 'v1.2.1') { $expected['weekly-missions.json'] = 'AE7A1FC8A022673FDB61D6E1700D375BC392123AB4A8B95939CD70FFE32FEBE3' }
+if ($Version -in @('v1.2.1','v1.2.2')) { $expected['omega-loadouts.json'] = 'C6EFE007BDF59BD6E1A9B0C5E69BBBEA13E832939486D5935F959D85779821B6' }
+if ($Version -in @('v1.2.1','v1.2.2')) { $expected['weekly-missions.json'] = 'AE7A1FC8A022673FDB61D6E1700D375BC392123AB4A8B95939CD70FFE32FEBE3' }
+if ($Version -eq 'v1.2.2') { $expected['weapon-presets.json'] = 'D385A1FD492DE59F02FA34B4884A2A9991211238AF2313E30C285878C75502A2' }
 foreach ($n in $expected.Keys) {
     if ((Get-FileHash -LiteralPath (Join-Path $broker $n)).Hash -ne $expected[$n]) { throw "Installed $n does not match the latest update. Install all updates before exporting." }
 }

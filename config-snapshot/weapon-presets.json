@@ -153,7 +153,7 @@
         "tpl": "6272370ee4013c5d7e31f418",
         "parent": 0,
         "slot": "mod_tactical_002",
-        "laserMode": 0
+        "laserMode": 1
       },
       {
         "tpl": "5bd704e7209c4d00d7167c31",
@@ -253,7 +253,7 @@
         "tpl": "6272370ee4013c5d7e31f418",
         "parent": 12,
         "slot": "mod_tactical_002",
-        "laserMode": 0
+        "laserMode": 1
       }
     ]
   ],
@@ -333,7 +333,7 @@
         "tpl": "6272370ee4013c5d7e31f418",
         "parent": 12,
         "slot": "mod_tactical",
-        "laserMode": 0
+        "laserMode": 1
       }
     ],
     [
@@ -419,7 +419,7 @@
         "tpl": "6272370ee4013c5d7e31f418",
         "parent": 9,
         "slot": "mod_tactical_001",
-        "laserMode": 0
+        "laserMode": 1
       },
       {
         "tpl": "5c791e872e2216001219c40a",
@@ -587,7 +587,7 @@
         "tpl": "6272370ee4013c5d7e31f418",
         "parent": 10,
         "slot": "mod_tactical",
-        "laserMode": 0
+        "laserMode": 1
       },
       {
         "tpl": "5b057b4f5acfc4771e1bd3e9",
@@ -714,7 +714,7 @@
         "tpl": "6272370ee4013c5d7e31f418",
         "parent": 14,
         "slot": "mod_tactical",
-        "laserMode": 0
+        "laserMode": 1
       }
     ],
     [
@@ -814,7 +814,7 @@
         "tpl": "6272370ee4013c5d7e31f418",
         "parent": 13,
         "slot": "mod_tactical_003",
-        "laserMode": 0
+        "laserMode": 1
       },
       {
         "tpl": "5fb6564947ce63734e3fa1da",
@@ -925,7 +925,7 @@
         "tpl": "6272370ee4013c5d7e31f418",
         "parent": 10,
         "slot": "mod_tactical_000",
-        "laserMode": 0
+        "laserMode": 1
       }
     ],
     [
