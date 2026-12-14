@@ -281,7 +281,7 @@
           "upd": {
             "Light": {
               "IsActive": true,
-              "SelectedMode": 0
+              "SelectedMode": 1
             }
           }
         },
@@ -414,7 +414,7 @@
           "upd": {
             "Light": {
               "IsActive": true,
-              "SelectedMode": 1
+              "SelectedMode": 0
             }
           }
         },
@@ -568,7 +568,7 @@
           "upd": {
             "Light": {
               "IsActive": true,
-              "SelectedMode": 0
+              "SelectedMode": 1
             }
           }
         },
@@ -734,7 +734,7 @@
           "upd": {
             "Light": {
               "IsActive": true,
-              "SelectedMode": 0
+              "SelectedMode": 1
             }
           }
         },
@@ -1048,7 +1048,7 @@
           "upd": {
             "Light": {
               "IsActive": true,
-              "SelectedMode": 3
+              "SelectedMode": 1
             }
           }
         },
@@ -1147,8 +1147,8 @@
           "slotId": "mod_tactical",
           "upd": {
             "Light": {
-              "IsActive": true,
-              "SelectedMode": 0
+              "IsActive": false,
+              "SelectedMode": 1
             }
           }
         },

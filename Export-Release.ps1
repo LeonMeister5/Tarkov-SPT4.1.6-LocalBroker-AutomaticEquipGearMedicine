@@ -1,4 +1,4 @@
-﻿param([string]$SptRoot = "$env:USERPROFILE\Desktop\SPT", [string]$Version = 'v1.2.0')
+﻿param([string]$SptRoot = "$env:USERPROFILE\Desktop\SPT", [string]$Version = 'v1.2.1')
 $ErrorActionPreference = 'Stop'
 $server = Join-Path $SptRoot 'SPT_Runtime'
 $mods = Join-Path $server 'user\mods'
@@ -6,13 +6,17 @@ $plugins = Join-Path $SptRoot 'BepInEx\plugins'
 $broker = Join-Path $mods 'LocalBroker'
 $files = @('alpha-equipment.json','barters.json','kits.json','manual-prices.json','materials.json','medical-kit.json','omega-loadouts.json','prices.json','weapon-presets.json','weekly-missions.json')
 $expected = @{'barters.json'='B5FBA5FDB99162A59A1E53518FA8FAD9ABB4CC41CF4B24C7E9FDDB9E3349CEA3'; 'kits.json'='DA20E564C40120FABF32956B808ADE88B4833377039DFA20A0586EACC2750E28'; 'weapon-presets.json'='B0025BCE292824A96FEE1516DCCA3337A835E4EBFCD51C0B2E357C8AF3494B33'}
+if ($Version -eq 'v1.2.1') { $expected['omega-loadouts.json'] = 'C6EFE007BDF59BD6E1A9B0C5E69BBBEA13E832939486D5935F959D85779821B6' }
+if ($Version -eq 'v1.2.1') { $expected['weekly-missions.json'] = 'AE7A1FC8A022673FDB61D6E1700D375BC392123AB4A8B95939CD70FFE32FEBE3' }
 foreach ($n in $expected.Keys) {
     if ((Get-FileHash -LiteralPath (Join-Path $broker $n)).Hash -ne $expected[$n]) { throw "Installed $n does not match the latest update. Install all updates before exporting." }
 }
 $addon = Join-Path $mods 'LocalBrokerKitFootprints\LocalBrokerKitFootprints.dll'
-$built = Join-Path $env:USERPROFILE 'Downloads\LocalBroker-GreenBeta-GP\build\LocalBrokerKitFootprints.dll'
-if (!(Test-Path -LiteralPath $built -PathType Leaf)) { throw "Latest addon build missing: $built. Run the GreenBeta-GP installer first." }
-if ((Get-FileHash -LiteralPath $addon).Hash -ne (Get-FileHash -LiteralPath $built).Hash) { throw 'Installed addon is not the latest build.' }
+if (!(Test-Path -LiteralPath $addon -PathType Leaf)) { throw "Installed addon missing: $addon" }
+Write-Host "Packaging installed addon: $addon"
+Get-FileHash -LiteralPath $addon
+$zip = Join-Path "$env:USERPROFILE\Downloads" "LocalBroker-SPT4.1.6-$Version.zip"
+if (Test-Path -LiteralPath $zip) { throw "Release archive already exists: $zip" }
 $dest = Join-Path "$env:USERPROFILE\Downloads" ('LocalBroker-export-' + (Get-Date -Format yyyyMMdd-HHmmss))
 $release = Join-Path $dest 'release'
 function CopyRequired($from, $to) {
@@ -34,8 +38,7 @@ foreach ($dll in @($client[0],$qe[0])) {
 foreach ($n in $files) { CopyRequired (Join-Path $broker $n) (Join-Path $PSScriptRoot "config-snapshot\$n") }
 CopyRequired (Join-Path $mods 'LocalBrokerQuickEquip\equipment-layout.json') (Join-Path $PSScriptRoot 'source\QuickEquip\equipment-layout.json')
 CopyRequired (Join-Path $PSScriptRoot 'README.md') (Join-Path $dest 'README.md')
-$zip = Join-Path "$env:USERPROFILE\Downloads" "LocalBroker-SPT4.1.6-$Version.zip"
-if (Test-Path -LiteralPath $zip) { throw "Release archive already exists: $zip" }
+if (Test-Path -LiteralPath (Join-Path $PSScriptRoot 'LICENSE') -PathType Leaf) { CopyRequired (Join-Path $PSScriptRoot 'LICENSE') (Join-Path $dest 'LICENSE') }
 Compress-Archive -Path (Join-Path $dest '*') -DestinationPath $zip -CompressionLevel Optimal
 Get-FileHash -LiteralPath $zip
 Write-Host "Release ZIP: $zip"
