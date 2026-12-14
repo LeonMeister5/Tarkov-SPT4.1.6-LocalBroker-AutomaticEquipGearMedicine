@@ -357,6 +357,12 @@ public static class RuntimeScan
 				reason = "PMC dogtag: per level";
 				Sale.DogtagTemplates.Add(text);
 			}
+			else if (text == "67446fdd752be02c220f27b3" && properties.QuestItem != true && properties.IsUnsaleable != true && properties.Unlootable != true && dictionary3.TryGetValue(text, out var rocketPrice) && rocketPrice > 0)
+			{
+				fixedPrice = rocketPrice;
+				eligible = true;
+				reason = "explicit rocket buyback";
+			}
 			else if (flag)
 			{
 				reason = "excluded ammo/plate/currency";
