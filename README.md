@@ -18,4 +18,4 @@ Customize trades and kits using the JSON files in `user/mods/LocalBroker`. Hotke
 
 ## Source
 
-`source/` includes recovered LocalBroker server source, QuickEquip source and the KitFootprints add-on source. The recovered source is a decompiled snapshot and is not guaranteed to rebuild. `config-snapshot/` contains the exported configuration. The release exporter copies installed binaries rather than rebuilding them. No game assemblies or profiles are distributed.
+`source/` contains the maintained LocalBroker server source, QuickEquip source and the KitFootprints add-on source. The current LocalBroker repository is the active development baseline for SPT 4.1.6; the maintainer confirms that the locally running version was built from this codebase and has undergone repeated build and gameplay testing. `config-snapshot/` contains the exported configuration. The release exporter copies installed binaries rather than rebuilding them. No game assemblies or profiles are distributed.
