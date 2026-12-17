@@ -32,7 +32,7 @@ public sealed record ModMetadata : IModMetadata
  public string Name { get; init; } = "LocalBroker Quick Equip";
  public string Author { get; init; } = "Local";
  public List<string>? Contributors { get; init; }
- public SemanticVersioning.Version Version { get; init; } = new("0.2.4");
+ public SemanticVersioning.Version Version { get; init; } = new("0.2.5");
  public SemanticVersioning.Range SptVersion { get; init; } = new("4.1.6");
  public bool HasPrepatcher { get; init; }
  public List<string>? Incompatibilities { get; init; }
@@ -83,7 +83,7 @@ internal static class QuickEquip
   var target=AccessTools.Method(typeof(InventoryController), "TagItem", new[]{typeof(PmcData),typeof(InventoryTagRequestData),typeof(MongoId)});
   if(target==null) { Console.WriteLine("[QuickEquip] TagItem unavailable; disabled."); return; }
   new Harmony("local.blackmarket.broker.quickequip").Patch(target,new HarmonyMethod(typeof(QuickEquip),nameof(Tagged)));
-  Console.WriteLine("[QuickEquip] Transactional equip 0.2.4 loaded; normal unpack untouched.");
+  Console.WriteLine("[QuickEquip] Transactional equip 0.2.5 loaded; normal unpack untouched.");
  }
  static bool Tagged(InventoryController __instance,PmcData pmcData,InventoryTagRequestData request,MongoId sessionId,ref ItemEventRouterResponse __result)
  {
@@ -233,7 +233,9 @@ internal static class QuickEquip
    stage="pocket planning";
    var pockets=items.SingleOrDefault(i=>IdText(i.ParentId)==equipment && i.SlotId=="Pockets");
    var targets=Array.Empty<PocketPlan.Cell>();
-   if(pockets!=null) {
+   // Keep direct writes to existing pocket containers off until client readback is verified.
+   var pocketFlag=System.IO.Path.Combine(System.IO.Path.GetDirectoryName(typeof(QuickEquip).Assembly.Location)!,"experimental-pockets.enabled");
+   if(pockets!=null && File.Exists(pocketFlag)) {
     targets=PocketTargets(pockets,items,supply.Select(s=>s.item.Template.ToString()));
    }
    var remaining=supply.ToList();
@@ -272,7 +274,33 @@ internal static class QuickEquip
     foreach(var p in previous){p.item.ParentId=p.parent;p.item.SlotId=p.slot;p.item.Location=p.loc;}
     throw;
    }
-   Console.WriteLine("[QuickEquip] Trial equip complete.");
+   stage="verify supply delivery";
+   var delivered=supply.Select(s=>s.item).Append(roots.Single(i=>i.Template.ToString()==PocketPlan.Stim)).ToList();
+   var destinations=new HashSet<string>();
+   int inRig=0, inPocket=0, inStash=0;
+   foreach(var item in delivered) {
+    var saved=items.Single(i=>i.Id==item.Id);
+    var sent=response.Single(i=>i.Id==item.Id);
+    var parent=IdText(saved.ParentId);
+    var expected=plan.SingleOrDefault(p=>p.source.Id==item.Id).destination;
+    if(expected==null && (item.Template.ToString()!=PocketPlan.Stim || parent!=IdText(inv.Stash)))
+     throw new InvalidOperationException("Unplanned supply destination");
+    var target=expected??saved;
+    if(parent==IdText(rig.Id)) inRig++;
+    else if(pockets!=null && parent==IdText(pockets.Id)) inPocket++;
+    else if(parent==IdText(inv.Stash)) inStash++;
+    else throw new InvalidOperationException("Unknown supply parent");
+    if(target.Location==null || string.IsNullOrEmpty(target.SlotId))
+     throw new InvalidOperationException("Missing supply coordinates");
+    var position=Json.Serialize(target.Location);
+    if(!destinations.Add($"{parent}/{target.SlotId}/{position}"))
+     throw new InvalidOperationException("Duplicate supply coordinates");
+    foreach(var copy in new[]{saved,sent})
+     if(IdText(copy.ParentId)!=IdText(target.ParentId) || copy.SlotId!=target.SlotId ||
+        copy.Template.ToString()!=target.Template.ToString() || copy.Location==null || Json.Serialize(copy.Location)!=position)
+      throw new InvalidOperationException("Supply inventory/response mismatch");
+   }
+   Console.WriteLine($"[QuickEquip] Trial inventory and response checked: MK4A={inRig}, pockets={inPocket}, stash={inStash}");
   } catch(Exception ex) { throw new InvalidOperationException("Equip stage: "+stage,ex); }
  }
 }
