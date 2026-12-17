@@ -70,8 +70,7 @@ internal static class QuickEquip
   "5af0454c86f7746bf20992e8",
   "5751a25924597722c463c472",
   "5755383e24597772cb798966",
-  "5a2a57cfc4a2826c6e06d44a",
-  "5710c24ad2720bc3458b45a3",
+  "67b49e7335dec48e3e05e057",
   "58d3db5386f77426186285a0",
  };
  const string Marker = "__LBQE_V020__";

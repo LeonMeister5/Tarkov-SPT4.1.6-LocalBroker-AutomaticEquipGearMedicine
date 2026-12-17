@@ -1,5 +1,6 @@
 param(
     [switch]$QuickEquipOnly,
+    [switch]$UpdateRaidKey5,
     [string]$SptRoot = "$env:USERPROFILE\Desktop\SPT",
     [string]$BackupRoot = "$env:USERPROFILE\Downloads"
 )
@@ -52,8 +53,32 @@ param(
         $files['LocalBroker/LocalBroker.dll'] = Join-Path $job 'LocalBroker/LocalBroker.dll'
         $files['LocalBrokerKitFootprints/LocalBrokerKitFootprints.dll'] = Join-Path $job 'KitFootprints/LocalBrokerKitFootprints.dll'
     }
+    $keyFile = 'BepInEx/config/local.autohotkeys.cfg'
+    function Get-InstallPath([string]$name) {
+        if ($name -eq $keyFile) { return (Join-Path $SptRoot $name) }
+        return (Join-Path $mods $name)
+    }
+    if ($UpdateRaidKey5) {
+        if (!$QuickEquipOnly) { throw 'Use -UpdateRaidKey5 with -QuickEquipOnly.' }
+        $cfg = Get-InstallPath $keyFile
+        if (!(Test-Path -LiteralPath $cfg -PathType Leaf)) { throw "AutoHotkeys config missing: $cfg" }
+        $text = [IO.File]::ReadAllText($cfg)
+        $section = [regex]::Matches($text, '(?ms)^\[Hotkeys\][^\n]*\n.*?(?=^\[|\z)')
+        if ($section.Count -ne 1) { throw 'Expected one AutoHotkeys section.' }
+        $line = [regex]::Matches($section[0].Value, '(?m)^[ \t]*Key 5[ \t]*=[ \t]*([^\r\n]*)')
+        if ($line.Count -ne 1) { throw 'Expected one Key 5 setting.' }
+        $value = $line[0].Groups[1]
+        $rd = '67b49e7335dec48e3e05e057'
+        if ($value.Value.Trim() -eq '5a2a57cfc4a2826c6e06d44a') {
+            $offset = $section[0].Index + $value.Index
+            $updated = $text.Remove($offset, $value.Length).Insert($offset, $rd)
+            $files[$keyFile] = Join-Path $job 'local.autohotkeys.cfg'
+        } elseif ($value.Value.Trim() -ne $rd) {
+            Write-Warning 'Custom or disabled Key 5 preserved.'
+        }
+    }
     foreach ($key in $files.Keys) {
-        if (!(Test-Path -LiteralPath (Join-Path $mods $key) -PathType Leaf)) { throw "Existing installation missing $key" }
+        if (!(Test-Path -LiteralPath (Get-InstallPath $key) -PathType Leaf)) { throw "Existing installation missing $key" }
     }
     $refs = @(Get-ChildItem -LiteralPath $server -Filter SPTarkov.Server.Core.dll -File -Recurse |
         Where-Object { $_.FullName -notlike "$mods*" } |
@@ -65,6 +90,9 @@ param(
         })
     if ($refs.Count -ne 1) { throw "Expected one SPT reference directory, found $($refs.Count)" }
     $null = New-Item -ItemType Directory -Path $job
+    if ($files.Contains($keyFile)) {
+        [IO.File]::WriteAllText($files[$keyFile], $updated, [Text.UTF8Encoding]::new($false))
+    }
     foreach ($project in $projects.Keys) {
         $csproj = Join-Path $PSScriptRoot "source/$($projects[$project])"
         $out = Join-Path $job $project
@@ -81,20 +109,20 @@ param(
         if (!(Test-Path -LiteralPath $files[$key] -PathType Leaf)) { throw "Missing output: $key" }
         $save = Join-Path $backup $key
         $null = New-Item -ItemType Directory -Force -Path (Split-Path -Parent $save)
-        Copy-Verified (Join-Path $mods $key) $save
+        Copy-Verified (Get-InstallPath $key) $save
     }
     Write-Host "Backup: $backup"
     $changed = @()
     try {
         foreach ($key in $files.Keys) {
             $changed += $key
-            Copy-Verified $files[$key] (Join-Path $mods $key)
+            Copy-Verified $files[$key] (Get-InstallPath $key)
             Write-Host "Verified $key"
         }
     } catch {
         $failure = $_
         foreach ($key in $changed) {
-            try { Copy-Verified (Join-Path $backup $key) (Join-Path $mods $key) }
+            try { Copy-Verified (Join-Path $backup $key) (Get-InstallPath $key) }
             catch { Write-Warning "Restore $key manually from $backup. $_" }
         }
         throw $failure
