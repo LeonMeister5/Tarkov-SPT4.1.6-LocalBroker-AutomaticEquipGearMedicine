@@ -1,4 +1,5 @@
 param(
+    [switch]$QuickEquipOnly,
     [string]$SptRoot = "$env:USERPROFILE\Desktop\SPT",
     [string]$BackupRoot = "$env:USERPROFILE\Downloads"
 )
@@ -17,24 +18,40 @@ param(
     }
     Assert-ServerClosed
     $files = [ordered]@{}
-    foreach ($name in 'kits.json','weapon-presets.json','barters.json') {
-        $src = Join-Path $config $name
-        $null = Get-Content -LiteralPath $src -Raw -Encoding UTF8 | ConvertFrom-Json
-        $files["LocalBroker/$name"] = $src
-    }
-    $btc = '59faff1d86f7746c51718c9c'
-    if (Select-String -LiteralPath $files['LocalBroker/barters.json'] -SimpleMatch $btc -Quiet) {
-        throw 'Unexpected Bitcoin barter.'
-    }
-    foreach ($name in 'prices.json','manual-prices.json') {
-        $path = Join-Path $mods "LocalBroker/$name"
-        if (Test-Path -LiteralPath $path) {
-            $price = (Get-Content -LiteralPath $path -Raw -Encoding UTF8 | ConvertFrom-Json).PSObject.Properties[$btc]
-            if ($null -ne $price -and $price.Value -ne 2500000) { throw "Conflicting Bitcoin price in $path" }
+    $projects = [ordered]@{}
+    if ($QuickEquipOnly) {
+        $projects['QuickEquip'] = 'QuickEquip/server/QuickEquip.csproj'
+        $files['LocalBroker/alpha-equipment.json'] = Join-Path $config 'alpha-equipment.json'
+        $files['LocalBrokerQuickEquip/equipment-layout.json'] = Join-Path $PSScriptRoot 'source/QuickEquip/equipment-layout.json'
+        $files['LocalBrokerQuickEquip/LocalBrokerQuickEquip.dll'] = Join-Path $job 'QuickEquip/LocalBrokerQuickEquip.dll'
+        $kit = Get-Content -LiteralPath $files['LocalBroker/alpha-equipment.json'] -Raw -Encoding UTF8 | ConvertFrom-Json
+        $layout = Get-Content -LiteralPath $files['LocalBrokerQuickEquip/equipment-layout.json'] -Raw -Encoding UTF8 | ConvertFrom-Json
+        foreach ($group in ($layout | Group-Object tpl)) {
+            $entry = @($kit | Where-Object { $_.tpl -eq $group.Name })
+            if ($entry.Count -ne 1 -or $entry[0].count -ne $group.Count) { throw "Kit/layout mismatch: $($group.Name)" }
         }
+    } else {
+        $projects['LocalBroker'] = 'LocalBroker/LocalBroker.csproj'
+        $projects['KitFootprints'] = 'KitFootprints/KitFootprints.csproj'
+        foreach ($name in 'kits.json','weapon-presets.json','barters.json') {
+            $src = Join-Path $config $name
+            $null = Get-Content -LiteralPath $src -Raw -Encoding UTF8 | ConvertFrom-Json
+            $files["LocalBroker/$name"] = $src
+        }
+        $btc = '59faff1d86f7746c51718c9c'
+        if (Select-String -LiteralPath $files['LocalBroker/barters.json'] -SimpleMatch $btc -Quiet) {
+            throw 'Unexpected Bitcoin barter.'
+        }
+        foreach ($name in 'prices.json','manual-prices.json') {
+            $path = Join-Path $mods "LocalBroker/$name"
+            if (Test-Path -LiteralPath $path) {
+                $price = (Get-Content -LiteralPath $path -Raw -Encoding UTF8 | ConvertFrom-Json).PSObject.Properties[$btc]
+                if ($null -ne $price -and $price.Value -ne 2500000) { throw "Conflicting Bitcoin price in $path" }
+            }
+        }
+        $files['LocalBroker/LocalBroker.dll'] = Join-Path $job 'LocalBroker/LocalBroker.dll'
+        $files['LocalBrokerKitFootprints/LocalBrokerKitFootprints.dll'] = Join-Path $job 'KitFootprints/LocalBrokerKitFootprints.dll'
     }
-    $files['LocalBroker/LocalBroker.dll'] = Join-Path $job 'LocalBroker/LocalBroker.dll'
-    $files['LocalBrokerKitFootprints/LocalBrokerKitFootprints.dll'] = Join-Path $job 'KitFootprints/LocalBrokerKitFootprints.dll'
     foreach ($key in $files.Keys) {
         if (!(Test-Path -LiteralPath (Join-Path $mods $key) -PathType Leaf)) { throw "Existing installation missing $key" }
     }
@@ -48,8 +65,8 @@ param(
         })
     if ($refs.Count -ne 1) { throw "Expected one SPT reference directory, found $($refs.Count)" }
     $null = New-Item -ItemType Directory -Path $job
-    foreach ($project in 'LocalBroker','KitFootprints') {
-        $csproj = Join-Path $PSScriptRoot "source/$project/$project.csproj"
+    foreach ($project in $projects.Keys) {
+        $csproj = Join-Path $PSScriptRoot "source/$($projects[$project])"
         $out = Join-Path $job $project
         dotnet build $csproj -c Release "-p:SptRefs=$($refs[0].DirectoryName)" -o $out
         if ($LASTEXITCODE -ne 0) { throw "Build failed: $project ($LASTEXITCODE)" }

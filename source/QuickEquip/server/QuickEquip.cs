@@ -64,15 +64,15 @@ internal static class QuickEquip
   ("6570aead4d84f81fd002a033", "FaceCover"),
   (Rig, "TacticalVest")
  };
- static readonly (string tpl, int count)[] Supplies = {
-  ("60098ad7c2240c0fe85c570a",3),
-  ("5e8488fa988a8701445df1e4",2),
-  ("5af0454c86f7746bf20992e8",1),
-  ("5751a25924597722c463c472",1),
-  ("5755383e24597772cb798966",1),
-  ("5a2a57cfc4a2826c6e06d44a",2),
-  ("5710c24ad2720bc3458b45a3",2),
-  ("58d3db5386f77426186285a0",2)
+ static readonly string[] SupplyTemplates = {
+  "60098ad7c2240c0fe85c570a",
+  "5e8488fa988a8701445df1e4",
+  "5af0454c86f7746bf20992e8",
+  "5751a25924597722c463c472",
+  "5755383e24597772cb798966",
+  "5a2a57cfc4a2826c6e06d44a",
+  "5710c24ad2720bc3458b45a3",
+  "58d3db5386f77426186285a0",
  };
  const string Marker = "__LBQE_V020__";
  static ICloner Cloner = null!;
@@ -190,13 +190,15 @@ internal static class QuickEquip
    // Only the expected new items are moved; the green stim remains in the stash.
    stage="supply matching";
    var supply=new List<(Item item,int w,int h)>();
-   foreach(var s in Supplies) {
-    var matches=roots.Where(i=>i.Template.ToString()==s.tpl).ToList();
-    if(matches.Count!=s.count) throw new InvalidOperationException("Unexpected supply count "+s.tpl);
-    for(int k=0;k<matches.Count;k++){var p=Props(s.tpl);int w=Num(Read(p,"Width")),h=Num(Read(p,"Height"));if(w<1||h<1)throw new InvalidOperationException("Missing item dimensions");supply.Add((matches[k],w,h));}
+   var layout=LoadLayout();
+   foreach(var tpl in SupplyTemplates) {
+    var matches=roots.Where(i=>i.Template.ToString()==tpl).ToList();
+    int expected=layout.Count(e=>e.Tpl==tpl);
+    if(expected==0 || matches.Count!=expected)
+     throw new InvalidOperationException($"Supply {tpl}: layout expects {expected}, kit contains {matches.Count}");
+    for(int k=0;k<matches.Count;k++){var p=Props(tpl);int w=Num(Read(p,"Width")),h=Num(Read(p,"Height"));if(w<1||h<1)throw new InvalidOperationException("Missing item dimensions");supply.Add((matches[k],w,h));}
    }
    stage="supply relocation";
-   var layout=LoadLayout();
    if(layout.Count!=supply.Count) throw new InvalidOperationException("Layout supply count mismatch");
    var remaining=supply.ToList();
    foreach(var e in layout){
