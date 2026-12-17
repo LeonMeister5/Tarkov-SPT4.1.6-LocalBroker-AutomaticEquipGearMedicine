@@ -2,6 +2,13 @@
 
 Custom trader with ammunition barters, weapon and equipment kits, weekly OMEGA missions and optional QuickEquip.
 
+## Current source update
+
+- The LL3 M60E6 Weapon Kit costs 350,000 RUB and contains an FDE M60E6 with an empty Capco 100-round box fitted and one spare empty box. The fifth BETA entry uses the new internal key BETA IX to preserve existing identifiers.
+- ALPHA and BETA weapons share one descending caliber order. The equipment kit stays first.
+- Bitcoin has a fixed 2,500,000 RUB buyback fallback. The voucher barter is removed.
+- For an existing 4.1.6 installation with KitFootprints, close the game and server and run `Update-LocalBroker.ps1` with .NET SDK 10. It builds both server DLLs, backs up both DLLs and kits.json, weapon-presets.json and barters.json under Downloads, then replaces and verifies those five files. Local edits to these JSON files are replaced. To roll back, stop the game and server and copy the backup folder contents into SPT_Runtime/user/mods.
+
 ## v1.2.0
 
 - Eight BETA weapon kits, named by weapon and registered in caliber order.

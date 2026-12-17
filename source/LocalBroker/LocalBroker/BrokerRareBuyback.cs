@@ -9,6 +9,7 @@ internal static class BrokerRareBuyback
 {
 	private static readonly Dictionary<string, int> FixedPrices = new Dictionary<string, int>
 	{
+		["59faff1d86f7746c51718c9c"] = 2500000,
 		["67bdf04d66ca1d79a2024637"] = 1500000,
 		["67bdea8667098e658f064695"] = 1500000,
 		["67c033fd0610e91bea056998"] = 1500000,
