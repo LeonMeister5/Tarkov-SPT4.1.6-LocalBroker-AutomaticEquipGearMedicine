@@ -2,6 +2,14 @@
 
 Custom trader with ammunition barters, weapon and equipment kits, weekly OMEGA missions and optional QuickEquip.
 
+## v1.2.5
+
+- QuickEquip 0.2.6 delivers all 13 supplies in the MK4A first. The client then moves them into pockets through normal inventory operations. This fixes supplies appearing only after a relog.
+- Four 2x3 pockets support the full layout. With other layouts or blocked cells, QuickEquip tries to place eTG-c in the first cell of the rightmost pocket. Unmoved supplies stay in the rig.
+- ALPHA now includes one CALOK-B, two aluminum splints, two M67s and two reduced-delay F-1 grenades. Smoke grenades and standard F-1s are removed.
+
+Update both QuickEquip components together. See [installation notes](Release-v1.2.5.md).
+
 ## v1.2.4
 
 - The LL3 M60E6 Weapon Kit costs 350,000 RUB and contains an FDE M60E6 with an empty Capco 100-round box fitted and one spare empty box. The fifth BETA entry uses the new internal key BETA IX to preserve existing identifiers.

@@ -1,4 +1,4 @@
-﻿param([string]$SptRoot = "$env:USERPROFILE\Desktop\SPT", [string]$Version = 'v1.2.4')
+﻿param([string]$SptRoot = "$env:USERPROFILE\Desktop\SPT", [string]$Version = 'v1.2.5')
 $ErrorActionPreference = 'Stop'
 $server = Join-Path $SptRoot 'SPT_Runtime'
 $mods = Join-Path $server 'user\mods'
@@ -19,13 +19,13 @@ if ($Version -eq 'v1.2.3') {
     $installed = (Get-FileHash -LiteralPath (Join-Path $broker 'LocalBroker.dll')).Hash
     if ($installed -eq '4F74211FAB7990ECEAAFD7D25CEB499EEB80211653273FC7304DE8BE9F6E3F26') { throw 'Old Broker DLL still installed.' }
 }
-if ($Version -eq 'v1.2.4') {
+if ($Version -in @('v1.2.4','v1.2.5')) {
     # Compare text so Git for Windows CRLF conversion does not invalidate an update.
     foreach ($n in @('kits.json','weapon-presets.json','barters.json','omega-loadouts.json','weekly-missions.json')) {
         $installedText = [IO.File]::ReadAllText((Join-Path $broker $n))
         $sourceText = [IO.File]::ReadAllText((Join-Path $PSScriptRoot "config-snapshot\$n"))
         if ($installedText.Replace("`r`n","`n") -cne $sourceText.Replace("`r`n","`n")) {
-            throw "Installed $n differs from v1.2.4. Check the installed update."
+            throw "Installed $n differs from $Version. Check the installed update."
         }
     }
     $btc = '59faff1d86f7746c51718c9c'
@@ -54,29 +54,46 @@ function CopyRequired($from, $to) {
     if ((Get-FileHash -LiteralPath $from).Hash -ne (Get-FileHash -LiteralPath $to).Hash) { throw "Copy verification failed: $to" }
 }
 $configSource = $broker
-if ($Version -eq 'v1.2.4') { $configSource = Join-Path $PSScriptRoot 'config-snapshot' }
+if ($Version -in @('v1.2.4','v1.2.5')) { $configSource = Join-Path $PSScriptRoot 'config-snapshot' }
 CopyRequired (Join-Path $broker 'LocalBroker.dll') (Join-Path $release 'user/mods/LocalBroker/LocalBroker.dll')
 foreach ($n in $files) { CopyRequired (Join-Path $configSource $n) (Join-Path $release "user\mods\LocalBroker\$n") }
 CopyRequired $addon (Join-Path $release 'user\mods\LocalBrokerKitFootprints\LocalBrokerKitFootprints.dll')
 CopyRequired (Join-Path $mods 'LocalBrokerQuickEquip/LocalBrokerQuickEquip.dll') (Join-Path $release 'user/mods/LocalBrokerQuickEquip/LocalBrokerQuickEquip.dll')
 $layout = Join-Path $mods 'LocalBrokerQuickEquip/equipment-layout.json'
-if ($Version -eq 'v1.2.4') { $layout = Join-Path $PSScriptRoot 'source/QuickEquip/equipment-layout.json' }
+if ($Version -in @('v1.2.4','v1.2.5')) { $layout = Join-Path $PSScriptRoot 'source/QuickEquip/equipment-layout.json' }
 CopyRequired $layout (Join-Path $release 'user/mods/LocalBrokerQuickEquip/equipment-layout.json')
 $client = @(Get-ChildItem $plugins -Recurse -File -Filter '*.dll' | Where-Object { $_.BaseName -match '^LocalBroker([. _-]?Client)?$' })
 $qe = @(Get-ChildItem $plugins -Recurse -File -Filter 'QuickEquipClient.dll')
 if ($client.Count -ne 1 -or $qe.Count -ne 1) { throw 'Expected exactly one Broker and one QuickEquip client DLL.' }
+if ($Version -eq 'v1.2.5') {
+    $checks = @(
+        @{ Path = (Join-Path $mods 'LocalBrokerQuickEquip/LocalBrokerQuickEquip.dll'); Text = 'Transactional equip 0.2.6 loaded' },
+        @{ Path = $qe[0].FullName; Text = 'MK4A received with 13 supplies' }
+    )
+    foreach ($entry in $checks) {
+        $data = [IO.File]::ReadAllBytes($entry.Path)
+        $needle = [Text.Encoding]::Unicode.GetBytes($entry.Text)
+        $encoding = [Text.Encoding]::GetEncoding(28591)
+        if (!$encoding.GetString($data).Contains($encoding.GetString($needle))) { throw "Unexpected QuickEquip build: $($entry.Path)" }
+    }
+    foreach ($name in 'LocalBroker/alpha-equipment.json','LocalBrokerQuickEquip/equipment-layout.json') {
+        $live = [IO.File]::ReadAllText((Join-Path $mods $name))
+        $packed = [IO.File]::ReadAllText((Join-Path $release "user/mods/$name"))
+        if ($live.Replace("`r`n","`n") -cne $packed.Replace("`r`n","`n")) { throw "Installed $name differs from $Version" }
+    }
+}
 foreach ($dll in @($client[0],$qe[0])) {
     $relative = $dll.FullName.Substring($plugins.Length).TrimStart('\')
     CopyRequired $dll.FullName (Join-Path $release "BepInEx\plugins\$relative")
 }
-if ($Version -ne 'v1.2.4') {
+if ($Version -notin @('v1.2.4','v1.2.5')) {
 foreach ($n in $files) { CopyRequired (Join-Path $broker $n) (Join-Path $PSScriptRoot "config-snapshot\$n") }
 CopyRequired (Join-Path $mods 'LocalBrokerQuickEquip\equipment-layout.json') (Join-Path $PSScriptRoot 'source\QuickEquip\equipment-layout.json')
 }
 CopyRequired (Join-Path $PSScriptRoot 'README.md') (Join-Path $dest 'README.md')
 if (Test-Path -LiteralPath (Join-Path $PSScriptRoot 'LICENSE') -PathType Leaf) { CopyRequired (Join-Path $PSScriptRoot 'LICENSE') (Join-Path $dest 'LICENSE') }
 Compress-Archive -Path (Join-Path $dest '*') -DestinationPath $zip -CompressionLevel Optimal
-if ($Version -eq 'v1.2.4') {
+if ($Version -in @('v1.2.4','v1.2.5')) {
     $check = Join-Path $dest 'verify'
     Expand-Archive -LiteralPath $zip -DestinationPath $check
     $entries = @(Get-ChildItem -LiteralPath $check -Recurse -File)

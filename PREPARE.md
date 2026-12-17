@@ -1,2 +1,4 @@
+For v1.2.5 use Publish-v1.2.5.ps1 from a clean checkout matching the GitHub draft target. It exports installed DLLs, verifies both QuickEquip build markers and configuration, uploads the two assets to the draft, checks the downloaded hashes and publishes. Use -PackageOnly for offline export.
+
 For v1.2.4 the exporter packages installed DLLs with repository configuration defaults. It checks the installed weapon, barter and weekly configuration against the checkout and verifies the extracted ZIP. Use a clean checkout.\n
 For older releases, run Export-Release.ps1 with the corresponding -Version on the tested SPT installation before publishing. The config snapshot is historical and not used by the exporter. The resulting folder contains the live DLLs and configs, rather than the snapshot. Review source and files before publishing. No runtime scan reports or player profiles are included.
