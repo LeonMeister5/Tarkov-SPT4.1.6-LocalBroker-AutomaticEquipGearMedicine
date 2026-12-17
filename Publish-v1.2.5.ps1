@@ -10,14 +10,14 @@ param([string]$SptRoot = "$env:USERPROFILE\Desktop\SPT", [switch]$PackageOnly)
     if (Get-Process | Where-Object { $_.ProcessName -in @('EscapeFromTarkov','SPT.Server','SPTarkov.Server','SPTarkov.Server.Core') }) { throw 'Close game and server first.' }
     function Invoke-ReleaseCli {
         & gh @args
-        if ($LASTEXITCODE -ne 0) { throw "GitHub CLI failed ($LASTEXITCODE)" }
+        if ($LASTEXITCODE -ne 0) { throw "gh $($args[0]) $($args[1]) failed ($LASTEXITCODE)" }
     }
     $head = git -C $PSScriptRoot rev-parse HEAD
     if ($LASTEXITCODE -ne 0) { throw 'Cannot identify release commit.' }
     if (!$PackageOnly) {
         $account = Invoke-ReleaseCli api user --jq .login
         if ($account -ne 'LeonMeister5') { throw "Wrong GitHub user: $account" }
-        $draft = Invoke-ReleaseCli release view $tag --repo $repo --json isDraft,targetCommitish,assets | ConvertFrom-Json
+        $draft = Invoke-ReleaseCli release view $tag --repo $repo --json 'isDraft,targetCommitish,assets' | ConvertFrom-Json
         if (!$draft.isDraft -or $draft.targetCommitish -ne $head) { throw 'Expected matching unpublished draft.' }
     }
     foreach ($path in $zip,$sha) {
@@ -39,7 +39,7 @@ param([string]$SptRoot = "$env:USERPROFILE\Desktop\SPT", [switch]$PackageOnly)
         if ((Get-FileHash -LiteralPath $remote).Hash -ne (Get-FileHash -LiteralPath $file).Hash) { throw 'Uploaded file mismatch. Draft remains unpublished.' }
     }
     Invoke-ReleaseCli release edit $tag --repo $repo --draft=false --latest
-    $published = Invoke-ReleaseCli release view $tag --repo $repo --json url,isDraft,isPrerelease,assets | ConvertFrom-Json
+    $published = Invoke-ReleaseCli release view $tag --repo $repo --json 'url,isDraft,isPrerelease,assets' | ConvertFrom-Json
     if ($published.isDraft -or $published.isPrerelease -or $published.assets.Count -ne 2) { throw 'Check release status.' }
     Write-Host "Published $($published.url)" -ForegroundColor Green
     Write-Host "SHA256 $hash"
