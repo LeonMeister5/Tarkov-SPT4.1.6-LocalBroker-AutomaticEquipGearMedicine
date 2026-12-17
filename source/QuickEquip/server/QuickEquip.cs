@@ -32,7 +32,7 @@ public sealed record ModMetadata : IModMetadata
  public string Name { get; init; } = "LocalBroker Quick Equip";
  public string Author { get; init; } = "Local";
  public List<string>? Contributors { get; init; }
- public SemanticVersioning.Version Version { get; init; } = new("0.2.3");
+ public SemanticVersioning.Version Version { get; init; } = new("0.2.4");
  public SemanticVersioning.Range SptVersion { get; init; } = new("4.1.6");
  public bool HasPrepatcher { get; init; }
  public List<string>? Incompatibilities { get; init; }
@@ -83,7 +83,7 @@ internal static class QuickEquip
   var target=AccessTools.Method(typeof(InventoryController), "TagItem", new[]{typeof(PmcData),typeof(InventoryTagRequestData),typeof(MongoId)});
   if(target==null) { Console.WriteLine("[QuickEquip] TagItem unavailable; disabled."); return; }
   new Harmony("local.blackmarket.broker.quickequip").Patch(target,new HarmonyMethod(typeof(QuickEquip),nameof(Tagged)));
-  Console.WriteLine("[QuickEquip] Transactional equip 0.2.3 loaded; normal unpack untouched.");
+  Console.WriteLine("[QuickEquip] Transactional equip 0.2.4 loaded; normal unpack untouched.");
  }
  static bool Tagged(InventoryController __instance,PmcData pmcData,InventoryTagRequestData request,MongoId sessionId,ref ItemEventRouterResponse __result)
  {
@@ -162,6 +162,37 @@ internal static class QuickEquip
   if(loc==null) node.Remove("location"); else node["location"]=loc;
   return Json.Deserialize<Item>(node.ToJsonString())??throw new InvalidOperationException("Cannot create item location");
  }
+ static PocketPlan.Cell[] PocketTargets(Item pockets, IEnumerable<Item> contents, IEnumerable<string> supplies)
+ {
+  var grids = new Dictionary<string,(int W,int H)>();
+  if(Read(Props(pockets.Template.ToString()),"Grids") is System.Collections.IEnumerable raw)
+   foreach(var grid in raw) {
+    var props = Read(grid,"Properties") ?? Read(grid,"Props");
+    var name = Read(grid,"Name")?.ToString();
+    int w=Num(Read(props,"CellsH")), h=Num(Read(props,"CellsV"));
+    if(!string.IsNullOrEmpty(name) && w>0 && h>0) grids.Add(name,(w,h));
+   }
+
+  bool Free(PocketPlan.Cell cell)
+  {
+   var props=Props(cell.Tpl);
+   if(Num(Read(props,"Width"))!=1 || Num(Read(props,"Height"))!=1) return false;
+   foreach(var item in contents.Where(i=>IdText(i.ParentId)==IdText(pockets.Id) && i.SlotId==cell.Slot)) {
+    // Both supply grids must be empty. In the stim grid only the top row matters.
+    if(cell.Tpl!=PocketPlan.Stim) return false;
+    var location=JsonNode.Parse(Json.Serialize(item) ?? "{}")?["location"] as JsonObject;
+    if(location?["y"] is not JsonValue y || !y.TryGetValue<int>(out var row) || row<0) return false;
+    if(row>0) continue;
+    if(location["x"] is not JsonValue x || !x.TryGetValue<int>(out var col) || col<0) return false;
+    if(col>cell.X) continue;
+    if(col==cell.X || contents.Any(child=>IdText(child.ParentId)==IdText(item.Id))) return false;
+    var existing=Props(item.Template.ToString());
+    if(Num(Read(existing,"Width"))!=1 || Num(Read(existing,"Height"))!=1) return false;
+   }
+   return true;
+  }
+  return PocketPlan.Select(grids,supplies,Free);
+ }
  static void Equip(PmcData pmcData,OpenRandomLootContainerRequestData request,MongoId sessionId,ItemEventRouterResponse output,HashSet<string> __state)
  {
   string stage="inventory";
@@ -186,7 +217,7 @@ internal static class QuickEquip
    var grids=new List<Grid>();
    if(Read(Props(Rig),"Grids") is not System.Collections.IEnumerable raw) throw new InvalidOperationException("Missing rig grids");
    foreach(var g in raw) { var props=Read(g,"Properties")??Read(g,"Props")??throw new InvalidOperationException("Missing grid properties"); var name=Read(g,"Name")?.ToString(); int w=Num(Read(props,"CellsH")),h=Num(Read(props,"CellsV")); if(string.IsNullOrEmpty(name)||w<1||h<1||w>50||h>50) throw new InvalidOperationException("Invalid grid"); grids.Add(new Grid(name,w,h)); }
-   // Only the expected new items are moved; the green stim remains in the stash.
+
    stage="supply matching";
    var supply=new List<(Item item,int w,int h)>();
    var layout=LoadLayout();
@@ -199,13 +230,34 @@ internal static class QuickEquip
    }
    stage="supply relocation";
    if(layout.Count!=supply.Count) throw new InvalidOperationException("Layout supply count mismatch");
+   stage="pocket planning";
+   var pockets=items.SingleOrDefault(i=>IdText(i.ParentId)==equipment && i.SlotId=="Pockets");
+   var targets=Array.Empty<PocketPlan.Cell>();
+   if(pockets!=null) {
+    targets=PocketTargets(pockets,items,supply.Select(s=>s.item.Template.ToString()));
+   }
    var remaining=supply.ToList();
-   foreach(var e in layout){
-    var index=remaining.FindIndex(s=>s.item.Template.ToString()==e.Tpl);
-    if(index<0) throw new InvalidOperationException("Unexpected layout template "+e.Tpl);
-    var s=remaining[index]; remaining.RemoveAt(index);
-    var g=Reserve(grids,e,s.w,s.h);
-    plan.Add((s.item,Relocate(s.item,rig.Id.ToString(),g.Name,new JsonObject{["x"]=e.X,["y"]=e.Y,["r"]=e.Rotated?"Vertical":"Horizontal"})));
+   foreach(var cell in targets) {
+    Item source;
+    if(cell.Tpl==PocketPlan.Stim) source=roots.Single(i=>i.Template.ToString()==PocketPlan.Stim);
+    else {
+     int index=remaining.FindIndex(s=>s.item.Template.ToString()==cell.Tpl);
+     source=remaining[index].item;
+     remaining.RemoveAt(index);
+    }
+    plan.Add((source,Relocate(source,IdText(pockets!.Id),cell.Slot,
+     new JsonObject{["x"]=cell.X,["y"]=cell.Y,["r"]="Horizontal"})));
+   }
+   Console.WriteLine($"[QuickEquip] Planned pockets={targets.Length}, MK4A={remaining.Count}");
+   if(remaining.Count>0) {
+    stage="rig relocation";
+    foreach(var e in layout){
+     var index=remaining.FindIndex(s=>s.item.Template.ToString()==e.Tpl);
+     if(index<0) throw new InvalidOperationException("Unexpected layout template "+e.Tpl);
+     var s=remaining[index]; remaining.RemoveAt(index);
+     var g=Reserve(grids,e,s.w,s.h);
+     plan.Add((s.item,Relocate(s.item,rig.Id.ToString(),g.Name,new JsonObject{["x"]=e.X,["y"]=e.Y,["r"]=e.Rotated?"Vertical":"Horizontal"})));
+    }
    }
    stage="response items";
    var response=output.ProfileChanges[sessionId].Items?.NewItems ?? throw new InvalidOperationException("Missing response new items");
