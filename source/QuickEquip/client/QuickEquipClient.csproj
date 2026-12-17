@@ -7,6 +7,8 @@
   </PropertyGroup>
   <ItemGroup>
     <Compile Include="QuickEquipClient.cs" />
+    <Compile Include="../server/PocketPlan.cs" Link="PocketPlan.cs" />
+    <Reference Include="ItemComponent.Types" Condition="Exists('$(GameManaged)/ItemComponent.Types.dll')"><HintPath>$(GameManaged)/ItemComponent.Types.dll</HintPath><Private>false</Private></Reference>
     <Reference Include="Assembly-CSharp"><HintPath>$(GameManaged)/Assembly-CSharp.dll</HintPath><Private>false</Private></Reference>
     <Reference Include="UnityEngine.CoreModule"><HintPath>$(GameManaged)/UnityEngine.CoreModule.dll</HintPath><Private>false</Private></Reference>
     <Reference Include="UnityEngine"><HintPath>$(GameManaged)/UnityEngine.dll</HintPath><Private>false</Private></Reference>

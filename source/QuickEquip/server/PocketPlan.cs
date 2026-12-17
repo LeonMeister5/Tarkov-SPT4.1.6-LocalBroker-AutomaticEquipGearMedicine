@@ -15,7 +15,15 @@ internal static class PocketPlan
     const string Calok = "5e8488fa988a8701445df1e4";
     const string Afak = "60098ad7c2240c0fe85c570a";
 
-    internal record Cell(string Tpl, string Slot, int X, int Y);
+    internal sealed class Cell
+    {
+        internal readonly string Tpl, Slot;
+        internal readonly int X, Y;
+        internal Cell(string tpl, string slot, int x, int y)
+        {
+            Tpl=tpl; Slot=slot; X=x; Y=y;
+        }
+    }
 
     // The two rightmost 2x3 pockets, read across each row.
     static readonly Cell[] Full = {

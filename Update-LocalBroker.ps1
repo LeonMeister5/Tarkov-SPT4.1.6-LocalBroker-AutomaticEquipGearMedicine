@@ -20,7 +20,16 @@ param(
     Assert-ServerClosed
     $files = [ordered]@{}
     $projects = [ordered]@{}
+    $clientKey = 'BepInEx/plugins/QuickEquipClient.dll'
     if ($QuickEquipOnly) {
+        $clients = @(Get-ChildItem -LiteralPath (Join-Path $SptRoot 'BepInEx/plugins') -File -Recurse -Filter QuickEquipClient.dll)
+        if ($clients.Count -ne 1) { throw 'Expected one installed QuickEquipClient.dll.' }
+        $managed = Join-Path $SptRoot 'EscapeFromTarkov_Data/Managed'
+        $core = Join-Path $SptRoot 'BepInEx/core'
+        foreach ($ref in (Join-Path $managed 'Assembly-CSharp.dll'),(Join-Path $core 'BepInEx.dll')) {
+            if (!(Test-Path -LiteralPath $ref -PathType Leaf)) { throw "Missing client reference: $ref" }
+        }
+        $files[$clientKey] = Join-Path $job 'client/QuickEquipClient.dll'
         $projects['QuickEquip'] = 'QuickEquip/server/QuickEquip.csproj'
         $files['LocalBroker/alpha-equipment.json'] = Join-Path $config 'alpha-equipment.json'
         $files['LocalBrokerQuickEquip/equipment-layout.json'] = Join-Path $PSScriptRoot 'source/QuickEquip/equipment-layout.json'
@@ -55,6 +64,7 @@ param(
     }
     $keyFile = 'BepInEx/config/local.autohotkeys.cfg'
     function Get-InstallPath([string]$name) {
+        if ($name -eq $clientKey) { return $clients[0].FullName }
         if ($name -eq $keyFile) { return (Join-Path $SptRoot $name) }
         return (Join-Path $mods $name)
     }
@@ -98,6 +108,11 @@ param(
         $out = Join-Path $job $project
         dotnet build $csproj -c Release "-p:SptRefs=$($refs[0].DirectoryName)" -o $out
         if ($LASTEXITCODE -ne 0) { throw "Build failed: $project ($LASTEXITCODE)" }
+    }
+    if ($QuickEquipOnly) {
+        $clientProject = Join-Path $PSScriptRoot 'source/QuickEquip/client/QuickEquipClient.csproj'
+        dotnet build $clientProject -c Release "-p:GameManaged=$managed" "-p:BepCore=$core" -o (Join-Path $job 'client')
+        if ($LASTEXITCODE -ne 0) { throw "Client build failed ($LASTEXITCODE). Installation unchanged." }
     }
     function Copy-Verified([string]$SourceFile, [string]$TargetFile) {
         $hash = (Get-FileHash -LiteralPath $SourceFile -Algorithm SHA256).Hash

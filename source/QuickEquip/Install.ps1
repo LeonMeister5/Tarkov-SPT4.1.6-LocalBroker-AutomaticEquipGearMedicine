@@ -31,4 +31,4 @@ New-Item -ItemType Directory -Path $sd,$cd -Force | Out-Null
 Copy-Item $s $sd -Force
 Copy-Item $c $cd -Force
 Copy-Item (Join-Path $src "equipment-layout.json") $sd -Force
-Write-Host "QuickEquip 0.2.3 installed. Backup: $backup" -ForegroundColor Green
+Write-Host "QuickEquip 0.2.6 installed. Backup: $backup" -ForegroundColor Green
