@@ -1,0 +1,57 @@
+name: Publish LocalBroker v1.2.6
+on:
+  push:
+    branches: [publish-localbroker-1.2.6]
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      TARGET: 7afb99b931e635961bb26eb55c8fc9896b289004
+    steps:
+      - name: Verify previous release and package the three config updates
+        shell: bash
+        run: |
+          set -euo pipefail
+          gh release download v1.2.5 -p '*.zip' -p '*sha256*'
+          for f in README.md Release-v1.2.6.md config-snapshot/{kits,barters,weapon-presets}.json; do
+            gh api -H 'Accept: application/vnd.github.raw+json' "repos/$GH_REPO/contents/$f?ref=$TARGET" > "${f##*/}"
+          done
+          python3 - <<'PY'
+          import hashlib,zipfile,json,pathlib
+          P=pathlib.Path
+          old,=P('.').glob('*.zip')
+          digest=hashlib.sha256(old.read_bytes()).hexdigest()
+          assert any(digest in f.read_text(encoding='utf-8-sig').lower() for f in P('.').glob('*sha256*'))
+          out=P('LocalBroker-SPT4.1.6-v1.2.6.zip')
+          with zipfile.ZipFile(old) as z:
+              files={e.filename.replace(chr(92),'/'):z.read(e) for e in z.infolist() if not e.is_dir()}
+          assert len(files)==18
+          for name in ['kits.json','barters.json','weapon-presets.json']:
+              key='release/user/mods/LocalBroker/'+name
+              data=P(name).read_bytes()
+              previous=json.loads(files[key])
+              test=json.loads(data)
+              if name=='kits.json':
+                  assert test.pop(4)['short']=='MPX'
+              elif name=='barters.json':
+                  test.remove(next(x for x in test if x['id']=='8c1cb2aa20b960ed1c7517e6'))
+              else:
+                  assert len(test.pop('BETA X'))==2
+              assert test==previous,name
+              files[key]=data
+          files['README.md']=P('README.md').read_bytes()
+          assert len(files)==18
+          with zipfile.ZipFile(out,'w',zipfile.ZIP_DEFLATED) as z:
+              for key,data in files.items(): z.writestr(key,data)
+          with zipfile.ZipFile(out) as z:
+              assert not z.testzip() and all(z.read(k)==v for k,v in files.items())
+          PY
+          zip=LocalBroker-SPT4.1.6-v1.2.6.zip
+          sha256sum "$zip" > "$zip.sha256"
+          gh release create v1.2.6 --target "$TARGET" --title 'LocalBroker v1.2.6 — MPX and PBP exchange' --notes-file Release-v1.2.6.md "$zip" "$zip.sha256"
+          gh release view v1.2.6 --json url,assets,isDraft
