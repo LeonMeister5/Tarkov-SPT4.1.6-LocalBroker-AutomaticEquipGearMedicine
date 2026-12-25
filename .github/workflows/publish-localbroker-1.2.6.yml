@@ -30,6 +30,7 @@ jobs:
           out=P('LocalBroker-SPT4.1.6-v1.2.6.zip')
           with zipfile.ZipFile(old) as z:
               files={e.filename.replace(chr(92),'/'):z.read(e) for e in z.infolist() if not e.is_dir()}
+          print(sorted(files),flush=True)
           assert len(files)==18
           for name in ['kits.json','barters.json','weapon-presets.json']:
               key='release/user/mods/LocalBroker/'+name
