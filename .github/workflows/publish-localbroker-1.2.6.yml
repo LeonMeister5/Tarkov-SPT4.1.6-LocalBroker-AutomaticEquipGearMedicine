@@ -29,7 +29,7 @@ jobs:
           assert any(digest in f.read_text(encoding='utf-8-sig').lower() for f in P('.').glob('*sha256*'))
           out=P('LocalBroker-SPT4.1.6-v1.2.6.zip')
           with zipfile.ZipFile(old) as z:
-              files={e.filename.replace(chr(92),'/'):z.read(e) for e in z.infolist() if not e.is_dir()}
+              files={e.filename.replace(chr(92),'/'):z.read(e) for e in z.infolist() if not e.filename.replace(chr(92),'/').endswith('/')}
           print(sorted(files),flush=True)
           assert len(files)==18
           for name in ['kits.json','barters.json','weapon-presets.json']:
