@@ -2,6 +2,12 @@
 
 Custom trader with ammunition barters, weapon and equipment kits, weekly OMEGA missions and optional QuickEquip.
 
+## v1.2.6
+
+- LL3 adds an MPX weapon kit for 150,000 RUB with one spare empty magazine.
+- LL1 adds 60 AP SX → 110 PBP (7N31), matching the existing reverse exchange.
+- Only three JSON files changed in the mod. See [upgrade and backup instructions](Release-v1.2.6.md).
+
 ## v1.2.5
 
 - QuickEquip 0.2.6 delivers all 13 supplies in the MK4A first. The client then moves them into pockets through normal inventory operations. This fixes supplies appearing only after a relog.

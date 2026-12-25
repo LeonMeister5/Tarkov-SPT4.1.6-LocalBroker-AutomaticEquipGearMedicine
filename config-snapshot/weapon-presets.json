@@ -1020,5 +1020,106 @@
         "slot": ""
       }
     ]
+  ],
+  "BETA X": [
+    [
+      {
+        "tpl": "58948c8e86f77409493f7266",
+        "parent": -1,
+        "slot": "",
+        "fullAuto": true
+      },
+      {
+        "tpl": "5b07db875acfc40dc528a5f6",
+        "parent": 0,
+        "slot": "mod_pistol_grip"
+      },
+      {
+        "tpl": "5c5db6742e2216000f1b2852",
+        "parent": 0,
+        "slot": "mod_magazine"
+      },
+      {
+        "tpl": "5894a5b586f77426d2590767",
+        "parent": 0,
+        "slot": "mod_reciever"
+      },
+      {
+        "tpl": "68badb6458dbe419740b1520",
+        "parent": 0,
+        "slot": "mod_stock"
+      },
+      {
+        "tpl": "5c5db6b32e221600102611a0",
+        "parent": 0,
+        "slot": "mod_charge"
+      },
+      {
+        "tpl": "58d2664f86f7747fec5834f6",
+        "parent": 3,
+        "slot": "mod_scope"
+      },
+      {
+        "tpl": "5c5db5c62e22160012542255",
+        "parent": 3,
+        "slot": "mod_barrel"
+      },
+      {
+        "tpl": "5c5db63a2e2216000f1b284a",
+        "parent": 3,
+        "slot": "mod_handguard"
+      },
+      {
+        "tpl": "5fb6564947ce63734e3fa1da",
+        "parent": 3,
+        "slot": "mod_sight_rear",
+        "sight": true
+      },
+      {
+        "tpl": "68badc0366a72211fe004bc7",
+        "parent": 4,
+        "slot": "mod_stock_000"
+      },
+      {
+        "tpl": "58d268fc86f774111273f8c2",
+        "parent": 6,
+        "slot": "mod_scope",
+        "sight": true
+      },
+      {
+        "tpl": "5c6165902e22160010261b28",
+        "parent": 7,
+        "slot": "mod_muzzle"
+      },
+      {
+        "tpl": "6269545d0e57f218e4548ca2",
+        "parent": 8,
+        "slot": "mod_mount_000"
+      },
+      {
+        "tpl": "651a8bf3a8520e48047bf708",
+        "parent": 8,
+        "slot": "mod_foregrip"
+      },
+      {
+        "tpl": "5fb6567747ce63734e3fa1dc",
+        "parent": 8,
+        "slot": "mod_sight_front",
+        "sight": true
+      },
+      {
+        "tpl": "6272370ee4013c5d7e31f418",
+        "parent": 13,
+        "slot": "mod_tactical",
+        "laserMode": 2
+      }
+    ],
+    [
+      {
+        "tpl": "5c5db6742e2216000f1b2852",
+        "parent": -1,
+        "slot": ""
+      }
+    ]
   ]
 }

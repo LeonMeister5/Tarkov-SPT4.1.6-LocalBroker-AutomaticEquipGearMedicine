@@ -60,6 +60,21 @@
     "preset": "BETA VI"
   },
   {
+    "tpl": "8142703b0e95510f6adb3aa2",
+    "offer": "0ed45285506fe55f1395a798",
+    "marker": "localbroker_beta_x_v1",
+    "name": "MPX Weapon Kit",
+    "short": "MPX",
+    "cn": "MPX 武器箱",
+    "cnShort": "MPX",
+    "description": "Unpack in stash. BETA weapon kit: MPX; 1 spare empty magazine.",
+    "cnDescription": "仓库内拆包。BETA MPX，备用空弹匣 1 个。",
+    "base": "665888282c4a1b73af576b77",
+    "price": 150000,
+    "level": 3,
+    "preset": "BETA X"
+  },
+  {
     "tpl": "ef05ea8b5fd5035908f1c1e1",
     "offer": "5dd4c5485fac274a9457e725",
     "marker": "localbroker_beta_viii_v1",
